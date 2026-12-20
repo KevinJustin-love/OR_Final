@@ -1,0 +1,19 @@
+{
+  "case_id": "lane_binding",
+  "comparison": null,
+  "formulation": {
+    "answer_complete": false,
+    "answer_status": "timeout",
+    "details": {},
+    "format_valid": false,
+    "mathematically_equivalent": null,
+    "objective_coefficients_match": null,
+    "passed": false,
+    "reasons": [
+      "response ended with timeout",
+      "no answer was returned"
+    ],
+    "strict_model_pass": false,
+    "strict_row_coverage": null
+  }
+}

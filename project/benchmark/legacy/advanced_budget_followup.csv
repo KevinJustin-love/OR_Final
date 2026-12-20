@@ -1,0 +1,5 @@
+model,label,questions,correct_before,retested,new_correct,correct_after,numeric_error,truncated,format_error,interface_failure
+deepseek-flash,DeepSeek Flash,12,11,1,1,12,0,0,0,0
+qwen-flash,Qwen Flash,12,6,6,4,10,1,1,0,0
+qwen3.8-flash-next,Qwen3.8 Flash Next,12,8,4,2,10,1,1,0,0
+glm-5.3-flash,GLM 5.3 Flash,12,8,3,2,10,0,1,1,0

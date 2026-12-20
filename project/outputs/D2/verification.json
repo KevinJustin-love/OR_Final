@@ -1,0 +1,10 @@
+{
+  "status": "infeasible",
+  "evidence": {
+    "user_id": "u03",
+    "incoming_lanes": 0,
+    "maximum_supply_m3": 0,
+    "minimum_supply_m3": 683.8199999999999,
+    "contradiction": "0 >= 683.82 is false"
+  }
+}

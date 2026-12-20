@@ -1,0 +1,11 @@
+{
+  "equivalent_models": 3,
+  "fixed_matrix_pairs": 3,
+  "format_valid": 3,
+  "formulation_attempts": 3,
+  "model_only_passes": 0,
+  "model_solution_passes": 3,
+  "program_only_passes": 0,
+  "program_solution_passes": 3,
+  "strict_model_passes": 3
+}

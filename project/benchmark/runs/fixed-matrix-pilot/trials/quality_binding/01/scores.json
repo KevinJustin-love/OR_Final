@@ -1,0 +1,94 @@
+{
+  "case_id": "quality_binding",
+  "comparison": {
+    "matrix_sha256": "64a12b1dc959537a7233a8973b7b07c6efcbefeef474fc89be58813edba39634",
+    "model": {
+      "answer_complete": true,
+      "answer_status": "valid",
+      "business_check": {
+        "cost": 213.0,
+        "passed": true,
+        "violations": []
+      },
+      "claimed_objective_error": 0.0,
+      "consistent_with_matrix": true,
+      "format_valid": true,
+      "matrix_status": "optimal",
+      "objective_error": 0.0,
+      "passed": true,
+      "reasons": [],
+      "reference_status": "optimal",
+      "solution": {
+        "objective": 213.0,
+        "status": "optimal",
+        "x": {
+          "flow:high:boiler": 10.0,
+          "flow:high:wash": 50.0,
+          "flow:low:boiler": 30.0,
+          "flow:low:wash": 0.0,
+          "shortfall:boiler": 0.0,
+          "shortfall:wash": 0.0
+        }
+      },
+      "solution_status": "optimal"
+    },
+    "program": {
+      "answer_complete": true,
+      "answer_status": "valid",
+      "business_check": {
+        "cost": 213.0,
+        "passed": true,
+        "violations": []
+      },
+      "claimed_objective_error": 0.0,
+      "consistent_with_matrix": true,
+      "format_valid": true,
+      "matrix_status": "optimal",
+      "objective_error": 0.0,
+      "passed": true,
+      "reasons": [],
+      "reference_status": "optimal",
+      "solution": {
+        "objective": 213.0,
+        "status": "optimal",
+        "x": {
+          "flow:high:boiler": 10.0,
+          "flow:high:wash": 50.0,
+          "flow:low:boiler": 30.0,
+          "flow:low:wash": 0.0,
+          "shortfall:boiler": 0.0,
+          "shortfall:wash": 0.0
+        }
+      },
+      "solution_status": "optimal"
+    }
+  },
+  "formulation": {
+    "answer_complete": true,
+    "answer_status": "valid",
+    "details": {
+      "answer_contained_in_reference": {
+        "evidence": null,
+        "passed": true
+      },
+      "candidate_feasibility": "optimal",
+      "missing_reference_rows": [],
+      "objective_difference_range": [
+        0.0,
+        0.0
+      ],
+      "reference_contained_in_answer": {
+        "evidence": null,
+        "passed": true
+      },
+      "reference_feasibility": "optimal"
+    },
+    "format_valid": true,
+    "mathematically_equivalent": true,
+    "objective_coefficients_match": true,
+    "passed": true,
+    "reasons": [],
+    "strict_model_pass": true,
+    "strict_row_coverage": true
+  }
+}

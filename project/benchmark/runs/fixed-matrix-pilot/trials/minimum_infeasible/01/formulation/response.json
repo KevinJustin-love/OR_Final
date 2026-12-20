@@ -1,0 +1,11 @@
+{
+  "model_requested": "Codex collaboration, inherited session model",
+  "request_sha256": "aee0e2ac51bb6f5dd17d09678350b2c7815d427d89c04bb74d3d3e1bfe19a84c",
+  "response_sha256": "2809f68f5c7e095914b387216135e0d02782c5658c7c91af89b751d6ffd9b180",
+  "response_source": "final answer copied verbatim from a fresh, no-history collaboration session",
+  "source_session": "blind_f3",
+  "stop_reason": "completed",
+  "text": "{\n  \"variable_ids\": [\"flow:reuse:cooling\", \"flow:reuse:wash\", \"shortfall:cooling\", \"shortfall:wash\"],\n  \"c\": [2, 2.2, 15, 15],\n  \"A_ub\": [\n    [1, 0, 0, 0],\n    [0, 1, 0, 0],\n    [1, 1, 0, 0],\n    [-1, 0, 0, 0],\n    [0, -1, 0, 0],\n    [-180, 0, 0, 0],\n    [0, -280, 0, 0]\n  ],\n  \"b_ub\": [55, 45, 60, -40, -30, 0, 0],\n  \"A_eq\": [\n    [1, 0, 1, 0],\n    [0, 1, 0, 1]\n  ],\n  \"b_eq\": [50, 40]\n}",
+  "tools": null,
+  "usage": null
+}

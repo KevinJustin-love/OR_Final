@@ -1,0 +1,13 @@
+{
+  "name": "rewater-local-tests",
+  "private": true,
+  "scripts": {
+    "test": "node e2e.cjs && node touch.cjs && node portable.cjs && node axe.cjs && node contrast.cjs",
+    "grid": "node ui-grid.cjs",
+    "print": "python ../build.py"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.0",
+    "@axe-core/playwright": "4.14.1"
+  }
+}

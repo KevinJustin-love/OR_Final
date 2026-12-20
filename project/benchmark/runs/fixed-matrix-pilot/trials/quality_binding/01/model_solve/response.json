@@ -1,0 +1,11 @@
+{
+  "model_requested": "Codex collaboration, inherited session model",
+  "request_sha256": "7898ae99f379d7f5269c92c1422c37ed242c0627af4409147affa5dbef869cac",
+  "response_sha256": "12cea6ac7276d11bb313997594ee9141aff4e064ecb479932bdf54a20a92e71a",
+  "response_source": "final answer copied verbatim from a fresh, no-history collaboration session",
+  "source_session": "blind_s1",
+  "stop_reason": "completed",
+  "text": "{\"status\":\"optimal\",\"objective\":213,\"x\":{\"flow:low:boiler\":30,\"flow:low:wash\":0,\"flow:high:boiler\":10,\"flow:high:wash\":50,\"shortfall:boiler\":0,\"shortfall:wash\":0}}",
+  "tools": null,
+  "usage": null
+}

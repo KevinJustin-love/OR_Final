@@ -1,0 +1,525 @@
+{
+  "method": {
+    "solver": "scipy.optimize.linprog/highs-ds",
+    "scipy_version": "1.18.1"
+  },
+  "scenarios": {
+    "A": {
+      "input_sha256": {
+        "data/reuse_sources.csv": "13fba3d26b4d027c10b9e8146c2784d0ca02ebfa72dc35c4db7bad8b4b5b3826",
+        "data/water_users.csv": "1f89af938a89ec02386201373f01a75635fb44467864874482caeef7c0282802",
+        "data/source_user_lanes.csv": "9db31ec5074c10904d79db6b8c5bca8eacf9014972aba016b38494017ac33496",
+        "data/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85"
+      },
+      "baseline": {
+        "solver_status": "optimal",
+        "solver_objective": 6011.544848380945,
+        "lp_certificate": {
+          "primal_residual": 5.820766091346741e-11,
+          "dual_residual": 0.0,
+          "min_x": 0.0,
+          "min_s": 0.0,
+          "objective_gap": 0.0,
+          "dual_objective": 6011.544848380945
+        },
+        "business_verification": {
+          "passed": true,
+          "cost": {
+            "withdrawal": 4881.872040000002,
+            "transfer": 1129.6728083809448,
+            "shortfall": 0.0,
+            "total": 6011.544848380947
+          },
+          "total_shortfall_m3": 0.0,
+          "max_water_violation_m3": 0.0,
+          "max_quality_violation_mg_l": 0.0
+        }
+      },
+      "perturbations": [
+        {
+          "source_id": "src1",
+          "capacity_before_m3": 1503.3,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 0.3023000000000001,
+          "observed_savings": 0.3023000000002867,
+          "absolute_prediction_error": 2.865485626557529e-13,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 6011.242548380946,
+            "lp_certificate": {
+              "primal_residual": 5.820766091346741e-11,
+              "dual_residual": 0.0,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 9.094947017729282e-13,
+              "dual_objective": 6011.242548380945
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 4881.691540000002,
+                "transfer": 1129.5510083809447,
+                "shortfall": 0.0,
+                "total": 6011.242548380947
+              },
+              "total_shortfall_m3": 0.0,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src2",
+          "capacity_before_m3": 1744.6,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 0.14380000000000004,
+          "observed_savings": 0.14380000000073778,
+          "absolute_prediction_error": 7.377431998634165e-13,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 6011.401048380945,
+            "lp_certificate": {
+              "primal_residual": 5.820766091346741e-11,
+              "dual_residual": 0.0,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 0.0,
+              "dual_objective": 6011.401048380945
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 4881.780440000001,
+                "transfer": 1129.6206083809448,
+                "shortfall": 0.0,
+                "total": 6011.401048380946
+              },
+              "total_shortfall_m3": 0.0,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src3",
+          "capacity_before_m3": 1983.6,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 0.0,
+          "observed_savings": 0.0,
+          "absolute_prediction_error": 0.0,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 6011.544848380945,
+            "lp_certificate": {
+              "primal_residual": 5.820766091346741e-11,
+              "dual_residual": 0.0,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 0.0,
+              "dual_objective": 6011.544848380945
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 4881.872040000002,
+                "transfer": 1129.6728083809448,
+                "shortfall": 0.0,
+                "total": 6011.544848380947
+              },
+              "total_shortfall_m3": 0.0,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src4",
+          "capacity_before_m3": 2209.1,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 0.16490000000000005,
+          "observed_savings": 0.16489999999976135,
+          "absolute_prediction_error": 2.3869795029440866e-13,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 6011.379948380945,
+            "lp_certificate": {
+              "primal_residual": 5.820766091346741e-11,
+              "dual_residual": 0.0,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 0.0,
+              "dual_objective": 6011.379948380945
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 4881.633640000002,
+                "transfer": 1129.7463083809448,
+                "shortfall": 0.0,
+                "total": 6011.379948380947
+              },
+              "total_shortfall_m3": 0.0,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src5",
+          "capacity_before_m3": 1368.2,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 0.2846000000000001,
+          "observed_savings": 0.2846000000008644,
+          "absolute_prediction_error": 8.643086246706844e-13,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 6011.260248380945,
+            "lp_certificate": {
+              "primal_residual": 5.820766091346741e-11,
+              "dual_residual": 0.0,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 0.0,
+              "dual_objective": 6011.260248380945
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 4881.677440000001,
+                "transfer": 1129.582808380945,
+                "shortfall": 0.0,
+                "total": 6011.260248380946
+              },
+              "total_shortfall_m3": 0.0,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src6",
+          "capacity_before_m3": 1594.2,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 0.14110000000000011,
+          "observed_savings": 0.14110000000073342,
+          "absolute_prediction_error": 7.333023077649159e-13,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 6011.403748380945,
+            "lp_certificate": {
+              "primal_residual": 4.3655745685100555e-11,
+              "dual_residual": 0.0,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 0.0,
+              "dual_objective": 6011.403748380945
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 4881.764040000001,
+                "transfer": 1129.6397083809447,
+                "shortfall": 0.0,
+                "total": 6011.403748380946
+              },
+              "total_shortfall_m3": 0.0,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src7",
+          "capacity_before_m3": 1818.1,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 0.0,
+          "observed_savings": 0.0,
+          "absolute_prediction_error": 0.0,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 6011.544848380945,
+            "lp_certificate": {
+              "primal_residual": 5.820766091346741e-11,
+              "dual_residual": 0.0,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 0.0,
+              "dual_objective": 6011.544848380945
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 4881.872040000002,
+                "transfer": 1129.6728083809448,
+                "shortfall": 0.0,
+                "total": 6011.544848380947
+              },
+              "total_shortfall_m3": 0.0,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        }
+      ]
+    },
+    "B": {
+      "input_sha256": {
+        "test_cases/B/reuse_sources.csv": "025c2fb24e4e0478ed9ab072b45379a97729580e2c52b27605623dbb4564e2f8",
+        "test_cases/B/water_users.csv": "1f89af938a89ec02386201373f01a75635fb44467864874482caeef7c0282802",
+        "test_cases/B/source_user_lanes.csv": "9db31ec5074c10904d79db6b8c5bca8eacf9014972aba016b38494017ac33496",
+        "test_cases/B/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85"
+      },
+      "baseline": {
+        "solver_status": "optimal",
+        "solver_objective": 8789.966602056707,
+        "lp_certificate": {
+          "primal_residual": 2.1827872842550278e-11,
+          "dual_residual": 1.6653345369377348e-15,
+          "min_x": 0.0,
+          "min_s": 0.0,
+          "objective_gap": 1.2732925824820995e-11,
+          "dual_objective": 8789.966602056695
+        },
+        "business_verification": {
+          "passed": true,
+          "cost": {
+            "withdrawal": 5113.483470000001,
+            "transfer": 1201.9331320567107,
+            "shortfall": 2474.5499999999965,
+            "total": 8789.96660205671
+          },
+          "total_shortfall_m3": 137.4749999999998,
+          "max_water_violation_m3": 0.0,
+          "max_quality_violation_mg_l": 0.0
+        }
+      },
+      "perturbations": [
+        {
+          "source_id": "src1",
+          "capacity_before_m3": 1127.475,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 17.3994,
+          "observed_savings": 17.39940000000206,
+          "absolute_prediction_error": 2.0605739337042905e-12,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 8772.567202056707,
+            "lp_certificate": {
+              "primal_residual": 2.1827872842550278e-11,
+              "dual_residual": 1.6653345369377348e-15,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 7.275957614183426e-12,
+              "dual_objective": 8772.5672020567
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 5113.977870000001,
+                "transfer": 1202.0393320567107,
+                "shortfall": 2456.5499999999965,
+                "total": 8772.567202056707
+              },
+              "total_shortfall_m3": 136.4749999999998,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src2",
+          "capacity_before_m3": 1308.45,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 17.240699999999997,
+          "observed_savings": 17.240700000002107,
+          "absolute_prediction_error": 2.1103119252074976e-12,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 8772.725902056707,
+            "lp_certificate": {
+              "primal_residual": 1.4551915228366852e-11,
+              "dual_residual": 1.6653345369377348e-15,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 7.275957614183426e-12,
+              "dual_objective": 8772.7259020567
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 5114.066769999999,
+                "transfer": 1202.109132056711,
+                "shortfall": 2456.5499999999965,
+                "total": 8772.725902056707
+              },
+              "total_shortfall_m3": 136.4749999999998,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src3",
+          "capacity_before_m3": 1487.7,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 17.0797,
+          "observed_savings": 17.07970000000205,
+          "absolute_prediction_error": 2.049915792667889e-12,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 8772.886902056707,
+            "lp_certificate": {
+              "primal_residual": 1.4551915228366852e-11,
+              "dual_residual": 1.6653345369377348e-15,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 1.4551915228366852e-11,
+              "dual_objective": 8772.886902056693
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 5114.158369999999,
+                "transfer": 1202.1785320567108,
+                "shortfall": 2456.5499999999965,
+                "total": 8772.886902056707
+              },
+              "total_shortfall_m3": 136.4749999999998,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src4",
+          "capacity_before_m3": 1656.825,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 17.2487,
+          "observed_savings": 17.2487000000001,
+          "absolute_prediction_error": 9.947598300641403e-14,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 8772.717902056705,
+            "lp_certificate": {
+              "primal_residual": 1.4551915228366852e-11,
+              "dual_residual": 1.6653345369377348e-15,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 7.275957614183426e-12,
+              "dual_objective": 8772.717902056698
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 5113.919970000001,
+                "transfer": 1202.2479320567109,
+                "shortfall": 2456.5499999999965,
+                "total": 8772.71790205671
+              },
+              "total_shortfall_m3": 136.4749999999998,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src5",
+          "capacity_before_m3": 1026.15,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 17.3817,
+          "observed_savings": 17.38170000000173,
+          "absolute_prediction_error": 1.730171561575844e-12,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 8772.584902056708,
+            "lp_certificate": {
+              "primal_residual": 1.4551915228366852e-11,
+              "dual_residual": 1.6653345369377348e-15,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 1.0913936421275139e-11,
+              "dual_objective": 8772.584902056697
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 5113.96377,
+                "transfer": 1202.071132056711,
+                "shortfall": 2456.5499999999965,
+                "total": 8772.584902056708
+              },
+              "total_shortfall_m3": 136.4749999999998,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src6",
+          "capacity_before_m3": 1195.65,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 17.225099999999998,
+          "observed_savings": 17.225099999999657,
+          "absolute_prediction_error": 3.410605131648481e-13,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 8772.741502056706,
+            "lp_certificate": {
+              "primal_residual": 1.4551915228366852e-11,
+              "dual_residual": 1.6653345369377348e-15,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 7.275957614183426e-12,
+              "dual_objective": 8772.741502056699
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 5114.050370000001,
+                "transfer": 1202.1411320567108,
+                "shortfall": 2456.5499999999965,
+                "total": 8772.74150205671
+              },
+              "total_shortfall_m3": 136.4749999999998,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        },
+        {
+          "source_id": "src7",
+          "capacity_before_m3": 1363.575,
+          "added_capacity_m3": 1,
+          "shadow_value_per_m3": 17.0675,
+          "observed_savings": 17.06750000000102,
+          "absolute_prediction_error": 1.0196288258157438e-12,
+          "solution": {
+            "solver_status": "optimal",
+            "solver_objective": 8772.899102056708,
+            "lp_certificate": {
+              "primal_residual": 1.4551915228366852e-11,
+              "dual_residual": 1.6653345369377348e-15,
+              "min_x": 0.0,
+              "min_s": 0.0,
+              "objective_gap": 1.0913936421275139e-11,
+              "dual_objective": 8772.899102056697
+            },
+            "business_verification": {
+              "passed": true,
+              "cost": {
+                "withdrawal": 5114.13977,
+                "transfer": 1202.2093320567108,
+                "shortfall": 2456.5499999999965,
+                "total": 8772.899102056708
+              },
+              "total_shortfall_m3": 136.4749999999998,
+              "max_water_violation_m3": 0.0,
+              "max_quality_violation_mg_l": 0.0
+            }
+          }
+        }
+      ]
+    }
+  },
+  "maximum_absolute_prediction_error": 2.1103119252074976e-12
+}

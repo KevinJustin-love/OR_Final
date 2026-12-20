@@ -1,0 +1,244 @@
+{
+  "case": "A",
+  "started_utc": "2026-12-09T12:00:10.545399+00:00",
+  "command": "python src/run_workflow.py --case A --repeats 3 --llm-config llm_config.json",
+  "environment": {
+    "python": "3.13.12",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "highs": "1.12.0",
+    "machine": "arm64",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "threads": 1,
+    "timer": "time.perf_counter",
+    "timing_unit": "s",
+    "timing_scope": "model receipt through preprocessing, initialization and solve; verification excluded"
+  },
+  "skill_loads": [
+    {
+      "skill": "skills/water-reuse-workflow/SKILL.md",
+      "sha256": "eaeb61f543f5765a037a87784454ffdcce5914741c1ea96ae7e0c26e377fe6f9",
+      "time_utc": "2026-12-09T12:00:10.555740+00:00"
+    },
+    {
+      "skill": "skills/modeling/SKILL.md",
+      "sha256": "8287bc2c3ac96438a325e700be53d6167edf9e96a6c768e3631baa2b71242026",
+      "time_utc": "2026-12-09T12:00:10.555794+00:00"
+    },
+    {
+      "skill": "skills/solvers/SKILL.md",
+      "sha256": "2006505bf003d74f232ed46f37c7adab453619fbcc89874b5e6e58ec07961e15",
+      "time_utc": "2026-12-09T12:00:10.555836+00:00"
+    },
+    {
+      "skill": "skills/verification/SKILL.md",
+      "sha256": "799f102e89f022c3e1e86a7cf7b7827b110e5549610970a13b2f49b2485ca09e",
+      "time_utc": "2026-12-09T12:00:10.555881+00:00"
+    },
+    {
+      "skill": "skills/reporting/SKILL.md",
+      "sha256": "4f85bbda32735e8d5ce1fdfc04870651d6be1f2cdcf77ea789d1daaed3578deb",
+      "time_utc": "2026-12-09T12:00:15.906668+00:00"
+    }
+  ],
+  "llm_calls": [
+    {
+      "step": "report",
+      "skill": "skills/reporting/SKILL.md",
+      "skill_sha256": "4f85bbda32735e8d5ce1fdfc04870651d6be1f2cdcf77ea789d1daaed3578deb",
+      "model": "gpt-5.6-sol",
+      "requested_model": "gpt-5.6-sol",
+      "started_utc": "2026-12-09T12:00:16.053472+00:00",
+      "elapsed_s": 38.812026707979385,
+      "reused": false,
+      "request": "outputs/A/llm/report/request.json",
+      "response": "outputs/A/llm/report/response.json"
+    }
+  ],
+  "rounds": [
+    {
+      "directory": "outputs/A",
+      "model": "outputs/A/model.json",
+      "methods": {
+        "ipm": {
+          "status": "optimal",
+          "iterations": 2015,
+          "center_steps": 5,
+          "elapsed_s": 0.38339741696836427,
+          "linear_s": 0.20002075779484585,
+          "cg_total_steps": 0,
+          "cg_fallbacks": 0,
+          "fallback_reasons": {},
+          "step_protections": 0,
+          "primal_residual": 9.458744898438454e-11,
+          "min_x": 2.5086885294677844e-10,
+          "objective": 6011.544848735621,
+          "dual_residual": 3.552713678800501e-15,
+          "min_s": 7.19195875239171e-15,
+          "gap": 9.991512857220608e-07,
+          "objective_gap": 9.991499609895982e-07,
+          "dual_objective": 6011.544847736471,
+          "timing_samples_s": [
+            0.38339741696836427,
+            0.3832469580229372,
+            0.39439933304674923
+          ],
+          "timing_median_s": 0.38339741696836427,
+          "repeat_statuses": [
+            "optimal",
+            "optimal",
+            "optimal"
+          ],
+          "repeat_objectives": [
+            6011.544848735621,
+            6011.544848735621,
+            6011.544848735621
+          ]
+        },
+        "simplex": {
+          "status": "optimal",
+          "phase1": 196,
+          "phase2": 131,
+          "cleanup_pivots": 0,
+          "redundant_rows": 0,
+          "phase1_value": 0.0,
+          "primal_residual": 1.1641532182693481e-10,
+          "min_x": 0.0,
+          "objective": 6011.544848380946,
+          "dual_residual": 0.0,
+          "min_s": -3.9968028886505635e-15,
+          "gap": 5.304647276612387e-12,
+          "objective_gap": 6.366462912410498e-12,
+          "dual_objective": 6011.54484838094,
+          "elapsed_s": 0.02138412499334663,
+          "timing_samples_s": [
+            0.02138412499334663,
+            0.02078041702043265,
+            0.019183124997653067
+          ],
+          "timing_median_s": 0.02078041702043265,
+          "repeat_statuses": [
+            "optimal",
+            "optimal",
+            "optimal"
+          ],
+          "repeat_objectives": [
+            6011.544848380946,
+            6011.544848380946,
+            6011.544848380946
+          ]
+        },
+        "highs_ipm": {
+          "status": "optimal",
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "elapsed_s": 0.002461249998304993,
+          "iterations": 18,
+          "crossover_iterations": 0,
+          "primal_residual": 5.820766091346741e-11,
+          "min_x": 0.0,
+          "objective": 6011.544848380945,
+          "dual_residual": 0.0,
+          "min_s": 0.0,
+          "gap": 0.0,
+          "objective_gap": 0.0,
+          "dual_objective": 6011.544848380945,
+          "timing_samples_s": [
+            0.002461249998304993,
+            0.00208583299536258,
+            0.00199216598412022
+          ],
+          "timing_median_s": 0.00208583299536258,
+          "repeat_statuses": [
+            "optimal",
+            "optimal",
+            "optimal"
+          ],
+          "repeat_objectives": [
+            6011.544848380945,
+            6011.544848380945,
+            6011.544848380945
+          ]
+        },
+        "highs_ds": {
+          "status": "optimal",
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "elapsed_s": 0.001460083993151784,
+          "iterations": 55,
+          "crossover_iterations": 0,
+          "primal_residual": 5.820766091346741e-11,
+          "min_x": 0.0,
+          "objective": 6011.544848380945,
+          "dual_residual": 0.0,
+          "min_s": 0.0,
+          "gap": 0.0,
+          "objective_gap": 0.0,
+          "dual_objective": 6011.544848380945,
+          "timing_samples_s": [
+            0.001460083993151784,
+            0.0013018330209888518,
+            0.001248750020749867
+          ],
+          "timing_median_s": 0.0013018330209888518,
+          "repeat_statuses": [
+            "optimal",
+            "optimal",
+            "optimal"
+          ],
+          "repeat_objectives": [
+            6011.544848380945,
+            6011.544848380945,
+            6011.544848380945
+          ]
+        },
+        "cg": {
+          "status": "optimal",
+          "iterations": 2015,
+          "center_steps": 5,
+          "elapsed_s": 1.3650305829942226,
+          "linear_s": 1.1592739639454521,
+          "cg_total_steps": 210670,
+          "cg_fallbacks": 1,
+          "fallback_reasons": {
+            "backsubstitution primal residual": 1
+          },
+          "step_protections": 0,
+          "primal_residual": 5.496985977515578e-09,
+          "min_x": 2.508688529467777e-10,
+          "objective": 6011.544848735624,
+          "dual_residual": 3.552713678800501e-15,
+          "min_s": 7.191958752391761e-15,
+          "gap": 9.99151285722058e-07,
+          "objective_gap": 9.991535989684053e-07,
+          "dual_objective": 6011.544847736471,
+          "timing_samples_s": [
+            1.3650305829942226,
+            1.3659685829770751,
+            1.3587722919764929
+          ],
+          "timing_median_s": 1.3650305829942226,
+          "repeat_statuses": [
+            "optimal",
+            "optimal",
+            "optimal"
+          ],
+          "repeat_objectives": [
+            6011.544848735624,
+            6011.544848735624,
+            6011.544848735624
+          ]
+        }
+      },
+      "verification": "outputs/A/verification.json"
+    }
+  ],
+  "status": "passed",
+  "repeats": 3,
+  "inputs": {
+    "data/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85",
+    "data/reuse_sources.csv": "13fba3d26b4d027c10b9e8146c2784d0ca02ebfa72dc35c4db7bad8b4b5b3826",
+    "data/source_user_lanes.csv": "9db31ec5074c10904d79db6b8c5bca8eacf9014972aba016b38494017ac33496",
+    "data/water_users.csv": "1f89af938a89ec02386201373f01a75635fb44467864874482caeef7c0282802"
+  },
+  "workflow_elapsed_s": 44.32101137499558
+}

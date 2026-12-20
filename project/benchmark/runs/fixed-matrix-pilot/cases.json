@@ -1,0 +1,226 @@
+[
+  {
+    "family": "blending_quality",
+    "id": "quality_binding",
+    "lanes": [
+      {
+        "capacity": 55,
+        "source_id": "low",
+        "unit_cost": 0.5,
+        "user_id": "boiler"
+      },
+      {
+        "capacity": 60,
+        "source_id": "low",
+        "unit_cost": 0.7,
+        "user_id": "wash"
+      },
+      {
+        "capacity": 60,
+        "source_id": "high",
+        "unit_cost": 0.8,
+        "user_id": "boiler"
+      },
+      {
+        "capacity": 65,
+        "source_id": "high",
+        "unit_cost": 0.2,
+        "user_id": "wash"
+      }
+    ],
+    "prompt": "为锅炉和冲洗两个用户分配再生水，建立使取水费、输水费和缺水惩罚之和最小的连续线性规划。水量单位为 m³，TDS 单位为 mg/L，取水、输水和缺水单价的单位为费用单位/m³。\n水源 low 的总量上限为 50，取水单价为 4，TDS 为 200。水源 high 的总量上限为 90，取水单价为 1，TDS 为 800。\n锅炉用户 boiler 的需求为 40，最低供水比例为 0.75，实际混合的 TDS 不得超过 350。冲洗用户 wash 的需求为 50，最低供水比例为 0.80，实际混合的 TDS 不得超过 900。\n可用线路（变量 ID、容量、输水单价）分别为 flow:low:boiler、55、0.5；flow:low:wash、60、0.7；flow:high:boiler、60、0.8；flow:high:wash、65、0.2。只允许通过这四条线路输水。每个水源的总输水不得超过其总量上限。\n每个用户的到水量与其缺水量之和须等于需求，实际到水量至少为需求乘最低供水比例。缺水量变量为 shortfall:boiler 和 shortfall:wash，缺水单价均为 12。混合 TDS 按各路实际到水量加权。零供水时水质不适用，仍检查最低供水。所有流量和缺水量连续且非负。",
+    "reference": {
+      "objective": 213.0,
+      "status": "optimal"
+    },
+    "shortfall_penalty": 12,
+    "sources": [
+      {
+        "capacity": 50,
+        "id": "low",
+        "quality": {
+          "tds": 200
+        },
+        "unit_cost": 4
+      },
+      {
+        "capacity": 90,
+        "id": "high",
+        "quality": {
+          "tds": 800
+        },
+        "unit_cost": 1
+      }
+    ],
+    "split": "heldout",
+    "title": "锅炉用水的混合水质",
+    "users": [
+      {
+        "demand": 40,
+        "id": "boiler",
+        "min_service_rate": 0.75,
+        "quality_limits": {
+          "tds": 350
+        }
+      },
+      {
+        "demand": 50,
+        "id": "wash",
+        "min_service_rate": 0.8,
+        "quality_limits": {
+          "tds": 900
+        }
+      }
+    ]
+  },
+  {
+    "family": "transport_capacity",
+    "id": "lane_binding",
+    "lanes": [
+      {
+        "capacity": 15,
+        "source_id": "east",
+        "unit_cost": 0.3,
+        "user_id": "boiler"
+      },
+      {
+        "capacity": 50,
+        "source_id": "east",
+        "unit_cost": 0.2,
+        "user_id": "rinse"
+      },
+      {
+        "capacity": 50,
+        "source_id": "west",
+        "unit_cost": 0.5,
+        "user_id": "boiler"
+      },
+      {
+        "capacity": 35,
+        "source_id": "west",
+        "unit_cost": 0.3,
+        "user_id": "yard"
+      },
+      {
+        "capacity": 30,
+        "source_id": "reserve",
+        "unit_cost": 0.2,
+        "user_id": "yard"
+      }
+    ],
+    "prompt": "为锅炉、冲洗和绿化三个用户分配再生水，建立使取水费、输水费和缺水惩罚之和最小的连续线性规划。水量单位为 m³，TDS 单位为 mg/L，取水、输水和缺水单价的单位为费用单位/m³。\n水源 east 的总量上限为 100，取水单价为 1.1，TDS 为 300。水源 west 的对应数据为 70、3.0、450，水源 reserve 的对应数据为 60、2.3、400。\n各用户（ID、需求、最低供水比例、混合 TDS 上限）分别为锅炉 boiler、45、0.80、600；冲洗 rinse、35、0.70、700；绿化 yard、20、0.85、900。\n可用线路（变量 ID、容量、输水单价）分别为 flow:east:boiler、15、0.3；flow:east:rinse、50、0.2；flow:west:boiler、50、0.5；flow:west:yard、35、0.3；flow:reserve:yard、30、0.2。只允许通过这五条线路输水。每个水源的总输水不得超过其总量上限。\n每个用户的到水量与其缺水量之和须等于需求，实际到水量至少为需求乘最低供水比例。缺水量变量为 shortfall:boiler、shortfall:rinse、shortfall:yard，缺水单价均为 15。混合 TDS 按各路实际到水量加权。零供水时水质不适用，仍检查最低供水。所有流量和缺水量连续且非负。",
+    "reference": {
+      "objective": 221.5,
+      "status": "optimal"
+    },
+    "shortfall_penalty": 15,
+    "sources": [
+      {
+        "capacity": 100,
+        "id": "east",
+        "quality": {
+          "tds": 300
+        },
+        "unit_cost": 1.1
+      },
+      {
+        "capacity": 70,
+        "id": "west",
+        "quality": {
+          "tds": 450
+        },
+        "unit_cost": 3.0
+      },
+      {
+        "capacity": 60,
+        "id": "reserve",
+        "quality": {
+          "tds": 400
+        },
+        "unit_cost": 2.3
+      }
+    ],
+    "split": "heldout",
+    "title": "低价水源到锅炉的窄管线",
+    "users": [
+      {
+        "demand": 45,
+        "id": "boiler",
+        "min_service_rate": 0.8,
+        "quality_limits": {
+          "tds": 600
+        }
+      },
+      {
+        "demand": 35,
+        "id": "rinse",
+        "min_service_rate": 0.7,
+        "quality_limits": {
+          "tds": 700
+        }
+      },
+      {
+        "demand": 20,
+        "id": "yard",
+        "min_service_rate": 0.85,
+        "quality_limits": {
+          "tds": 900
+        }
+      }
+    ]
+  },
+  {
+    "family": "minimum_service",
+    "id": "minimum_infeasible",
+    "lanes": [
+      {
+        "capacity": 55,
+        "source_id": "reuse",
+        "unit_cost": 0.2,
+        "user_id": "cooling"
+      },
+      {
+        "capacity": 45,
+        "source_id": "reuse",
+        "unit_cost": 0.4,
+        "user_id": "wash"
+      }
+    ],
+    "prompt": "一个再生水源同时给冷却和冲洗用户供水。建立使取水费、输水费和缺水惩罚之和最小的连续线性规划，并判断是否有满足全部业务规则的方案。水量单位为 m³，TDS 单位为 mg/L，取水、输水和缺水单价的单位为费用单位/m³。\n水源 reuse 的总量上限为 60，取水单价为 1.8，TDS 为 420。冷却用户 cooling 的需求为 50，最低供水比例为 0.80，混合 TDS 上限为 600。冲洗用户 wash 的需求为 40，最低供水比例为 0.75，混合 TDS 上限为 700。\n可用线路（变量 ID、容量、输水单价）分别为 flow:reuse:cooling、55、0.2；flow:reuse:wash、45、0.4。只允许通过这两条线路输水，且两条线路之和不得超过水源总量上限。\n每个用户的到水量与其缺水量之和须等于需求，实际到水量至少为需求乘最低供水比例。缺水量变量为 shortfall:cooling 和 shortfall:wash，缺水单价均为 15。混合 TDS 按实际到水量加权。零供水时水质不适用，仍检查最低供水。所有流量和缺水量连续且非负。",
+    "reference": {
+      "objective": null,
+      "status": "infeasible"
+    },
+    "shortfall_penalty": 15,
+    "sources": [
+      {
+        "capacity": 60,
+        "id": "reuse",
+        "quality": {
+          "tds": 420
+        },
+        "unit_cost": 1.8
+      }
+    ],
+    "split": "heldout",
+    "title": "共用水源下的最低供水要求",
+    "users": [
+      {
+        "demand": 50,
+        "id": "cooling",
+        "min_service_rate": 0.8,
+        "quality_limits": {
+          "tds": 600
+        }
+      },
+      {
+        "demand": 40,
+        "id": "wash",
+        "min_service_rate": 0.75,
+        "quality_limits": {
+          "tds": 700
+        }
+      }
+    ]
+  }
+]

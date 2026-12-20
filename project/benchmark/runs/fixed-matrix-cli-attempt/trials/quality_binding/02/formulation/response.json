@@ -1,0 +1,12 @@
+{
+  "elapsed_s": 120.355,
+  "exit_code": null,
+  "model_requested": "gpt-5.6-sol",
+  "request_sha256": "5bdf8ae37370c9ac26aa43680ab04c77e15eda22b81513cba446f9a08294e1f2",
+  "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "started_utc": "2026-12-15T05:48:44.837228+00:00",
+  "stop_reason": "timeout",
+  "text": "",
+  "tools": [],
+  "usage": null
+}

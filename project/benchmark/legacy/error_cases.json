@@ -1,0 +1,218 @@
+{
+  "record_type": "historical_reported_examples",
+  "source_manifest": "provenance.json",
+  "git_commit": "historical-snapshot",
+  "cases": [
+    {
+      "model": "Qwen Flash",
+      "task": "JP",
+      "method": "M",
+      "strict_status": "structure",
+      "sources": [
+        {
+          "id": "reading_pdf",
+          "page": 21
+        },
+        {
+          "id": "showcase_html",
+          "locator": "script#evidence → risk"
+        },
+        {
+          "id": "display_code",
+          "locator": "risk[fixes]"
+        }
+      ],
+      "reported_error": "将三个情形的风险约束 w ≥ 应急水量写成 w ≤ 应急水量。",
+      "reported_understated_risk_cost": 98.55,
+      "variants": [
+        {
+          "display_mask": 0,
+          "corrected_row_numbers": [],
+          "matrix_objective": 257.2285573415207,
+          "recomputed_business_cost": 355.7785573415207,
+          "model_peak_hundred_tonnes": 0.0,
+          "emergency_supply_by_scenario_hundred_tonnes": [
+            0.0,
+            8.041632653061214,
+            32.85000000000001
+          ],
+          "actual_peak_hundred_tonnes": 32.85000000000001,
+          "peak_error_hundred_tonnes": 32.85000000000001,
+          "passed_business_verification": false
+        },
+        {
+          "display_mask": 1,
+          "corrected_row_numbers": [
+            23
+          ],
+          "matrix_objective": 257.2285573415207,
+          "recomputed_business_cost": 355.7785573415207,
+          "model_peak_hundred_tonnes": 0.0,
+          "emergency_supply_by_scenario_hundred_tonnes": [
+            0.0,
+            8.041632653061214,
+            32.85000000000001
+          ],
+          "actual_peak_hundred_tonnes": 32.85000000000001,
+          "peak_error_hundred_tonnes": 32.85000000000001,
+          "passed_business_verification": false
+        },
+        {
+          "display_mask": 2,
+          "corrected_row_numbers": [
+            24
+          ],
+          "matrix_objective": 277.2049883558454,
+          "recomputed_business_cost": 385.07140940847705,
+          "model_peak_hundred_tonnes": 3.105473684210528,
+          "emergency_supply_by_scenario_hundred_tonnes": [
+            3.105473684210528,
+            3.105473684210528,
+            39.06094736842107
+          ],
+          "actual_peak_hundred_tonnes": 39.06094736842107,
+          "peak_error_hundred_tonnes": 35.95547368421054,
+          "passed_business_verification": false
+        },
+        {
+          "display_mask": 3,
+          "corrected_row_numbers": [
+            23,
+            24
+          ],
+          "matrix_objective": 275.5049065025009,
+          "recomputed_business_cost": 374.97055867641393,
+          "model_peak_hundred_tonnes": 3.999999999999986,
+          "emergency_supply_by_scenario_hundred_tonnes": [
+            2.1526086956521553,
+            3.999999999999986,
+            37.155217391304355
+          ],
+          "actual_peak_hundred_tonnes": 37.155217391304355,
+          "peak_error_hundred_tonnes": 33.15521739130437,
+          "passed_business_verification": false
+        },
+        {
+          "display_mask": 4,
+          "corrected_row_numbers": [
+            25
+          ],
+          "matrix_objective": 304.0288230088498,
+          "recomputed_business_cost": 392.0188230088496,
+          "model_peak_hundred_tonnes": 5.570000000000029,
+          "emergency_supply_by_scenario_hundred_tonnes": [
+            5.570000000000029,
+            34.899999999999984,
+            5.570000000000029
+          ],
+          "actual_peak_hundred_tonnes": 34.899999999999984,
+          "peak_error_hundred_tonnes": 29.329999999999956,
+          "passed_business_verification": false
+        },
+        {
+          "display_mask": 5,
+          "corrected_row_numbers": [
+            23,
+            25
+          ],
+          "matrix_objective": 291.54878128950713,
+          "recomputed_business_cost": 368.0573527180785,
+          "model_peak_hundred_tonnes": 6.900000000000013,
+          "emergency_supply_by_scenario_hundred_tonnes": [
+            2.1264285714286046,
+            32.40285714285713,
+            6.900000000000013
+          ],
+          "actual_peak_hundred_tonnes": 32.40285714285713,
+          "peak_error_hundred_tonnes": 25.502857142857117,
+          "passed_business_verification": false
+        },
+        {
+          "display_mask": 6,
+          "corrected_row_numbers": [
+            24,
+            25
+          ],
+          "matrix_objective": 388.0855683278995,
+          "recomputed_business_cost": 388.0855683278994,
+          "model_peak_hundred_tonnes": 20.054105263157894,
+          "emergency_supply_by_scenario_hundred_tonnes": [
+            20.054105263157894,
+            20.054105263157897,
+            20.054105263157897
+          ],
+          "actual_peak_hundred_tonnes": 20.054105263157897,
+          "peak_error_hundred_tonnes": 3.552713678800501e-15,
+          "passed_business_verification": false
+        },
+        {
+          "display_mask": 7,
+          "corrected_row_numbers": [
+            23,
+            24,
+            25
+          ],
+          "matrix_objective": 319.4023498835585,
+          "recomputed_business_cost": 319.4023498835585,
+          "model_peak_hundred_tonnes": 20.054105263157894,
+          "emergency_supply_by_scenario_hundred_tonnes": [
+            0.0,
+            20.054105263157897,
+            20.054105263157897
+          ],
+          "actual_peak_hundred_tonnes": 20.054105263157897,
+          "peak_error_hundred_tonnes": 3.552713678800501e-15,
+          "passed_business_verification": true
+        }
+      ],
+      "raw_response_available": false
+    },
+    {
+      "model": "Qwen3.8 Flash Next",
+      "task": "JD",
+      "method": "C",
+      "strict_status": "structure",
+      "sources": [
+        {
+          "id": "reading_pdf",
+          "page": 21
+        }
+      ],
+      "reported_error": "省略平日 S 厂和预警日 R 厂的两条供水上限。",
+      "reported_equivalent_on_original_input": true,
+      "reported_implied_limits_hundred_tonnes": {
+        "normal_S": 54,
+        "alert_R": 60
+      },
+      "reported_original_daily_supply_limit_hundred_tonnes": 90,
+      "reported_supply_stress": {
+        "new_limits_hundred_tonnes": 25,
+        "omitting_model_cost_rounded": 307.9125,
+        "complete_model_cost_rounded": 421.075,
+        "old_dispatch_overuse_per_scenario_approx_hundred_tonnes": 11.1216
+      },
+      "raw_response_available": false
+    },
+    {
+      "model": "GLM 5.3 Flash",
+      "task": "JT",
+      "method": "M",
+      "strict_status": "truncated",
+      "sources": [
+        {
+          "id": "results_csv"
+        },
+        {
+          "id": "reading_pdf",
+          "page": 21
+        }
+      ],
+      "reported_comparison": {
+        "C": "correct",
+        "R": "correct",
+        "M": "truncated"
+      },
+      "raw_response_available": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": [
+    "A/ipm: enforced all three Newton residual gates and reproduced archived x/y/s exactly",
+    "A/cg: enforced all three Newton residual gates and reproduced archived x/y/s exactly",
+    "B/ipm: enforced all three Newton residual gates and reproduced archived x/y/s exactly"
+  ]
+}

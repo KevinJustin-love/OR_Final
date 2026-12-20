@@ -1,0 +1,28 @@
+{
+  "archive": "工业再生水分配_大作业完整包.zip",
+  "archive_sha256": "55d4f48d7b3c89ddec430d02fc7dc5d5e2eacfc411007798478228b86fe5ee87",
+  "files": {
+    "data/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85",
+    "data/reuse_sources.csv": "13fba3d26b4d027c10b9e8146c2784d0ca02ebfa72dc35c4db7bad8b4b5b3826",
+    "data/source_user_lanes.csv": "9db31ec5074c10904d79db6b8c5bca8eacf9014972aba016b38494017ac33496",
+    "data/water_users.csv": "1f89af938a89ec02386201373f01a75635fb44467864874482caeef7c0282802",
+    "test_cases/B/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85",
+    "test_cases/B/reuse_sources.csv": "025c2fb24e4e0478ed9ab072b45379a97729580e2c52b27605623dbb4564e2f8",
+    "test_cases/B/source_user_lanes.csv": "9db31ec5074c10904d79db6b8c5bca8eacf9014972aba016b38494017ac33496",
+    "test_cases/B/water_users.csv": "1f89af938a89ec02386201373f01a75635fb44467864874482caeef7c0282802",
+    "test_cases/C/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85",
+    "test_cases/C/reuse_sources.csv": "13fba3d26b4d027c10b9e8146c2784d0ca02ebfa72dc35c4db7bad8b4b5b3826",
+    "test_cases/C/source_user_lanes.csv": "5ee6902e266e980f9a6df9a13bac9de779693cc2539cb076ea790b51011acbfe",
+    "test_cases/C/water_users.csv": "1f89af938a89ec02386201373f01a75635fb44467864874482caeef7c0282802",
+    "test_cases/D1/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85",
+    "test_cases/D1/reuse_sources.csv": "13fba3d26b4d027c10b9e8146c2784d0ca02ebfa72dc35c4db7bad8b4b5b3826",
+    "test_cases/D1/source_user_lanes.csv": "9db31ec5074c10904d79db6b8c5bca8eacf9014972aba016b38494017ac33496",
+    "test_cases/D1/water_users.csv": "8e46e7742c42a51240b6c6c73259af5d8c6c8d2afbdf6df897fcbb10e3c520fe",
+    "test_cases/D2/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85",
+    "test_cases/D2/reuse_sources.csv": "13fba3d26b4d027c10b9e8146c2784d0ca02ebfa72dc35c4db7bad8b4b5b3826",
+    "test_cases/D2/source_user_lanes.csv": "668a2f3b1463f8aad1f9fc8a85d26ed84266d5f1831bcb47c4f1c0188abdd23d",
+    "test_cases/D2/water_users.csv": "1f89af938a89ec02386201373f01a75635fb44467864874482caeef7c0282802",
+    "test_cases/E/model.json": "0ed7abe1603437dc3ac8f88decaab2ede151de8da5d6499a5808381cfe7ff4f8",
+    "test_cases/E/说明.md": "bd66b24e5bda784738972a540d519f9cb5ceaf64990d76e59b666d190da2f4f5"
+  }
+}

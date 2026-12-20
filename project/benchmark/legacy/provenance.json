@@ -1,0 +1,152 @@
+{
+  "record_type": "historical_export",
+  "scope": "first-attempt JD/JT/JP C/R/M outcomes",
+  "sources": {
+    "results_csv": {
+      "file": "ReWater-results.csv",
+      "sha256": "a1579bc699692d7ce5ae7ae7a7abead9307d8018dc9b6ddde449e461f52fd037"
+    },
+    "replay_zip": {
+      "file": "ReWater-replay.zip",
+      "sha256": "348d0b21b4e286ca9a0fb3cd19a55d3aa08fea2f9f8dac3438f99ad68841a9ca"
+    }
+  },
+  "replay_zip_members": {
+    "results.csv": "a1579bc699692d7ce5ae7ae7a7abead9307d8018dc9b6ddde449e461f52fd037",
+    "README.md": "66c1aaa8e6f3770d9366e96c5b97ff8a91aae65873d6bd561688a0c030c426ce",
+    "replay.py": "b8714a1656f20d949be3397bb9752ab272395c9abad02fc94001fe64dc751fc4",
+    "project/src/reserve_reference.py": "389b288a3e776799d1711a27e77a06bc393e445d014475364eadeb6e8bbb1ba6",
+    "project/data_goal/holdout.json": "27fe30120462365ac8c756b15395e4e9633923cfa16144c59f19dbcd48a16438",
+    "project/data_goal/pipe.json": "2eb226c89090e25da292667ef53ee95fe699f773ad20d2c6857e97789e0d99ea",
+    "project/data_goal/relax.json": "4123c2269f38300c8babcf6026f404b54d67664236126ccc6141b30355c7eefc",
+    "project/evidence/goal/checks.json": "b09bcdfeeb903ccc1eb82e2c531285f50689f63709985fad9a31f9cd6ea01e04"
+  },
+  "result_file": "results.csv",
+  "status_keys": {
+    "correct": "按原实验的严格口径通过",
+    "truncated": "原记录判为截断",
+    "structure": "原记录判为结构不符",
+    "missing": "R 缺少可用于原矩阵重算的记录"
+  },
+  "method_keys": {
+    "C": "闭卷提交模型、目标和完整解",
+    "R": "复用 C 的原矩阵重算，无额外模型请求",
+    "M": "另一个请求只提交模型，由程序求解"
+  },
+  "cases": {
+    "JD": {
+      "role": "开发题",
+      "full_reference_input_member": null,
+      "reference_check_key": "development"
+    },
+    "JT": {
+      "role": "留出题",
+      "full_reference_input_member": "project/data_goal/holdout.json",
+      "reference_check_key": "holdout"
+    },
+    "JP": {
+      "role": "同一留出数据加 15% 共用管线限制",
+      "full_reference_input_member": "project/data_goal/pipe.json",
+      "reference_check_key": "pipe"
+    }
+  },
+  "configuration_labels_from_exporter": {
+    "Astra 6.3": "gpt-6.3-astra",
+    "Neon XHigh": "gemini-4-neon-xhigh",
+    "Opus 5.5 High": "claude-opus-5-5-high",
+    "DeepSeek Flash": "deepseek-flash",
+    "Qwen Flash": "qwen-flash",
+    "Qwen3.8 Flash Next": "qwen3.8-flash-next",
+    "GLM 5.3 Flash": "glm-5.3-flash"
+  },
+  "not_tested": [
+    {
+      "model": "Astra 6.3",
+      "task": "JD",
+      "source": {
+        "id": "reading_pdf",
+        "page": 20
+      }
+    }
+  ],
+  "summary_from_results_csv": {
+    "groups": 20,
+    "status_counts": {
+      "C": {
+        "correct": 12,
+        "truncated": 7,
+        "structure": 1
+      },
+      "R": {
+        "correct": 12,
+        "missing": 7,
+        "structure": 1
+      },
+      "M": {
+        "correct": 17,
+        "structure": 1,
+        "truncated": 2
+      }
+    },
+    "by_task": {
+      "JD": {
+        "groups": 6,
+        "strict_passes": {
+          "C": 4,
+          "R": 4,
+          "M": 6
+        }
+      },
+      "JT": {
+        "groups": 7,
+        "strict_passes": {
+          "C": 4,
+          "R": 4,
+          "M": 6
+        }
+      },
+      "JP": {
+        "groups": 7,
+        "strict_passes": {
+          "C": 4,
+          "R": 4,
+          "M": 5
+        }
+      }
+    },
+    "C_to_M": {
+      "gained_passes": 6,
+      "lost_passes": 1,
+      "gains_from_C_truncation": 5
+    }
+  },
+  "reported_equivalence_passes": {
+    "source": {
+      "id": "reading_pdf",
+      "page": 20
+    },
+    "JD": {
+      "C": 5,
+      "M": 6
+    },
+    "JT": {
+      "C": 4,
+      "M": 6
+    },
+    "JP": {
+      "C": 4,
+      "M": 5
+    }
+  },
+  "availability_in_inspected_exports": {
+    "exact_original_prompts": "not_located",
+    "raw_C_and_M_responses": "not_located",
+    "per_request_response_ids_usage_sampling_and_finish_metadata": "not_located",
+    "original_C_and_M_matrices_and_raw_R_replay_logs": "not_located",
+    "per_case_grading_traces": "not_located",
+    "full_JD_reference_input": "not_located",
+    "private_dataset_accessed": false,
+    "private_dataset_revision_reported_in_showcase": "c16d13e9fbe3e4dc318c3c2e36c369a84b4499a7"
+  },
+  "new_model_calls": 0
+}

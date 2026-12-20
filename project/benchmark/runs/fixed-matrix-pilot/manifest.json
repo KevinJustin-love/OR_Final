@@ -1,0 +1,28 @@
+{
+  "capture_method": "fresh Codex collaboration sessions; no inherited conversation or reference answers; no tool use requested",
+  "case_snapshot_sha256": "9e86db6b476df8168297a254a1b22f5dad70746f706c760b78131894639e8784",
+  "model": "Codex collaboration, inherited session model; exact serving ID, token limits and usage unavailable",
+  "protocol": "rewater-fixed-matrix-v1",
+  "repeats": 1,
+  "scipy": "1.18.1",
+  "separate_cli_attempt": "../fixed-matrix-cli-attempt",
+  "source_hashes": {
+    "cases.py": "e76a12ecfbe562465c502e776a6fbda3b185a208a5e751f3a7da18ba6a13d764",
+    "grader.py": "0182decd903b654c07147c32eb07b27c203fc91386f3a852732a24b9027656fd",
+    "run.py": "c250bcf6ece6d56c3530e5c81c57f7cf4036273bb9941b41d0d1920ba1446bf0"
+  },
+  "trials": [
+    {
+      "case_id": "quality_binding",
+      "path": "trials/quality_binding/01"
+    },
+    {
+      "case_id": "lane_binding",
+      "path": "trials/lane_binding/01"
+    },
+    {
+      "case_id": "minimum_infeasible",
+      "path": "trials/minimum_infeasible/01"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "settings": 390096,
+  "full": true,
+  "capacities": 81,
+  "penalties": 16,
+  "pipe_limits": 301,
+  "max_iterations": 24,
+  "largest_absolute_errors": {
+    "objective": 5.684341886080801e-13,
+    "raw_constraint": 1.8189894035458565e-12,
+    "business": 2.842170943040401e-14,
+    "dual_gap": 4.433786671143025e-12,
+    "dual_feasibility": 6.572520305780927e-14,
+    "cost_recomputed": 3.410605131648481e-13
+  },
+  "simplex_sha256": "92210c4e2960d9b40ea5cc8a2ff3f2c6194d5385463d84501fd346fd5b44f1ef",
+  "demo_sha256": "b63b0e7fdfe6ccd97d841701e6f177f44905703fe4a5f66b13b94bc03b8a814e"
+}

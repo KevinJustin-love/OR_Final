@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://kevinjustin-love.github.io/OR_Final/">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; script-src 'sha256-@@DIGEST@@'; img-src data:; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="ReWater studies language models, linear programming and independent checks for industrial water reuse.">
+<title>ReWater · Can Language Models Plan Industrial Water Reuse?</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,@@FAV@@">
+<style>@@STYLE@@</style>
+</head>
+<body id="top">
+<a href="#main" class="skip">[[Skip to content|跳到正文]]</a>
+<header class="mast">
+<div class="wrap navrow">
+<a href="#top" class="brand" aria-label="ReWater">@@MARK@@ReWater</a>
+<nav id="links" data-label="Sections|章节">
+<a href="#demo">[[Demo|演示]]</a><a href="#method">[[Architecture|架构]]</a><a href="#results">[[Results|结果]]</a><a href="#benchmark">[[Benchmark|基准]]</a>
+</nav>
+<div class="tools">
+<div class="switch" role="group" data-label="Language|语言"><button type="button" id="en" aria-pressed="true" lang="en" aria-label="EN · English">EN</button><button type="button" id="zh" aria-pressed="false" lang="zh-Hans" aria-label="中文">中文</button></div>
+<button id="menu" class="iconBtn" aria-controls="links" aria-expanded="false" data-label="Section menu|章节菜单">@@MENU@@</button>
+</div>
+</div>
+</header>
+<main id="main">
+<div class="hero">
+@@CONTOURS@@
+<div class="wrap">
+<p class="eyebrow"><i></i>[[Operations research|运筹学]] <span class="dot">/</span> [[December 2026|2026 年 12 月]]<i></i></p>
+<h1>[[Can Language Models Plan|大语言模型能规划好]]<br><em>[[Industrial Water Reuse?|工业再生水分配吗？]]</em></h1>
+<div class="authors">[[Linear programming|线性规划]]<i></i>[[Language models|语言模型]]<i></i>[[Independent checks|独立验算]]</div>
+<div class="resources">
+<a class="button primary" id="github" href="https://github.com/KevinJustin-love/OR_Final" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2.05c-3.06.66-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.68.08-.67.08-.67 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.58 1.19 3.21.91.1-.71.39-1.19.7-1.46-2.44-.28-5.01-1.22-5.01-5.44 0-1.2.43-2.18 1.14-2.95-.12-.28-.5-1.4.1-2.91 0 0 .93-.3 3.03 1.13a10.46 10.46 0 0 1 5.5 0c2.1-1.43 3.02-1.13 3.02-1.13.61 1.51.23 2.63.11 2.91.71.77 1.14 1.75 1.14 2.95 0 4.23-2.58 5.15-5.03 5.43.4.34.75 1.01.75 2.04v3.01c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"/></svg>GitHub</a>
+<a class="button datasetLink" id="hf" href="https://huggingface.co/datasets/KevinJustin/rewater-or-bench" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🤗</span>Hugging Face</a>
+<a class="button" id="code" download="ReWater-replay.zip">@@DOWNLOAD@@[[Replay kit|复现包]]</a>
+<a class="button demoLink" href="#demo">@@PLAY@@[[Try demo|体验演示]]</a>
+</div>
+</div>
+</div>
+<div class="wrap">
+<div class="tldr"><b>TL;DR</b><p>[[We tested how language models allocate water under uncertain supply. With a solver handling the calculations, |我们测试了大语言模型如何在供水不确定时分配再生水。交给求解器计算时，]]<strong>[[17 of 20|20 次中有 17 次]]</strong>[[ submissions passed, compared with |通过验收，闭卷自行求解时为 ]]<strong>[[12 of 20|12 次]]</strong>[[ in closed-book trials. Five of six new passes followed a truncated answer.|。六组新增通过中，五组原先截断。]] <a href="#results" class="textlink">[[See results|查看结果]]&nbsp;↓</a></p></div>
+<section id="demo" class="demo" aria-labelledby="demoTitle">
+<div class="instrument">
+<div class="diagram">
+<div class="figTop"><h2 id="demoTitle"><i class="led"></i>[[Live dispatch|实时调度]]</h2>
+<div class="sceneGroup" role="group" data-label="Supply scenario|供水情形"><button data-scene="2">[[Morning|早班]]</button><button data-scene="1" aria-pressed="true">[[Midday|中班]]</button><button data-scene="0">[[Evening|晚班]]</button></div></div>
+<div class="draw">@@NETWORK@@</div>
+<div class="legend"><div><span class="sample east"></span>[[East|东厂]]</div><div><span class="sample west"></span>[[West|西厂]]</div><div><span class="sample back"></span>[[Emergency|应急水]]</div>
+<span class="unit">[[100 t per unit|单位为百吨]]</span>
+<button id="motion" class="iconBtn" type="button" aria-pressed="true" data-label="Animate flows|显示流动动画">@@PAUSE@@</button></div>
+</div>
+<div class="control">
+<div class="line"><label for="share">[[Shared pipe limit|共用管线上限]]</label><button type="button" id="reset" class="reset">@@RESET@@[[Reset|重置]]</button></div>
+<div class="limitLine"><output id="shareOut" for="share">15%</output><span>[[of demand|占总需求比例]]</span></div>
+<input id="share" type="range" min="0" max="30" step="0.1" value="15" aria-describedby="hint">
+<div class="lims"><span>0%</span><span>15%</span><span>30%</span></div>
+<p id="hint">[[The two crossing routes share a pipe. Drag to solve the new allocation in your browser.|两条交叉线路共用一条管线。拖动上限，浏览器会在本地重新求解。]]</p>
+<div class="costTop"><div class="costLabel">[[Minimum total cost|最低总费用]]</div><strong id="cost">319.40</strong><span id="delta"></span></div>
+<svg id="costPlot" viewBox="0 0 310 111" role="img" data-label="Total cost by shared pipe limit|总费用随共用管线上限变化"></svg>
+<div class="presets"><button type="button" data-level="15">[[Original · 15%|原题 · 15%]]</button><button type="button" data-level="20">[[Compare · 20%|对照 · 20%]]</button></div>
+<p class="visuallyHidden" id="announcement" role="status"></p>
+</div>
+</div>
+<details id="tuning">
+<summary><span class="settingsLabel">@@SLIDERS@@[[Model settings|模型参数]]</span><span id="params"></span>@@CHEV@@</summary>
+<div class="paramBody">
+<div><div class="line"><label for="capacity">[[Shared storage|共享库容]]</label><output for="capacity" id="capacityOut">42</output></div>
+<input id="capacity" type="range" min="0" max="80" step="1" value="42">
+<p class="small">[[The plants reserve up to this much water before the shift is known. Each unit is 100 tonnes.|情形揭晓前，两厂备水量之和不超过此上限。每单位为 100 吨。]]</p></div>
+<div><div class="line"><label for="risk">[[Peak penalty|峰值罚金系数]]</label><output for="risk" id="riskOut">3</output></div>
+<input id="risk" type="range" min="0.5" max="8" step="0.5" value="3">
+<p class="small">[[The largest emergency volume across the three shifts is multiplied by this coefficient.|三种班次中最大的应急补水量乘以这一系数，计入总费用。]]</p></div>
+<div id="settingResult"><span class="small" id="customNote"></span><strong id="currentSettingCost"></strong></div>
+</div>
+</details>
+<p role="alert" id="solverError" hidden></p>
+<div class="figCaption">
+<p><b>[[Figure 1.|图 1]]</b> [[The park reserves water before it knows the shift. Switching shifts changes the routes. Total cost covers all three scenarios, including storage, expected delivery and a penalty for peak emergency use.|园区先备水，再按实际发生的班次调度。切换班次可查看不同的送水路线。总费用综合三种情形，包含备水费、期望送水费和最大应急用水量的罚金。]]</p>
+<button id="inspect" type="button" aria-expanded="false" aria-controls="details">[[Inspect solution|查看验算]]@@CHEV@@</button>
+</div>
+<div id="details" hidden>
+<div class="minihead"><h3>[[Where the water goes|水量流向]]</h3><span id="sceneInfo"></span></div>
+<div class="checks">
+<div class="tableBlock"><table><caption>[[Dispatch in hundreds of tonnes|调度量（百吨）]]</caption><thead><tr><th>[[Source|水源]]</th><th>[[Cooling|冷却]]</th><th>[[Washing|清洗]]</th><th>[[Total|合计]]</th></tr></thead><tbody id="flows"></tbody></table></div>
+<div class="tableBlock"><table><caption>[[Concentration / limit (mg/L)|实际浓度 / 上限（mg/L）]]</caption><thead><tr><th>[[Indicator|指标]]</th><th>[[Cooling|冷却]]</th><th>[[Washing|清洗]]</th></tr></thead><tbody id="quality"></tbody></table></div>
+</div>
+<div class="checks statRow"><dl id="reserve"></dl><dl id="breakdown"></dl></div>
+<p class="explain" id="why"></p>
+<div class="certificate" id="certificate"></div>
+<p class="small">[[The browser solves a reduced linear program using primal simplex. We check the dual bound and rebuild the cost and water quality from the flows. The chart connects whole-percentage optima. Costs have no specified currency.|浏览器通过原始单纯形法求解消元后的线性规划，并核对对偶界，从实际流量复算费用与水质。曲线连接各整数档的最优值，原题未指定币种。]]</p>
+<p class="small validation">[[We cross-checked all 390,096 slider settings against a separate 21-variable formulation. The largest absolute cost difference was 5.68 × 10⁻¹³. These checks cover 301 pipe limits, 81 capacities and 16 penalty rates. They are excluded from the model scores.|全部 390,096 组滑块设置均与独立的 21 变量模型交叉核验，费用最大绝对差为 5.68 × 10⁻¹³。测试覆盖 301 档管线比例、81 档库容和 16 档罚金系数，不计入语言模型成绩。]]</p>
+<details id="model" class="disclosure">
+<summary>[[What does the optimizer minimize?|求解器优化的是什么？]]@@CHEV@@</summary>
+<p>[[Before the shift is known, reserve E units at the East plant and W at the West plant. One unit is 100 tonnes. All flows and reserves are nonnegative.|班次揭晓前，在东、西两厂分别备水 E 和 W。每单位为 100 吨，备水与流量均非负。]]</p>
+<div class="mathLine"><span>min　1.7 E + 0.8 W + ∑<sub>s</sub> p<sub>s</sub> (1.2 e<sub>s</sub> + 0.7 w<sub>s</sub> + 9 q<sub>s</sub>) + <b id="feeCoef"></b> Q</span></div>
+<p>[[In shift s, the East, West and emergency sources deliver totals eₛ, wₛ and qₛ. Weight the delivery cost by the probability pₛ. The peak Q must cover qₛ in every shift.|班次 s 下东厂、西厂和应急水的送水总量依次为 eₛ、wₛ、qₛ。每班送水费按发生概率 pₛ 加权。峰值 Q 至少要覆盖各班的应急用量 qₛ。]]</p>
+<table><caption class="visuallyHidden">[[Scenario inputs in hundreds of tonnes|各情形输入，单位百吨]]</caption><thead><tr>
+<th scope="col">[[Shift|班次]]</th><th scope="col"><span class="longKey">[[Probability|概率]]</span><span class="shortKey">p<sub>s</sub></span></th><th scope="col">[[East / West|东厂 / 西厂]]<br>[[supply|供给]]</th><th scope="col">[[Cooling / washing|冷却 / 清洗]]<br>[[demand|需求]]</th>
+</tr></thead><tbody id="shiftInputs"></tbody></table>
+<ul>
+<li>[[Reserves share a tank. |两厂共用库容。]] E + W ≤ <b id="storeCoef"></b>[[. East keeps 98% of its reserve and West keeps 92%. Add those amounts to the available supply in each shift.|。东厂和西厂分别保留备水的 98% 和 92%，留存量加入相应班次各厂的可用供给。]]</li>
+<li>[[Meet both demands exactly. East to washing and West to cooling together may use at most |两处需求均须恰好满足。东厂到清洗与西厂到冷却的总水量最多占当班总需求的 ]]<b id="pipeCoef"></b>[[ of the shift’s demand.|。]]</li>
+<li>[[Check the volume-weighted concentrations at each workshop against the limits above. Chloride and ammonia nitrogen are (40, 12) at East, (280, 2) at West and (40, 2) in emergency water, in mg/L.|各车间混合后的浓度按水量加权，须满足上表限值。东厂、西厂、应急水的氯离子与氨氮浓度依次为 (40, 12)、(280, 2)、(40, 2)，单位均为 mg/L。]]</li>
+</ul>
+</details>
+<button type="button" class="textlink" id="savePlan">@@DOWNLOAD@@[[Download this solution (JSON)|下载本次解（JSON）]]</button>
+</div>
+</section>
+<section id="method" class="chapter" aria-labelledby="methodTitle">
+<div class="kicker">01 <span></span> [[Architecture|核心架构]]</div>
+<h2 id="methodTitle">[[What makes a plan trustworthy?|怎样确认调度方案可信？]]</h2>
+<p class="lead">[[The solver optimizes a linear program (LP). If one coefficient is wrong, an optimal plan can breach a water quality limit. We use the original supply data to check each plan.|求解器负责优化线性规划（LP）。哪怕只有一个系数写错，最优调度也可能导致水质超标。验收前，我们从原始供水数据出发，逐一复核候选方案。]]</p>
+<figure class="architecture">
+<div class="wideArch">@@ARCH@@</div><div class="smallArch">@@ARCHM@@</div>
+<figcaption><b>[[Figure 2.|图 2]]</b> [[The course workflow combines deterministic modeling with simplex and interior-point solvers. A language model summarizes verified results in case A and proposes a restricted repair in case E.|课程工作流以确定性程序建模，调用单纯形法和内点法。语言模型在场景 A 归纳验算结果，在场景 E 提出限定范围内的修复。]]</figcaption>
+</figure>
+<div class="caseStudy">
+<div>
+<div class="smallTag">[[Case E · Model repair|场景 E · 模型修复]]</div>
+<h3>[[Seven coefficients, one failed check|七个系数引发的水质超标]]</h3>
+<p>[[Two solvers agreed on the optimum. Recomputing dissolved solids for user 12 revealed a violation of 46.68 mg/L. We corrected seven coefficients in one constraint and solved again.|两种算法给出相同的最优费用。按原始数据回算后，发现用户 12 的总溶解性固体浓度超出上限 46.68 mg/L。修正同一条约束里的七个系数后重新求解。]]</p>
+</div>
+<div class="tds"><div class="line"><b>[[Dissolved solids|总溶解性固体]]</b><span>mg/L</span></div>
+<div id="tdsFig"></div>
+</div>
+</div>
+<details class="disclosure"><summary>[[All six course scenarios|查看全部六个课程场景]]@@CHEV@@</summary><div id="course"></div></details>
+<section class="studies" aria-labelledby="studiesHeading">
+<div class="smallTag">[[Network experiments|管网实验]]</div>
+<h3 id="studiesHeading">[[How much flexibility does the network have?|供水网络有多少调整余地？]]</h3>
+<div role="group" class="sceneGroup" data-label="Select a study|选择实验">
+<button data-study="0" aria-pressed="true">[[Supply|供水]]</button>
+<button data-study="1" aria-pressed="false">[[Outages|停线]]</button>
+<button data-study="2" aria-pressed="false">[[Fairness|公平性]]</button>
+</div>
+<figure><figcaption>[[Seven sources supply 12 users through 82 routes. A 25% reduction in every source’s capacity creates a shortfall of 137.475 m³ out of 9,303.3 m³ of demand.|7 个水源通过 82 条线路服务 12 个用户。各水源容量下调 25% 后，9,303.3 m³ 的总需求中有 137.475 m³ 无法满足。]]</figcaption>
+<img src="@@SUPPLY@@" data-alt="Dispatch before and after a capacity reduction|降容前后送水网络" alt="Dispatch before and after a capacity reduction"></figure>
+<figure hidden><figcaption>[[All 82 single-route outages still allow full supply. Costs rise in 27 cases. Losing the route from source 4 to user 12 costs the most, adding 129.52 units.|逐条停运时，82 种情形均能供足水，27 种情形费用上升。水源 4 至用户 12 的线路停运影响最大，额外费用为 129.52。]]</figcaption>
+<img src="@@OUTAGES@@" alt="The six costliest outages" data-alt="The six costliest outages|增费最高的六条线路"></figure>
+<figure hidden><figcaption>[[For the same total shortage, an extra 2.25 cost units reduce the worst individual shortfall from 9.80% to 5%. Equalizing shortfalls at 1.48% costs an extra 14.34.|保持总缺水量不变，增加 2.25 个费用单位可将最高缺水率从 9.80% 降至 5%。若要让所有用户均摊约 1.48% 的缺水率，需额外支付 14.34。]]</figcaption>
+<img src="@@FAIR@@" alt="Cost versus maximum shortfall" data-alt="Cost versus maximum shortfall|费用与最高缺水率"></figure>
+</section>
+</section>
+<section id="results" class="chapter" aria-labelledby="resultTitle">
+<div class="kicker">02 <span></span> [[Core results|核心结果]]</div>
+<h2 id="resultTitle">[[When does a solver help?|求解器何时能帮上忙？]]</h2>
+<p class="lead">[[For each model and reservation problem, we made two independent requests. One asked for the formulation and a full solution. The other asked for the formulation alone. We also replayed the first answer’s matrix in the same solver.|对每个参测模型和备水问题，我们独立发出两次请求。一次要求同时提交模型与完整数值解，另一次只要求提交模型。我们还将第一次提交的矩阵交给同一求解器重算。]]</p>
+<figure class="resultFig">
+<div class="line figureHeader"><h3>[[Strict pass rate|严格通过率]]</h3><div id="filters" class="sceneGroup" role="group" data-label="Filter experiment|切换实验"><button type="button" data-filter="all" aria-pressed="true">[[All|全部]]</button><button type="button" data-filter="JD">[[Development|开发]]</button><button type="button" data-filter="JT">[[Held out|留出]]</button><button type="button" data-filter="JP">[[Shared pipe|管线]]</button></div></div>
+<div id="bars"></div>
+<div class="trialStrip"><span id="pairHint">[[Select a column to inspect a matched trial.|选择一列，核对同一组实验的三种结果。]]</span><span><i class="keyMark"></i>[[Pass|通过]]<i class="keyMark no"></i>[[No pass|未通过]]</span></div>
+<select id="pickPair" data-label="Choose a matched trial|选择配对实验"></select>
+<div class="trialPanel" id="trialPanel" hidden><div><strong id="trialName"></strong><p id="trialDetail" role="status"></p></div><button type="button" class="iconBtn" data-label="Close trial|关闭实验详情" id="closeTrial">@@X@@</button></div>
+<div id="change" role="status"></div>
+<figcaption><b>[[Figure 3.|图 3]]</b> [[Each column follows one model on one problem. Passing requires the specified matrix structure, a feasible plan and the optimal cost. A missing matrix counts as a failure. Replay never changed the verdict.|每列对应同一模型的一道题。通过需同时满足规定的矩阵结构、业务可行性和最优费用。未提交矩阵按失败计。原矩阵重算未改变任何判定。]]</figcaption>
+</figure>
+<details class="disclosure matrixDetails"><summary>[[Compare individual models|查看逐模型结果]]@@CHEV@@</summary>
+<p class="small" id="which"></p>
+<div class="tableBlock"><table id="byModel"><thead><tr><th>[[Model|模型]]</th><th>[[Closed book|闭卷]]</th><th>[[Replay|重算]]</th><th>[[Assisted|辅助]]</th></tr></thead><tbody></tbody></table></div>
+<p class="small">[[Models used different budgets. The shared-pipe problem modifies the held-out problem. The counts describe these requests and cannot establish a general ranking. Of nine truncated outputs, seven occurred in the closed-book condition.|各模型预算不同。管线题沿用留出题数据。这些数字仅描述本轮请求，不能据此给模型作普遍排名。九次截断中有七次发生在闭卷组。]]</p>
+</details>
+<div class="takeaways">
+<article><div class="smallTag">[[Structure check|结构核验]]</div>
+<div class="bigNum">1,021 <span>/ 3,000</span></div>
+<h3>[[Faulty models that passed a solution check|仅核对解时漏掉的建模错误]]</h3>
+<p>[[In a separate stress test, we removed one risk bound per problem. In 1,021 cases, the returned plan still met the original requirements and cost the right amount. Checking each constraint detected all omissions.|在单独的压力测试中，每次删除一条风险约束。在 1,021 个算例中，求解器仍给出了符合原规则且费用正确的调度。逐行检查发现了所有遗漏。]]</p>
+</article>
+<article><div class="smallTag">[[Numerical stability|数值稳定性]]</div>
+<div class="bigNum">97.4% <span>↓</span></div>
+<h3>[[Fewer fallbacks to a direct solver|回退到直接法的次数下降]]</h3>
+<p>[[Capping the conjugate gradient (CG) residual tolerance at 10⁻¹¹ reduced fallbacks from 77,129 to 1,993 across 2,000 paired problems in tonnes. CG took 1.53% more steps, and eight cases needed more fallbacks. We make no speedup claim.|在以吨为单位的 2,000 对问题中，把内层残差容差上限设为 10⁻¹¹，回退次数从 77,129 降至 1,993。CG 总步数增加 1.53%，8 例回退增多。该实验不能证明总运行时间缩短。]]</p>
+</article>
+</div>
+<details class="disclosure" id="numerics">
+<summary>[[Inspect the two solver experiments|查看两组求解器实验]]@@CHEV@@</summary>
+<div class="auditPart">
+<h4>[[Which checks catch a faulty model?|哪些检查能发现建模错误？]]</h4>
+<p>[[We changed one of three peak bounds at a time in each of 1,000 synthetic pipe problems. Each cell counts faulty models accepted by the check. A smaller count is better.|对 1,000 道合成管线题，每次改动三条峰值约束中的一条。下表统计各项检查漏掉的错误模型数，越少越好。]]</p>
+<table><caption class="visuallyHidden">[[Missed faults per 3,000 changes|每 3,000 次改动中未发现的错误数]]</caption>
+<thead><tr><th scope="col">[[Check|检查项]]</th><th scope="col">[[Omitted|删去约束]]</th><th scope="col">[[Reversed|写反方向]]</th></tr></thead><tbody id="faultRows"></tbody></table>
+<p class="small">[[Each column covers 3,000 changes. A missing bound can leave the optimum unchanged on a particular input.|每列各有 3,000 次改动。缺失一条约束后，特定输入下的最优值可能仍然不变。]]</p>
+</div>
+<div class="auditPart">
+<h4>[[How often does the solver fall back?|求解器在多大程度上依赖回退？]]</h4>
+<p>[[We solved the same 1,000 inputs with and without a 15% pipe limit. For each problem we compared the default tolerance with a cap of 10⁻¹¹. Both settings passed every numerical check.|同一批 1,000 个输入分别在无管线限制和 15% 管线限制下求解。每道题都对比默认容差和 10⁻¹¹ 容差上限，两种设置均通过全部数值检查。]]</p>
+<div class="sceneGroup" role="group" data-label="Pipe condition|管线条件" id="series"><button data-series="all">[[All|全部]]</button><button data-series="open">[[Unrestricted|无限制]]</button><button data-series="limited">[[15% limit|限制 15%]]</button></div>
+<table><caption class="visuallyHidden">[[Conjugate gradient diagnostics|共轭梯度法统计]]</caption>
+<thead><tr><th scope="col">[[Metric|指标]]</th><th scope="col">[[Default|默认]]</th><th scope="col">[[Capped|设上限]]</th></tr></thead><tbody id="cgRows"></tbody></table>
+<p id="seriesNote" role="status"></p>
+</div>
+<p class="small">[[The Code download includes the records and diagnostics.py to recompute these tables.|页面顶部的代码包包含统计记录，可用 diagnostics.py 复算这两张表。]]</p>
+</details>
+<div class="riskDemo">
+<div class="riskCopy">
+<div class="smallTag">[[Failure analysis · JP|失败分析 · JP]]</div>
+<h3>[[An optimum for the wrong problem|错误模型也能得到最优解]]</h3>
+<p>[[Qwen Flash reversed the three bounds on peak emergency use. The solver set the peak w to zero even though the shifts used different amounts q. Correct one or more rows in a copy of the submission and see how the cost changes.|Qwen Flash 写反了三条应急用水约束。各班实际用量 q 有差异，求解器却把峰值 w 设为零。在答卷副本上逐行纠正方向，观察费用的变化。]]</p>
+<button class="textlink" id="fixAll" type="button">[[Correct all three|全部纠正]] →</button>
+</div>
+<div class="lab">
+<div class="small line"><span>[[Correct the bound for each shift|按班次纠正不等式]]</span><button id="restore" class="reset" type="button">@@RESET@@[[Reset|重置]]</button></div>
+<div id="signs" role="group" data-label="Risk constraints|风险约束"></div>
+<div class="comparison" id="riskValues"></div>
+<p id="riskNote" role="status"></p>
+</div>
+</div>
+</section>
+<section id="benchmark" class="chapter" aria-labelledby="benchTitle">
+<div class="kicker">03 <span></span> [[Benchmark|合成基准]]</div>
+<h2 id="benchTitle">[[Four problems, seven prompts|四道问题，七条测试指令]]</h2>
+<p class="lead">[[One network identification problem calls for a proof. Three reservation problems each have two submission formats. A separate set of 1,000 synthetic instances tests the solvers only.|一道管网辨认题要求给出证明，三道备水题各有两种提交形式。另外 1,000 个合成算例仅用于测试求解器。]]</p>
+<div id="cases"></div>
+<div class="experiment" id="experiment">
+<h3>[[Can we average the two optimal experiments?|两个最优试验可以取平均吗？]]</h3>
+<p>[[Three districts start with demand (2, 2, 4). Move t units from district 2 to 1, y from 3 to 1 and z from 3 to 2. The two cheapest experiments are A = (0, 0, 7/2) and B = (1, 2/3, 0). Any mixture costs 7.|三个园区的初始需求为 (2, 2, 4)。从二区转移 t 到一区，从三区转移 y 到一区、z 到二区。两组最优试验分别是 A = (0, 0, 7/2) 和 B = (1, 2/3, 0)。按任何比例混合，试验费都为 7。]]</p>
+<div class="line"><label for="mix">[[Weight on experiment B|试验 B 的权重]]</label><output id="mixWeight" for="mix">50%</output></div>
+<input type="range" id="mix" min="0" max="100" value="50">
+<div class="line"><button type="button" data-mix="0">A · 0%</button><button type="button" data-mix="50">[[Half each|各取一半]]</button><button type="button" data-mix="100">B · 100%</button></div>
+<div class="mixStats">
+<div>[[Network I|甲版费用]]<b id="priceOne"></b></div><div>[[Network II|乙版费用]]<b id="priceTwo"></b></div><div>[[Absolute gap|费用差绝对值]]<b id="mixGap"></b></div>
+</div>
+<p id="mixVerdict" role="status"></p>
+<details id="proof"><summary>[[Why only these two?|为什么只有这两组？]]</summary>
+<p>[[Each plant can supply 8 units. Unit costs by district are (1, 2, 5) for plant A and (6, 4, 3) for plant B. Network I limits A’s combined deliveries to districts 1 and 2 to four units. Network II limits A’s deliveries to district 1 to two units. Both require t, y, z ≥ 0, t ≤ 1 and y + z ≤ 4.|两厂各可供应 8 单位。A 厂到三区的单位费用为 (1, 2, 5)，B 厂为 (6, 4, 3)。甲版限制 A 厂向前两区的供水合计不超过 4，乙版限制 A 厂向一区的供水不超过 2。试验要求 t, y, z ≥ 0，t ≤ 1，y + z ≤ 4。]]</p>
+<p>[[Using A saves 5, 2 and −2 per unit. Fill district 1 first. With m = min(t + y, 2), A sends (2 + m, 2 − m, 0) in I and (2, 2 − t + z, 0) in II. Subtracting costs gives D = II − I = 2t − 2z + 3m. The fee is F = 3t + 6y + 2z.|改用 A 厂每单位分别节省 5、2、−2，应优先供给一区。设 m = min(t + y, 2)，甲版 A 厂供应 (2 + m, 2 − m, 0)，乙版供应 (2, 2 − t + z, 0)。费用差为 D = 乙 − 甲 = 2t − 2z + 3m，试验费为 F = 3t + 6y + 2z。]]</p>
+<p><b>D ≤ −7</b>　F = −D + 5t + 6y + 3m ≥ 7. [[Equality forces t = y = 0 and z = 7/2.|等号要求 t = y = 0 且 z = 7/2。]]</p>
+<p><b>D ≥ 7</b>　5t + 3y − 2z ≥ D. [[Hence|于是]] F = 2(5t + 3y − 2z) − 7t + 6z ≥ 7. [[Equality forces t = 1, z = 0 and y = 2/3.|等号要求 t = 1，z = 0 且 y = 2/3。]]</p>
+</details>
+</div>
+<div class="access">
+<div class="stackIcon">@@STACK@@</div>
+<div><h3>ReWater OR Bench</h3>
+<p>[[1,007 records with Chinese prompts, reference solutions and grading notes. Download the full dataset on Hugging Face.|公开数据集共 1,007 条记录，含中文题面、参考解与评分说明。可从 Hugging Face 下载。]]</p></div>
+<a class="button primary" href="https://huggingface.co/datasets/KevinJustin/rewater-or-bench" rel="noreferrer noopener" target="_blank">@@STACK@@Hugging Face @@EXTERNAL@@</a>
+</div>
+<details class="disclosure"><summary>[[How to reproduce the figures|如何复核图表]]@@CHEV@@</summary>
+<p>[[The download contains the three-scenario input, the browser solver, a Python reference and first-attempt outcomes. Run replay.py with NumPy and SciPy for the 31 original operating points and paired pass counts. Use crosscheck.py with Node.js to compare the browser solver with the full model.|代码包包含三情形输入、浏览器求解器、Python 参考实现和首轮判定表。使用 NumPy 与 SciPy 运行 replay.py 可重算原设定的 31 档费用及配对通过数。另装 Node.js 后可通过 crosscheck.py 将浏览器求解器与完整模型交叉验证。]]</p>
+<p>[[The repository includes solver code, independent checks and the fixed-matrix benchmark. The replay kit contains the demo and numerical records for the historical results.|GitHub 仓库提供求解器、独立验算程序与固定矩阵评测。复现包包含交互演示的代码与历史实验数值记录。]]</p>
+<a id="csv" class="textlink" download="ReWater-results.csv">@@DOWNLOAD@@[[Download outcome table (CSV)|下载判定表（CSV）]]</a></details>
+</section>
+</div>
+</main>
+<footer><div class="wrap footrow"><a class="brand" href="#top">@@MARK@@ReWater</a><span>[[Operations Research · 2026|运筹学研究 · 2026]]</span><a class="textlink" href="#top">[[Back to top|回到顶部]] ↑</a></div></footer>
+<noscript>Enable JavaScript for the interactive figures and language switch. 请启用 JavaScript 查看交互图并切换语言。</noscript>
+<script type="application/json" id="evidence">@@DATA@@</script>
+<script type="text/plain" id="fontLicenses">@@LICENSES@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

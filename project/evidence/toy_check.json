@@ -1,0 +1,46 @@
+{
+  "problem": "min x2; x1+x2=1; x>=0",
+  "known_optimum": 0,
+  "proof": "x2>=0 and (1,0) feasible",
+  "results": {
+    "ipm": {
+      "status": "optimal",
+      "iterations": 119,
+      "center_steps": 0,
+      "elapsed_s": 0.024172200000975863,
+      "linear_s": 0.009756000001289067,
+      "cg_total_steps": 0,
+      "cg_fallbacks": 0,
+      "fallback_reasons": {},
+      "step_protections": 0,
+      "primal_residual": 0.0,
+      "min_x": 4.4217343580683495e-07,
+      "objective": 4.4217343580683495e-07,
+      "dual_residual": 0.0,
+      "min_s": 4.421738088104213e-07,
+      "gap": 8.843472446172563e-07,
+      "objective_gap": 8.843472446172562e-07,
+      "dual_objective": -4.421738088104213e-07
+    },
+    "simplex": {
+      "status": "optimal",
+      "phase1": 1,
+      "phase2": 0,
+      "cleanup_pivots": 0,
+      "redundant_rows": 0,
+      "phase1_value": 0.0,
+      "basis": [
+        0
+      ],
+      "primal_residual": 0.0,
+      "min_x": 0.0,
+      "objective": 0.0,
+      "dual_residual": 0.0,
+      "min_s": 0.0,
+      "gap": 0.0,
+      "objective_gap": 0.0,
+      "dual_objective": 0.0,
+      "elapsed_s": 0.0004286999992473284
+    }
+  }
+}

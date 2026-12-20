@@ -1,0 +1,910 @@
+{
+  "step": "diagnosis_1",
+  "skill": "skills/verification/SKILL.md",
+  "skill_sha256": "799f102e89f022c3e1e86a7cf7b7827b110e5549610970a13b2f49b2485ca09e",
+  "skill_text": "---\nname: water-reuse-verification\ndescription: 独立验算业务约束和成本，并根据真实失败证据诊断 E。\n---\n\n# 操作规则\n\n只从原始 CSV、config、候选 CSV 重算业务，不调用构模器或用模型松弛量代替。检查列名、类型、重复、ID、禁运线路、缺水行完整性、空水源字段和有限数值。省略流量为零，每用户恰一缺水行。\n检查非负、源/线路容量、需求平衡、最低供水；按实际来水体积计算 TDS/氮/硬度，零供水 N/A。水量和浓度均用配置绝对容差 1e-5，保存最大违规及对象、单位；独立重算取水、输水、缺水三项费用。不可把质量通量残差当浓度残差。\n完整向量另算给定 LP 原始/对偶残差、非负、间隙。预先确定同模型目标绝对比较容差 1e-4，对偶原单位容差 1e-6、间隙 1e-4。有效对偶证据可确认数值最优性；仅可行证据则 feasible_unproven。\nE：先原样运行教师 LP 的 simplex/highs_ds，保存 before/model.json、导出前向量、候选、状态、独立验算。实际业务失败后才触发诊断；检查候选对给定 LP 的残差及同 LP 的另一算法结果。由原始 CSV 逐 ID 重算可疑约束，列出实际/应有系数和 RHS。\n将本 Skill、实际失败证据、逐项差异发送真实 LLM，要求 JSON {explanation,patches:[{row_id,field,variable_id,old,new}]}。确定性校验每个修改与证据逐项对应；只允许修复证据中的模型行，禁止修改数据、业务规则、容差、变量边界和目标。至多请求两次。保存 after/model.json，再跑两种方法及独立验算。全部通过才 repaired；证据不足或次数耗尽则 unresolved，保留现场。\n",
+  "evidence": {
+    "failed_verification": {
+      "simplex": {
+        "passed": false,
+        "status": "verification_failed",
+        "tolerance": {
+          "water_m3": 1e-05,
+          "concentration_mg_l": 1e-05,
+          "objective_absolute": 0.0001
+        },
+        "checks": {
+          "nonnegativity": {
+            "value": 0.0,
+            "object": "src1/u01",
+            "unit": "m3"
+          },
+          "lane_capacity": {
+            "value": 2.7284841053187847e-12,
+            "object": "src3/u07",
+            "unit": "m3"
+          },
+          "source_capacity": {
+            "value": 2.2737367544323206e-13,
+            "object": "src1",
+            "unit": "m3"
+          },
+          "demand_balance": {
+            "value": 1.3642420526593924e-12,
+            "object": "u07",
+            "unit": "m3"
+          },
+          "minimum_supply": {
+            "value": 0.0,
+            "object": "u01",
+            "unit": "m3"
+          },
+          "tds": {
+            "value": 46.681401617250685,
+            "object": "u12",
+            "unit": "mg/L"
+          },
+          "nitrogen": {
+            "value": 0.0,
+            "object": "u01",
+            "unit": "mg/L"
+          },
+          "hardness": {
+            "value": 0.0,
+            "object": "u01",
+            "unit": "mg/L"
+          }
+        },
+        "max_water_violation_m3": 2.7284841053187847e-12,
+        "max_quality_violation_mg_l": 46.681401617250685,
+        "cost": {
+          "withdrawal": 4881.872039999998,
+          "transfer": 1118.6912569050967,
+          "shortfall": 0.0,
+          "total": 6000.563296905095
+        },
+        "total_supply_m3": 9303.299999999997,
+        "total_shortfall_m3": 0.0,
+        "sources": [
+          {
+            "source_id": "src1",
+            "supply_m3": 1503.3000000000002,
+            "capacity_m3": 1503.3,
+            "utilization": 1.0000000000000002
+          },
+          {
+            "source_id": "src2",
+            "supply_m3": 1744.5999999999985,
+            "capacity_m3": 1744.6,
+            "utilization": 0.9999999999999992
+          },
+          {
+            "source_id": "src3",
+            "supply_m3": 846.2999999999979,
+            "capacity_m3": 1983.6,
+            "utilization": 0.42664851784633895
+          },
+          {
+            "source_id": "src4",
+            "supply_m3": 2209.099999999999,
+            "capacity_m3": 2209.1,
+            "utilization": 0.9999999999999996
+          },
+          {
+            "source_id": "src5",
+            "supply_m3": 1368.1999999999998,
+            "capacity_m3": 1368.2,
+            "utilization": 0.9999999999999999
+          },
+          {
+            "source_id": "src6",
+            "supply_m3": 1594.1999999999996,
+            "capacity_m3": 1594.2,
+            "utilization": 0.9999999999999997
+          },
+          {
+            "source_id": "src7",
+            "supply_m3": 37.600000000002275,
+            "capacity_m3": 1818.1,
+            "utilization": 0.020680930641880136
+          }
+        ],
+        "users": [
+          {
+            "user_id": "u01",
+            "supply_m3": 595.3,
+            "shortfall_m3": 0.0,
+            "demand_m3": 595.3,
+            "minimum_m3": 532.1981999999999,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 1086.0630270451886,
+                "limit": 1173.0
+              },
+              "nitrogen": {
+                "actual": 24.090072232487866,
+                "limit": 34.46
+              },
+              "hardness": {
+                "actual": 211.26344700151216,
+                "limit": 256.1
+              }
+            }
+          },
+          {
+            "user_id": "u02",
+            "supply_m3": 677.2,
+            "shortfall_m3": 0.0,
+            "demand_m3": 677.2,
+            "minimum_m3": 612.1888,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 589.1,
+                "limit": 1350.1
+              },
+              "nitrogen": {
+                "actual": 38.24,
+                "limit": 40.27
+              },
+              "hardness": {
+                "actual": 103.0,
+                "limit": 301.8
+              }
+            }
+          },
+          {
+            "user_id": "u03",
+            "supply_m3": 759.7999999999994,
+            "shortfall_m3": 0.0,
+            "demand_m3": 759.8,
+            "minimum_m3": 683.8199999999999,
+            "satisfaction": 0.9999999999999992,
+            "quality": {
+              "tds": {
+                "actual": 623.2013235758166,
+                "limit": 1525.7
+              },
+              "nitrogen": {
+                "actual": 37.01047355649551,
+                "limit": 46.41
+              },
+              "hardness": {
+                "actual": 110.53315221546507,
+                "limit": 348.6
+              }
+            }
+          },
+          {
+            "user_id": "u04",
+            "supply_m3": 843.2999999999998,
+            "shortfall_m3": 0.0,
+            "demand_m3": 843.3,
+            "minimum_m3": 721.8648,
+            "satisfaction": 0.9999999999999999,
+            "quality": {
+              "tds": {
+                "actual": 984.9,
+                "limit": 984.9
+              },
+              "nitrogen": {
+                "actual": 22.86684130090899,
+                "limit": 52.82
+              },
+              "hardness": {
+                "actual": 189.4912958884141,
+                "limit": 213.1
+              }
+            }
+          },
+          {
+            "user_id": "u05",
+            "supply_m3": 908.0999999999999,
+            "shortfall_m3": 0.0,
+            "demand_m3": 908.1,
+            "minimum_m3": 822.7386,
+            "satisfaction": 0.9999999999999999,
+            "quality": {
+              "tds": {
+                "actual": 1062.7847916669962,
+                "limit": 1170.2
+              },
+              "nitrogen": {
+                "actual": 24.131681471590106,
+                "limit": 28.63
+              },
+              "hardness": {
+                "actual": 208.80143993163236,
+                "limit": 258.1
+              }
+            }
+          },
+          {
+            "user_id": "u06",
+            "supply_m3": 991.5000000000001,
+            "shortfall_m3": 0.0,
+            "demand_m3": 991.5,
+            "minimum_m3": 894.333,
+            "satisfaction": 1.0000000000000002,
+            "quality": {
+              "tds": {
+                "actual": 911.1382551689359,
+                "limit": 1356.8
+              },
+              "nitrogen": {
+                "actual": 19.585872919818456,
+                "limit": 34.61
+              },
+              "hardness": {
+                "actual": 176.99382753403933,
+                "limit": 302.2
+              }
+            }
+          },
+          {
+            "user_id": "u07",
+            "supply_m3": 1075.6999999999987,
+            "shortfall_m3": 0.0,
+            "demand_m3": 1075.7,
+            "minimum_m3": 965.9786,
+            "satisfaction": 0.9999999999999988,
+            "quality": {
+              "tds": {
+                "actual": 1113.2850608905815,
+                "limit": 1535.2
+              },
+              "nitrogen": {
+                "actual": 24.8857088407548,
+                "limit": 40.45
+              },
+              "hardness": {
+                "actual": 218.82684763409839,
+                "limit": 346.0
+              }
+            }
+          },
+          {
+            "user_id": "u08",
+            "supply_m3": 536.0,
+            "shortfall_m3": 0.0,
+            "demand_m3": 536.0,
+            "minimum_m3": 457.74399999999997,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 986.0999999999999,
+                "limit": 986.1
+              },
+              "nitrogen": {
+                "actual": 31.213040280795585,
+                "limit": 46.21
+              },
+              "hardness": {
+                "actual": 192.3133879324753,
+                "limit": 211.6
+              }
+            }
+          },
+          {
+            "user_id": "u09",
+            "supply_m3": 605.6999999999998,
+            "shortfall_m3": 0.0,
+            "demand_m3": 605.7,
+            "minimum_m3": 547.5528,
+            "satisfaction": 0.9999999999999997,
+            "quality": {
+              "tds": {
+                "actual": 861.6900610863464,
+                "limit": 1162.9
+              },
+              "nitrogen": {
+                "actual": 18.64234439491498,
+                "limit": 52.59
+              },
+              "hardness": {
+                "actual": 161.05250123823674,
+                "limit": 258.1
+              }
+            }
+          },
+          {
+            "user_id": "u10",
+            "supply_m3": 687.3999999999999,
+            "shortfall_m3": 0.0,
+            "demand_m3": 687.4,
+            "minimum_m3": 618.66,
+            "satisfaction": 0.9999999999999999,
+            "quality": {
+              "tds": {
+                "actual": 1181.4086412569102,
+                "limit": 1348.4
+              },
+              "nitrogen": {
+                "actual": 27.629201338376493,
+                "limit": 28.5
+              },
+              "hardness": {
+                "actual": 234.51652604015135,
+                "limit": 304.5
+              }
+            }
+          },
+          {
+            "user_id": "u11",
+            "supply_m3": 769.9999999999998,
+            "shortfall_m3": 0.0,
+            "demand_m3": 770.0,
+            "minimum_m3": 689.92,
+            "satisfaction": 0.9999999999999997,
+            "quality": {
+              "tds": {
+                "actual": 933.0836688757082,
+                "limit": 1535.2
+              },
+              "nitrogen": {
+                "actual": 20.283929075143828,
+                "limit": 34.77
+              },
+              "hardness": {
+                "actual": 181.858802065283,
+                "limit": 348.6
+              }
+            }
+          },
+          {
+            "user_id": "u12",
+            "supply_m3": 853.3,
+            "shortfall_m3": 0.0,
+            "demand_m3": 853.3,
+            "minimum_m3": 738.9577999999999,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 1038.8814016172507,
+                "limit": 992.2
+              },
+              "nitrogen": {
+                "actual": 23.314716981132076,
+                "limit": 40.63
+              },
+              "hardness": {
+                "actual": 205.01805929919135,
+                "limit": 211.3
+              }
+            }
+          }
+        ],
+        "solver_status": "optimal",
+        "lp": {
+          "primal_residual": 1.1641532182693481e-10,
+          "min_x": 0.0,
+          "objective": 6000.563296905095,
+          "dual_residual": 0.0,
+          "min_s": -1.6986412276764895e-14,
+          "gap": 1.6650608719068156e-11,
+          "objective_gap": 1.4551915228366852e-11,
+          "dual_objective": 6000.56329690508
+        },
+        "repeat_checks": [
+          {
+            "passed": false,
+            "status": "verification_failed"
+          },
+          {
+            "passed": false,
+            "status": "verification_failed"
+          },
+          {
+            "passed": false,
+            "status": "verification_failed"
+          }
+        ],
+        "verification_s": 0.0015892499941401184,
+        "same_model_highs_objective": 6000.563296905097,
+        "objective_absolute_difference": 1.8189894035458565e-12,
+        "optimality": {
+          "dual_certificate_passed": true,
+          "same_model_objective_within_tolerance": true
+        }
+      },
+      "highs_ds": {
+        "passed": false,
+        "status": "verification_failed",
+        "tolerance": {
+          "water_m3": 1e-05,
+          "concentration_mg_l": 1e-05,
+          "objective_absolute": 0.0001
+        },
+        "checks": {
+          "nonnegativity": {
+            "value": 0.0,
+            "object": "src1/u01",
+            "unit": "m3"
+          },
+          "lane_capacity": {
+            "value": 0.0,
+            "object": "src1/u01",
+            "unit": "m3"
+          },
+          "source_capacity": {
+            "value": 0.0,
+            "object": "src1",
+            "unit": "m3"
+          },
+          "demand_balance": {
+            "value": 0.0,
+            "object": "u01",
+            "unit": "m3"
+          },
+          "minimum_supply": {
+            "value": 0.0,
+            "object": "u01",
+            "unit": "m3"
+          },
+          "tds": {
+            "value": 46.681401617250685,
+            "object": "u12",
+            "unit": "mg/L"
+          },
+          "nitrogen": {
+            "value": 0.0,
+            "object": "u01",
+            "unit": "mg/L"
+          },
+          "hardness": {
+            "value": 0.0,
+            "object": "u01",
+            "unit": "mg/L"
+          }
+        },
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 46.681401617250685,
+        "cost": {
+          "withdrawal": 4881.87204,
+          "transfer": 1118.6912569050967,
+          "shortfall": 0.0,
+          "total": 6000.563296905097
+        },
+        "total_supply_m3": 9303.3,
+        "total_shortfall_m3": 0.0,
+        "sources": [
+          {
+            "source_id": "src1",
+            "supply_m3": 1503.3,
+            "capacity_m3": 1503.3,
+            "utilization": 1.0
+          },
+          {
+            "source_id": "src2",
+            "supply_m3": 1744.6,
+            "capacity_m3": 1744.6,
+            "utilization": 1.0
+          },
+          {
+            "source_id": "src3",
+            "supply_m3": 846.3000000000001,
+            "capacity_m3": 1983.6,
+            "utilization": 0.42664851784634006
+          },
+          {
+            "source_id": "src4",
+            "supply_m3": 2209.1,
+            "capacity_m3": 2209.1,
+            "utilization": 1.0
+          },
+          {
+            "source_id": "src5",
+            "supply_m3": 1368.2,
+            "capacity_m3": 1368.2,
+            "utilization": 1.0
+          },
+          {
+            "source_id": "src6",
+            "supply_m3": 1594.2,
+            "capacity_m3": 1594.2,
+            "utilization": 1.0
+          },
+          {
+            "source_id": "src7",
+            "supply_m3": 37.600000000000136,
+            "capacity_m3": 1818.1,
+            "utilization": 0.02068093064187896
+          }
+        ],
+        "users": [
+          {
+            "user_id": "u01",
+            "supply_m3": 595.3,
+            "shortfall_m3": 0.0,
+            "demand_m3": 595.3,
+            "minimum_m3": 532.1981999999999,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 1086.0630270451873,
+                "limit": 1173.0
+              },
+              "nitrogen": {
+                "actual": 24.090072232487824,
+                "limit": 34.46
+              },
+              "hardness": {
+                "actual": 211.26344700151185,
+                "limit": 256.1
+              }
+            }
+          },
+          {
+            "user_id": "u02",
+            "supply_m3": 677.2,
+            "shortfall_m3": 0.0,
+            "demand_m3": 677.2,
+            "minimum_m3": 612.1888,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 589.1,
+                "limit": 1350.1
+              },
+              "nitrogen": {
+                "actual": 38.24,
+                "limit": 40.27
+              },
+              "hardness": {
+                "actual": 103.0,
+                "limit": 301.8
+              }
+            }
+          },
+          {
+            "user_id": "u03",
+            "supply_m3": 759.8,
+            "shortfall_m3": 0.0,
+            "demand_m3": 759.8,
+            "minimum_m3": 683.8199999999999,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 623.2013235758167,
+                "limit": 1525.7
+              },
+              "nitrogen": {
+                "actual": 37.01047355649551,
+                "limit": 46.41
+              },
+              "hardness": {
+                "actual": 110.53315221546507,
+                "limit": 348.6
+              }
+            }
+          },
+          {
+            "user_id": "u04",
+            "supply_m3": 843.3,
+            "shortfall_m3": 0.0,
+            "demand_m3": 843.3,
+            "minimum_m3": 721.8648,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 984.9,
+                "limit": 984.9
+              },
+              "nitrogen": {
+                "actual": 22.86684130090899,
+                "limit": 52.82
+              },
+              "hardness": {
+                "actual": 189.49129588841413,
+                "limit": 213.1
+              }
+            }
+          },
+          {
+            "user_id": "u05",
+            "supply_m3": 908.1,
+            "shortfall_m3": 0.0,
+            "demand_m3": 908.1,
+            "minimum_m3": 822.7386,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 1062.7847916669962,
+                "limit": 1170.2
+              },
+              "nitrogen": {
+                "actual": 24.131681471590106,
+                "limit": 28.63
+              },
+              "hardness": {
+                "actual": 208.80143993163236,
+                "limit": 258.1
+              }
+            }
+          },
+          {
+            "user_id": "u06",
+            "supply_m3": 991.5,
+            "shortfall_m3": 0.0,
+            "demand_m3": 991.5,
+            "minimum_m3": 894.333,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 911.138255168936,
+                "limit": 1356.8
+              },
+              "nitrogen": {
+                "actual": 19.585872919818456,
+                "limit": 34.61
+              },
+              "hardness": {
+                "actual": 176.99382753403933,
+                "limit": 302.2
+              }
+            }
+          },
+          {
+            "user_id": "u07",
+            "supply_m3": 1075.7,
+            "shortfall_m3": 0.0,
+            "demand_m3": 1075.7,
+            "minimum_m3": 965.9786,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 1113.285060890583,
+                "limit": 1535.2
+              },
+              "nitrogen": {
+                "actual": 24.885708840754855,
+                "limit": 40.45
+              },
+              "hardness": {
+                "actual": 218.82684763409873,
+                "limit": 346.0
+              }
+            }
+          },
+          {
+            "user_id": "u08",
+            "supply_m3": 536.0,
+            "shortfall_m3": 0.0,
+            "demand_m3": 536.0,
+            "minimum_m3": 457.74399999999997,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 986.0999999999999,
+                "limit": 986.1
+              },
+              "nitrogen": {
+                "actual": 31.213040280795585,
+                "limit": 46.21
+              },
+              "hardness": {
+                "actual": 192.3133879324753,
+                "limit": 211.6
+              }
+            }
+          },
+          {
+            "user_id": "u09",
+            "supply_m3": 605.7,
+            "shortfall_m3": 0.0,
+            "demand_m3": 605.7,
+            "minimum_m3": 547.5528,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 861.6900610863464,
+                "limit": 1162.9
+              },
+              "nitrogen": {
+                "actual": 18.64234439491498,
+                "limit": 52.59
+              },
+              "hardness": {
+                "actual": 161.05250123823677,
+                "limit": 258.1
+              }
+            }
+          },
+          {
+            "user_id": "u10",
+            "supply_m3": 687.4,
+            "shortfall_m3": 0.0,
+            "demand_m3": 687.4,
+            "minimum_m3": 618.66,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 1181.4086412569102,
+                "limit": 1348.4
+              },
+              "nitrogen": {
+                "actual": 27.62920133837649,
+                "limit": 28.5
+              },
+              "hardness": {
+                "actual": 234.51652604015132,
+                "limit": 304.5
+              }
+            }
+          },
+          {
+            "user_id": "u11",
+            "supply_m3": 770.0,
+            "shortfall_m3": 0.0,
+            "demand_m3": 770.0,
+            "minimum_m3": 689.92,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 933.0836688757083,
+                "limit": 1535.2
+              },
+              "nitrogen": {
+                "actual": 20.28392907514383,
+                "limit": 34.77
+              },
+              "hardness": {
+                "actual": 181.85880206528302,
+                "limit": 348.6
+              }
+            }
+          },
+          {
+            "user_id": "u12",
+            "supply_m3": 853.3,
+            "shortfall_m3": 0.0,
+            "demand_m3": 853.3,
+            "minimum_m3": 738.9577999999999,
+            "satisfaction": 1.0,
+            "quality": {
+              "tds": {
+                "actual": 1038.8814016172507,
+                "limit": 992.2
+              },
+              "nitrogen": {
+                "actual": 23.314716981132076,
+                "limit": 40.63
+              },
+              "hardness": {
+                "actual": 205.01805929919135,
+                "limit": 211.3
+              }
+            }
+          }
+        ],
+        "solver_status": "optimal",
+        "lp": {
+          "primal_residual": 4.3655745685100555e-11,
+          "min_x": 0.0,
+          "objective": 6000.563296905097,
+          "dual_residual": 0.0,
+          "min_s": 0.0,
+          "gap": 0.0,
+          "objective_gap": 0.0,
+          "dual_objective": 6000.563296905097
+        },
+        "repeat_checks": [
+          {
+            "passed": false,
+            "status": "verification_failed"
+          },
+          {
+            "passed": false,
+            "status": "verification_failed"
+          },
+          {
+            "passed": false,
+            "status": "verification_failed"
+          }
+        ],
+        "verification_s": 0.0014838339993730187,
+        "same_model_highs_objective": 6000.563296905097,
+        "objective_absolute_difference": 0.0,
+        "optimality": {
+          "dual_certificate_passed": true,
+          "same_model_objective_within_tolerance": true
+        }
+      }
+    },
+    "suspect_rows": [
+      {
+        "row_id": "quality:u12:tds",
+        "kind": "quality",
+        "user_id": "u12",
+        "indicator": "tds",
+        "actual_row": {
+          "id": "quality:u12:tds",
+          "kind": "quality",
+          "source_id": null,
+          "user_id": "u12",
+          "indicator": "tds",
+          "rhs": 0.0,
+          "coefficients": {
+            "flow:src1:u12": -401.20000000000005,
+            "flow:src2:u12": -227.0,
+            "flow:src3:u12": -51.40000000000009,
+            "flow:src4:u12": 95.20000000000005,
+            "flow:src5:u12": 269.5999999999999,
+            "flow:src6:u12": -503.1,
+            "flow:src7:u12": -329.9000000000001,
+            "slack_quality:u12:tds": 1.0
+          }
+        },
+        "expected_coefficients": {
+          "flow:src1:u12": -301.20000000000005,
+          "flow:src2:u12": -127.0,
+          "flow:src3:u12": 48.59999999999991,
+          "flow:src4:u12": 195.20000000000005,
+          "flow:src5:u12": 369.5999999999999,
+          "flow:src6:u12": -403.1,
+          "flow:src7:u12": -229.9000000000001,
+          "slack_quality:u12:tds": 1.0
+        },
+        "expected_rhs": 0.0,
+        "differences": [
+          {
+            "row_id": "quality:u12:tds",
+            "field": "coefficient",
+            "variable_id": "flow:src1:u12",
+            "old": -401.20000000000005,
+            "new": -301.20000000000005
+          },
+          {
+            "row_id": "quality:u12:tds",
+            "field": "coefficient",
+            "variable_id": "flow:src2:u12",
+            "old": -227.0,
+            "new": -127.0
+          },
+          {
+            "row_id": "quality:u12:tds",
+            "field": "coefficient",
+            "variable_id": "flow:src3:u12",
+            "old": -51.40000000000009,
+            "new": 48.59999999999991
+          },
+          {
+            "row_id": "quality:u12:tds",
+            "field": "coefficient",
+            "variable_id": "flow:src4:u12",
+            "old": 95.20000000000005,
+            "new": 195.20000000000005
+          },
+          {
+            "row_id": "quality:u12:tds",
+            "field": "coefficient",
+            "variable_id": "flow:src5:u12",
+            "old": 269.5999999999999,
+            "new": 369.5999999999999
+          },
+          {
+            "row_id": "quality:u12:tds",
+            "field": "coefficient",
+            "variable_id": "flow:src6:u12",
+            "old": -503.1,
+            "new": -403.1
+          },
+          {
+            "row_id": "quality:u12:tds",
+            "field": "coefficient",
+            "variable_id": "flow:src7:u12",
+            "old": -329.9000000000001,
+            "new": -229.9000000000001
+          }
+        ]
+      }
+    ],
+    "files": [
+      "outputs/E/before/verification.json",
+      "outputs/E/before/model.json",
+      "data/"
+    ]
+  },
+  "instruction": "按 Skill 诊断实际业务违规，解释为何同 LP 求解成功仍业务失败；输出含 explanation 和 patches 的 JSON。patches 的 row_id/field/variable_id/old/new 必须逐项对应证据中的 differences。"
+}

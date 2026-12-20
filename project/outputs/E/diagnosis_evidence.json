@@ -1,0 +1,88 @@
+[
+  {
+    "row_id": "quality:u12:tds",
+    "kind": "quality",
+    "user_id": "u12",
+    "indicator": "tds",
+    "actual_row": {
+      "id": "quality:u12:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u12",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u12": -401.20000000000005,
+        "flow:src2:u12": -227.0,
+        "flow:src3:u12": -51.40000000000009,
+        "flow:src4:u12": 95.20000000000005,
+        "flow:src5:u12": 269.5999999999999,
+        "flow:src6:u12": -503.1,
+        "flow:src7:u12": -329.9000000000001,
+        "slack_quality:u12:tds": 1.0
+      }
+    },
+    "expected_coefficients": {
+      "flow:src1:u12": -301.20000000000005,
+      "flow:src2:u12": -127.0,
+      "flow:src3:u12": 48.59999999999991,
+      "flow:src4:u12": 195.20000000000005,
+      "flow:src5:u12": 369.5999999999999,
+      "flow:src6:u12": -403.1,
+      "flow:src7:u12": -229.9000000000001,
+      "slack_quality:u12:tds": 1.0
+    },
+    "expected_rhs": 0.0,
+    "differences": [
+      {
+        "row_id": "quality:u12:tds",
+        "field": "coefficient",
+        "variable_id": "flow:src1:u12",
+        "old": -401.20000000000005,
+        "new": -301.20000000000005
+      },
+      {
+        "row_id": "quality:u12:tds",
+        "field": "coefficient",
+        "variable_id": "flow:src2:u12",
+        "old": -227.0,
+        "new": -127.0
+      },
+      {
+        "row_id": "quality:u12:tds",
+        "field": "coefficient",
+        "variable_id": "flow:src3:u12",
+        "old": -51.40000000000009,
+        "new": 48.59999999999991
+      },
+      {
+        "row_id": "quality:u12:tds",
+        "field": "coefficient",
+        "variable_id": "flow:src4:u12",
+        "old": 95.20000000000005,
+        "new": 195.20000000000005
+      },
+      {
+        "row_id": "quality:u12:tds",
+        "field": "coefficient",
+        "variable_id": "flow:src5:u12",
+        "old": 269.5999999999999,
+        "new": 369.5999999999999
+      },
+      {
+        "row_id": "quality:u12:tds",
+        "field": "coefficient",
+        "variable_id": "flow:src6:u12",
+        "old": -503.1,
+        "new": -403.1
+      },
+      {
+        "row_id": "quality:u12:tds",
+        "field": "coefficient",
+        "variable_id": "flow:src7:u12",
+        "old": -329.9000000000001,
+        "new": -229.9000000000001
+      }
+    ]
+  }
+]

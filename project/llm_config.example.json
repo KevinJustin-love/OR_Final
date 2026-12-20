@@ -1,0 +1,5 @@
+{
+  "base_url": "https://YOUR-PLATFORM-ENDPOINT/v1",
+  "model": "YOUR-AUTHORIZED-MODEL-ID",
+  "key_env": "OPENAI_API_KEY"
+}

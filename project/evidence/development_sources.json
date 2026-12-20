@@ -1,0 +1,21 @@
+{
+  "development_model": "gpt-6.1-sol",
+  "harness": "T3 Code / Codex",
+  "skill_first_implementation": true,
+  "source_sha256": {
+    "src/audit_outputs.py": "a242f3d938e3fd2926dda2543429ddb3476c2b9c694a5e67f2f4f86ffd4a0234",
+    "src/build_report.py": "522f9d7e5643ce0da1a63ab12df51d3fc62401433b9d10824f24a072b7e9c831",
+    "src/llm.py": "208116778ea0955f252e9621bbf72236c94f8ae5070aac5b42d36b53b0187307",
+    "src/model.py": "339b4c626ceda58bd099dc097e1b3c29d073926ffd11fab94732aa1d079e13f7",
+    "src/package.py": "d4729a0e7b5802dd63d25eaab01a3989ec81cc2f4768c92448a6d4332caf494d",
+    "src/run_workflow.py": "ca12a6ca010197a8f130f30468dd3ea67bc658f3dfb86dce428b95d6c7a283c5",
+    "src/solvers.py": "0a07636f8d8486e3745680f340c4fda854c536bd70fea2f7acfe5d10b803459e",
+    "src/verification.py": "e8c6692dddf7224fdc87397f09f66f73697f3650163db41ebd55505cb0542818",
+    "skills/modeling/SKILL.md": "8287bc2c3ac96438a325e700be53d6167edf9e96a6c768e3631baa2b71242026",
+    "skills/reporting/SKILL.md": "4f85bbda32735e8d5ce1fdfc04870651d6be1f2cdcf77ea789d1daaed3578deb",
+    "skills/solvers/SKILL.md": "2006505bf003d74f232ed46f37c7adab453619fbcc89874b5e6e58ec07961e15",
+    "skills/verification/SKILL.md": "799f102e89f022c3e1e86a7cf7b7827b110e5549610970a13b2f49b2485ca09e",
+    "skills/water-reuse-workflow/SKILL.md": "eaeb61f543f5765a037a87784454ffdcce5914741c1ea96ae7e0c26e377fe6f9",
+    "tests/test_project.py": "e178a06c17ba4899f86be3bf2bda13b79b74980515e24fcc28ede9c9d4542fe3"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "model_requested": "Codex collaboration, inherited session model",
+  "request_sha256": "42b58cba7b827b2cf9b13ea6771825a8ffc528d18a5e66ac8b23bb45f642ec9c",
+  "response_sha256": "8ffd1958180f979083e31b09baf190ec3eadbd8fb366dcc329963b6acc5bd2d6",
+  "response_source": "final answer copied verbatim from a fresh, no-history collaboration session",
+  "source_session": "blind_s2",
+  "stop_reason": "completed",
+  "text": "{\"status\":\"optimal\",\"objective\":221.5,\"x\":{\"flow:east:boiler\":15,\"flow:east:rinse\":35,\"flow:west:boiler\":30,\"flow:west:yard\":0,\"flow:reserve:yard\":20,\"shortfall:boiler\":0,\"shortfall:rinse\":0,\"shortfall:yard\":0}}",
+  "tools": null,
+  "usage": null
+}

@@ -1,0 +1,10 @@
+{
+  "status": "invalid_input",
+  "evidence": {
+    "file": "water_users.csv",
+    "record": 4,
+    "field": "minimum_service_rate",
+    "value": "1.2",
+    "message": "outside valid domain"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "model_requested": "Codex collaboration, inherited session model",
+  "request_sha256": "bb7ad42fe22eef7472fef8a5d8b0348a23338dbe2994d89306f6d21ffcbbdc27",
+  "response_sha256": "115a3ec669eba202bb650b639c9704db062c548d617f418551cc3e92caa8dc45",
+  "response_source": "final answer copied verbatim from a fresh, no-history collaboration session",
+  "source_session": "blind_s3",
+  "stop_reason": "completed",
+  "text": "{\"status\":\"infeasible\",\"objective\":null,\"x\":null}",
+  "tools": null,
+  "usage": null
+}

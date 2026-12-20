@@ -1,0 +1,21 @@
+model,task,C,R,M
+Astra 6.3,JT,correct,correct,correct
+Astra 6.3,JP,correct,correct,correct
+Neon XHigh,JD,correct,correct,correct
+Neon XHigh,JT,correct,correct,correct
+Neon XHigh,JP,correct,correct,correct
+Opus 5.5 High,JD,correct,correct,correct
+Opus 5.5 High,JT,correct,correct,correct
+Opus 5.5 High,JP,correct,correct,correct
+DeepSeek Flash,JD,correct,correct,correct
+DeepSeek Flash,JT,truncated,missing,correct
+DeepSeek Flash,JP,correct,correct,correct
+Qwen Flash,JD,truncated,missing,correct
+Qwen Flash,JT,truncated,missing,correct
+Qwen Flash,JP,truncated,missing,structure
+Qwen3.8 Flash Next,JD,structure,structure,correct
+Qwen3.8 Flash Next,JT,truncated,missing,correct
+Qwen3.8 Flash Next,JP,truncated,missing,correct
+GLM 5.3 Flash,JD,correct,correct,correct
+GLM 5.3 Flash,JT,correct,correct,truncated
+GLM 5.3 Flash,JP,truncated,missing,truncated

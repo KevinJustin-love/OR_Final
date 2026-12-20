@@ -1,0 +1,212 @@
+{
+  "case": "B",
+  "method": {
+    "solver": "scipy.optimize.linprog/highs-ds",
+    "scipy_version": "1.16.3",
+    "solver_options": {
+      "primal_feasibility_tolerance": 1e-09,
+      "dual_feasibility_tolerance": 1e-09
+    },
+    "balanced_priority": [
+      "minimum total shortfall",
+      "minimum worst shortfall rate",
+      "minimum cost"
+    ]
+  },
+  "input_sha256": {
+    "test_cases/B/reuse_sources.csv": "025c2fb24e4e0478ed9ab072b45379a97729580e2c52b27605623dbb4564e2f8",
+    "test_cases/B/source_user_lanes.csv": "9db31ec5074c10904d79db6b8c5bca8eacf9014972aba016b38494017ac33496",
+    "test_cases/B/water_users.csv": "1f89af938a89ec02386201373f01a75635fb44467864874482caeef7c0282802",
+    "test_cases/B/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85"
+  },
+  "demand_total_m3": 9303.3,
+  "source_capacity_total_m3": 9165.825,
+  "minimum_total_shortfall_m3": 137.47499999999974,
+  "minimum_worst_shortfall_rate": 0.014777014607719812,
+  "lower_bounds": {
+    "total_shortfall_m3": 137.47499999999854,
+    "worst_shortfall_rate_at_the_minimum_total": 0.014777014607719815
+  },
+  "max_equality_residuals": {
+    "minimum_total_shortfall": 1.1641532182693481e-10,
+    "minimum_worst_shortfall_rate": 5.820766091346741e-11
+  },
+  "baseline": {
+    "cost_total": 8789.96660205671,
+    "cost_breakdown": {
+      "withdrawal": 5113.483470000001,
+      "transfer": 1201.9331320567107,
+      "shortfall": 2474.5499999999965,
+      "total": 8789.96660205671
+    },
+    "total_shortfall_m3": 137.4749999999998,
+    "worst_shortfall_rate": 0.09799999999999998,
+    "users": [
+      {
+        "user_id": "u01",
+        "demand_m3": 595.3,
+        "shortfall_m3": 0.0,
+        "shortfall_rate": 0.0
+      },
+      {
+        "user_id": "u02",
+        "demand_m3": 677.2,
+        "shortfall_m3": 0.0,
+        "shortfall_rate": 0.0
+      },
+      {
+        "user_id": "u03",
+        "demand_m3": 759.8,
+        "shortfall_m3": 0.0,
+        "shortfall_rate": 0.0
+      },
+      {
+        "user_id": "u04",
+        "demand_m3": 843.3,
+        "shortfall_m3": 0.0,
+        "shortfall_rate": 0.0
+      },
+      {
+        "user_id": "u05",
+        "demand_m3": 908.1,
+        "shortfall_m3": 0.0,
+        "shortfall_rate": 0.0
+      },
+      {
+        "user_id": "u06",
+        "demand_m3": 991.5,
+        "shortfall_m3": 97.16699999999997,
+        "shortfall_rate": 0.09799999999999998
+      },
+      {
+        "user_id": "u07",
+        "demand_m3": 1075.7,
+        "shortfall_m3": 0.0,
+        "shortfall_rate": 0.0
+      },
+      {
+        "user_id": "u08",
+        "demand_m3": 536.0,
+        "shortfall_m3": 0.0,
+        "shortfall_rate": 0.0
+      },
+      {
+        "user_id": "u09",
+        "demand_m3": 605.7,
+        "shortfall_m3": 0.0,
+        "shortfall_rate": 0.0
+      },
+      {
+        "user_id": "u10",
+        "demand_m3": 687.4,
+        "shortfall_m3": 0.0,
+        "shortfall_rate": 0.0
+      },
+      {
+        "user_id": "u11",
+        "demand_m3": 770.0,
+        "shortfall_m3": 40.30799999999982,
+        "shortfall_rate": 0.05234805194805172
+      },
+      {
+        "user_id": "u12",
+        "demand_m3": 853.3,
+        "shortfall_m3": 0.0,
+        "shortfall_rate": 0.0
+      }
+    ],
+    "business_verification_passed": true,
+    "max_water_violation_m3": 0.0,
+    "max_quality_violation_mg_l": 0.0,
+    "max_equality_residual": 2.1827872842550278e-11
+  },
+  "balanced": {
+    "cost_total": 8804.305426855648,
+    "cost_breakdown": {
+      "withdrawal": 5113.483470000001,
+      "transfer": 1216.2719568556524,
+      "shortfall": 2474.5499999999956,
+      "total": 8804.305426855648
+    },
+    "total_shortfall_m3": 137.47499999999977,
+    "worst_shortfall_rate": 0.014777014607719845,
+    "users": [
+      {
+        "user_id": "u01",
+        "demand_m3": 595.3,
+        "shortfall_m3": 8.796756795975604,
+        "shortfall_rate": 0.014777014607719813
+      },
+      {
+        "user_id": "u02",
+        "demand_m3": 677.2,
+        "shortfall_m3": 10.006994292347857,
+        "shortfall_rate": 0.014777014607719812
+      },
+      {
+        "user_id": "u03",
+        "demand_m3": 759.8,
+        "shortfall_m3": 11.227575698945513,
+        "shortfall_rate": 0.014777014607719812
+      },
+      {
+        "user_id": "u04",
+        "demand_m3": 843.3,
+        "shortfall_m3": 12.461456418690117,
+        "shortfall_rate": 0.014777014607719813
+      },
+      {
+        "user_id": "u05",
+        "demand_m3": 908.1,
+        "shortfall_m3": 13.419006965270361,
+        "shortfall_rate": 0.014777014607719812
+      },
+      {
+        "user_id": "u06",
+        "demand_m3": 991.5,
+        "shortfall_m3": 14.651409983554194,
+        "shortfall_rate": 0.014777014607719812
+      },
+      {
+        "user_id": "u07",
+        "demand_m3": 1075.7,
+        "shortfall_m3": 15.895634613524237,
+        "shortfall_rate": 0.014777014607719845
+      },
+      {
+        "user_id": "u08",
+        "demand_m3": 536.0,
+        "shortfall_m3": 7.920479829737819,
+        "shortfall_rate": 0.014777014607719812
+      },
+      {
+        "user_id": "u09",
+        "demand_m3": 605.7,
+        "shortfall_m3": 8.95043774789589,
+        "shortfall_rate": 0.01477701460771981
+      },
+      {
+        "user_id": "u10",
+        "demand_m3": 687.4,
+        "shortfall_m3": 10.157719841346598,
+        "shortfall_rate": 0.014777014607719812
+      },
+      {
+        "user_id": "u11",
+        "demand_m3": 770.0,
+        "shortfall_m3": 11.378301247944256,
+        "shortfall_rate": 0.014777014607719813
+      },
+      {
+        "user_id": "u12",
+        "demand_m3": 853.3,
+        "shortfall_m3": 12.609226564767315,
+        "shortfall_rate": 0.014777014607719812
+      }
+    ],
+    "business_verification_passed": true,
+    "max_water_violation_m3": 0.0,
+    "max_quality_violation_mg_l": 1.1368683772161603e-13,
+    "max_equality_residual": 4.001776687800884e-11
+  }
+}

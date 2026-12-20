@@ -1,0 +1,3767 @@
+{
+  "objective_sense": "min",
+  "variables": [
+    {
+      "id": "flow:src1:u01",
+      "kind": "flow",
+      "source_id": "src1",
+      "user_id": "u01",
+      "cost": 0.6911
+    },
+    {
+      "id": "flow:src1:u02",
+      "kind": "flow",
+      "source_id": "src1",
+      "user_id": "u02",
+      "cost": 0.7385
+    },
+    {
+      "id": "flow:src1:u03",
+      "kind": "flow",
+      "source_id": "src1",
+      "user_id": "u03",
+      "cost": 0.7877000000000001
+    },
+    {
+      "id": "flow:src1:u05",
+      "kind": "flow",
+      "source_id": "src1",
+      "user_id": "u05",
+      "cost": 0.5999
+    },
+    {
+      "id": "flow:src1:u06",
+      "kind": "flow",
+      "source_id": "src1",
+      "user_id": "u06",
+      "cost": 0.6433
+    },
+    {
+      "id": "flow:src1:u07",
+      "kind": "flow",
+      "source_id": "src1",
+      "user_id": "u07",
+      "cost": 0.6884
+    },
+    {
+      "id": "flow:src1:u08",
+      "kind": "flow",
+      "source_id": "src1",
+      "user_id": "u08",
+      "cost": 0.7353000000000001
+    },
+    {
+      "id": "flow:src1:u09",
+      "kind": "flow",
+      "source_id": "src1",
+      "user_id": "u09",
+      "cost": 0.7839
+    },
+    {
+      "id": "flow:src1:u10",
+      "kind": "flow",
+      "source_id": "src1",
+      "user_id": "u10",
+      "cost": 0.7968
+    },
+    {
+      "id": "flow:src1:u11",
+      "kind": "flow",
+      "source_id": "src1",
+      "user_id": "u11",
+      "cost": 0.6006
+    },
+    {
+      "id": "flow:src1:u12",
+      "kind": "flow",
+      "source_id": "src1",
+      "user_id": "u12",
+      "cost": 0.6443
+    },
+    {
+      "id": "flow:src2:u01",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u01",
+      "cost": 0.8491
+    },
+    {
+      "id": "flow:src2:u02",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u02",
+      "cost": 0.8977
+    },
+    {
+      "id": "flow:src2:u03",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u03",
+      "cost": 0.6839000000000001
+    },
+    {
+      "id": "flow:src2:u04",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u04",
+      "cost": 0.7147
+    },
+    {
+      "id": "flow:src2:u05",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u05",
+      "cost": 0.7584000000000001
+    },
+    {
+      "id": "flow:src2:u06",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u06",
+      "cost": 0.8038000000000001
+    },
+    {
+      "id": "flow:src2:u07",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u07",
+      "cost": 0.8509
+    },
+    {
+      "id": "flow:src2:u08",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u08",
+      "cost": 0.8998
+    },
+    {
+      "id": "flow:src2:u09",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u09",
+      "cost": 0.6846000000000001
+    },
+    {
+      "id": "flow:src2:u10",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u10",
+      "cost": 0.7156
+    },
+    {
+      "id": "flow:src2:u11",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u11",
+      "cost": 0.7596
+    },
+    {
+      "id": "flow:src2:u12",
+      "kind": "flow",
+      "source_id": "src2",
+      "user_id": "u12",
+      "cost": 0.8053
+    },
+    {
+      "id": "flow:src3:u01",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u01",
+      "cost": 0.7586
+    },
+    {
+      "id": "flow:src3:u02",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u02",
+      "cost": 0.804
+    },
+    {
+      "id": "flow:src3:u03",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u03",
+      "cost": 0.8318000000000001
+    },
+    {
+      "id": "flow:src3:u04",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u04",
+      "cost": 0.8757
+    },
+    {
+      "id": "flow:src3:u05",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u05",
+      "cost": 0.9215000000000001
+    },
+    {
+      "id": "flow:src3:u06",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u06",
+      "cost": 0.9689000000000001
+    },
+    {
+      "id": "flow:src3:u07",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u07",
+      "cost": 0.7592000000000001
+    },
+    {
+      "id": "flow:src3:u08",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u08",
+      "cost": 0.8049000000000001
+    },
+    {
+      "id": "flow:src3:u09",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u09",
+      "cost": 0.8329000000000001
+    },
+    {
+      "id": "flow:src3:u10",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u10",
+      "cost": 0.8772000000000001
+    },
+    {
+      "id": "flow:src3:u11",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u11",
+      "cost": 0.9232
+    },
+    {
+      "id": "flow:src3:u12",
+      "kind": "flow",
+      "source_id": "src3",
+      "user_id": "u12",
+      "cost": 0.9709000000000001
+    },
+    {
+      "id": "flow:src4:u01",
+      "kind": "flow",
+      "source_id": "src4",
+      "user_id": "u01",
+      "cost": 0.5937
+    },
+    {
+      "id": "flow:src4:u02",
+      "kind": "flow",
+      "source_id": "src4",
+      "user_id": "u02",
+      "cost": 0.6412
+    },
+    {
+      "id": "flow:src4:u03",
+      "kind": "flow",
+      "source_id": "src4",
+      "user_id": "u03",
+      "cost": 0.6628000000000001
+    },
+    {
+      "id": "flow:src4:u04",
+      "kind": "flow",
+      "source_id": "src4",
+      "user_id": "u04",
+      "cost": 0.7088
+    },
+    {
+      "id": "flow:src4:u05",
+      "kind": "flow",
+      "source_id": "src4",
+      "user_id": "u05",
+      "cost": 0.7565
+    },
+    {
+      "id": "flow:src4:u06",
+      "kind": "flow",
+      "source_id": "src4",
+      "user_id": "u06",
+      "cost": 0.5488
+    },
+    {
+      "id": "flow:src4:u07",
+      "kind": "flow",
+      "source_id": "src4",
+      "user_id": "u07",
+      "cost": 0.5948
+    },
+    {
+      "id": "flow:src4:u08",
+      "kind": "flow",
+      "source_id": "src4",
+      "user_id": "u08",
+      "cost": 0.6198
+    },
+    {
+      "id": "flow:src4:u09",
+      "kind": "flow",
+      "source_id": "src4",
+      "user_id": "u09",
+      "cost": 0.6644
+    },
+    {
+      "id": "flow:src4:u10",
+      "kind": "flow",
+      "source_id": "src4",
+      "user_id": "u10",
+      "cost": 0.7107
+    },
+    {
+      "id": "flow:src4:u12",
+      "kind": "flow",
+      "source_id": "src4",
+      "user_id": "u12",
+      "cost": 0.5473
+    },
+    {
+      "id": "flow:src5:u01",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u01",
+      "cost": 0.7084
+    },
+    {
+      "id": "flow:src5:u02",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u02",
+      "cost": 0.757
+    },
+    {
+      "id": "flow:src5:u03",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u03",
+      "cost": 0.7716000000000001
+    },
+    {
+      "id": "flow:src5:u04",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u04",
+      "cost": 0.5737
+    },
+    {
+      "id": "flow:src5:u05",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u05",
+      "cost": 0.6174
+    },
+    {
+      "id": "flow:src5:u06",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u06",
+      "cost": 0.6628000000000001
+    },
+    {
+      "id": "flow:src5:u07",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u07",
+      "cost": 0.7099
+    },
+    {
+      "id": "flow:src5:u08",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u08",
+      "cost": 0.7588
+    },
+    {
+      "id": "flow:src5:u09",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u09",
+      "cost": 0.7737
+    },
+    {
+      "id": "flow:src5:u10",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u10",
+      "cost": 0.5743
+    },
+    {
+      "id": "flow:src5:u11",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u11",
+      "cost": 0.6183000000000001
+    },
+    {
+      "id": "flow:src5:u12",
+      "kind": "flow",
+      "source_id": "src5",
+      "user_id": "u12",
+      "cost": 0.664
+    },
+    {
+      "id": "flow:src6:u01",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u01",
+      "cost": 0.8709
+    },
+    {
+      "id": "flow:src6:u02",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u02",
+      "cost": 0.6444
+    },
+    {
+      "id": "flow:src6:u03",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u03",
+      "cost": 0.6866
+    },
+    {
+      "id": "flow:src6:u04",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u04",
+      "cost": 0.7305999999999999
+    },
+    {
+      "id": "flow:src6:u05",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u05",
+      "cost": 0.7763
+    },
+    {
+      "id": "flow:src6:u06",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u06",
+      "cost": 0.8238
+    },
+    {
+      "id": "flow:src6:u07",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u07",
+      "cost": 0.873
+    },
+    {
+      "id": "flow:src6:u08",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u08",
+      "cost": 0.645
+    },
+    {
+      "id": "flow:src6:u09",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u09",
+      "cost": 0.6875
+    },
+    {
+      "id": "flow:src6:u10",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u10",
+      "cost": 0.7318
+    },
+    {
+      "id": "flow:src6:u11",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u11",
+      "cost": 0.7777999999999999
+    },
+    {
+      "id": "flow:src6:u12",
+      "kind": "flow",
+      "source_id": "src6",
+      "user_id": "u12",
+      "cost": 0.8254999999999999
+    },
+    {
+      "id": "flow:src7:u01",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u01",
+      "cost": 0.7724
+    },
+    {
+      "id": "flow:src7:u02",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u02",
+      "cost": 0.802
+    },
+    {
+      "id": "flow:src7:u03",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u03",
+      "cost": 0.8463
+    },
+    {
+      "id": "flow:src7:u04",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u04",
+      "cost": 0.8923
+    },
+    {
+      "id": "flow:src7:u05",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u05",
+      "cost": 0.94
+    },
+    {
+      "id": "flow:src7:u06",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u06",
+      "cost": 0.9895
+    },
+    {
+      "id": "flow:src7:u07",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u07",
+      "cost": 0.7603
+    },
+    {
+      "id": "flow:src7:u08",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u08",
+      "cost": 0.8031
+    },
+    {
+      "id": "flow:src7:u09",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u09",
+      "cost": 0.8476
+    },
+    {
+      "id": "flow:src7:u10",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u10",
+      "cost": 0.8939
+    },
+    {
+      "id": "flow:src7:u11",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u11",
+      "cost": 0.9419
+    },
+    {
+      "id": "flow:src7:u12",
+      "kind": "flow",
+      "source_id": "src7",
+      "user_id": "u12",
+      "cost": 0.9917
+    },
+    {
+      "id": "shortfall:u01",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u01",
+      "cost": 18.0
+    },
+    {
+      "id": "shortfall:u02",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u02",
+      "cost": 18.0
+    },
+    {
+      "id": "shortfall:u03",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u03",
+      "cost": 18.0
+    },
+    {
+      "id": "shortfall:u04",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u04",
+      "cost": 18.0
+    },
+    {
+      "id": "shortfall:u05",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u05",
+      "cost": 18.0
+    },
+    {
+      "id": "shortfall:u06",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u06",
+      "cost": 18.0
+    },
+    {
+      "id": "shortfall:u07",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u07",
+      "cost": 18.0
+    },
+    {
+      "id": "shortfall:u08",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u08",
+      "cost": 18.0
+    },
+    {
+      "id": "shortfall:u09",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u09",
+      "cost": 18.0
+    },
+    {
+      "id": "shortfall:u10",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u10",
+      "cost": 18.0
+    },
+    {
+      "id": "shortfall:u11",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u11",
+      "cost": 18.0
+    },
+    {
+      "id": "shortfall:u12",
+      "kind": "shortfall",
+      "source_id": null,
+      "user_id": "u12",
+      "cost": 18.0
+    },
+    {
+      "id": "slack:source_cap:src1",
+      "kind": "slack_source_cap",
+      "source_id": "src1",
+      "user_id": null,
+      "cost": 0
+    },
+    {
+      "id": "slack:source_cap:src2",
+      "kind": "slack_source_cap",
+      "source_id": "src2",
+      "user_id": null,
+      "cost": 0
+    },
+    {
+      "id": "slack:source_cap:src3",
+      "kind": "slack_source_cap",
+      "source_id": "src3",
+      "user_id": null,
+      "cost": 0
+    },
+    {
+      "id": "slack:source_cap:src4",
+      "kind": "slack_source_cap",
+      "source_id": "src4",
+      "user_id": null,
+      "cost": 0
+    },
+    {
+      "id": "slack:source_cap:src5",
+      "kind": "slack_source_cap",
+      "source_id": "src5",
+      "user_id": null,
+      "cost": 0
+    },
+    {
+      "id": "slack:source_cap:src6",
+      "kind": "slack_source_cap",
+      "source_id": "src6",
+      "user_id": null,
+      "cost": 0
+    },
+    {
+      "id": "slack:source_cap:src7",
+      "kind": "slack_source_cap",
+      "source_id": "src7",
+      "user_id": null,
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src1:u01",
+      "kind": "slack_lane_cap",
+      "source_id": "src1",
+      "user_id": "u01",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src1:u02",
+      "kind": "slack_lane_cap",
+      "source_id": "src1",
+      "user_id": "u02",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src1:u03",
+      "kind": "slack_lane_cap",
+      "source_id": "src1",
+      "user_id": "u03",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src1:u05",
+      "kind": "slack_lane_cap",
+      "source_id": "src1",
+      "user_id": "u05",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src1:u06",
+      "kind": "slack_lane_cap",
+      "source_id": "src1",
+      "user_id": "u06",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src1:u07",
+      "kind": "slack_lane_cap",
+      "source_id": "src1",
+      "user_id": "u07",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src1:u08",
+      "kind": "slack_lane_cap",
+      "source_id": "src1",
+      "user_id": "u08",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src1:u09",
+      "kind": "slack_lane_cap",
+      "source_id": "src1",
+      "user_id": "u09",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src1:u10",
+      "kind": "slack_lane_cap",
+      "source_id": "src1",
+      "user_id": "u10",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src1:u11",
+      "kind": "slack_lane_cap",
+      "source_id": "src1",
+      "user_id": "u11",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src1:u12",
+      "kind": "slack_lane_cap",
+      "source_id": "src1",
+      "user_id": "u12",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u01",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u01",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u02",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u02",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u03",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u03",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u04",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u04",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u05",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u05",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u06",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u06",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u07",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u07",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u08",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u08",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u09",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u09",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u10",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u10",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u11",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u11",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src2:u12",
+      "kind": "slack_lane_cap",
+      "source_id": "src2",
+      "user_id": "u12",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u01",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u01",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u02",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u02",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u03",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u03",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u04",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u04",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u05",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u05",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u06",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u06",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u07",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u07",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u08",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u08",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u09",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u09",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u10",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u10",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u11",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u11",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src3:u12",
+      "kind": "slack_lane_cap",
+      "source_id": "src3",
+      "user_id": "u12",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src4:u01",
+      "kind": "slack_lane_cap",
+      "source_id": "src4",
+      "user_id": "u01",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src4:u02",
+      "kind": "slack_lane_cap",
+      "source_id": "src4",
+      "user_id": "u02",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src4:u03",
+      "kind": "slack_lane_cap",
+      "source_id": "src4",
+      "user_id": "u03",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src4:u04",
+      "kind": "slack_lane_cap",
+      "source_id": "src4",
+      "user_id": "u04",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src4:u05",
+      "kind": "slack_lane_cap",
+      "source_id": "src4",
+      "user_id": "u05",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src4:u06",
+      "kind": "slack_lane_cap",
+      "source_id": "src4",
+      "user_id": "u06",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src4:u07",
+      "kind": "slack_lane_cap",
+      "source_id": "src4",
+      "user_id": "u07",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src4:u08",
+      "kind": "slack_lane_cap",
+      "source_id": "src4",
+      "user_id": "u08",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src4:u09",
+      "kind": "slack_lane_cap",
+      "source_id": "src4",
+      "user_id": "u09",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src4:u10",
+      "kind": "slack_lane_cap",
+      "source_id": "src4",
+      "user_id": "u10",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src4:u12",
+      "kind": "slack_lane_cap",
+      "source_id": "src4",
+      "user_id": "u12",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u01",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u01",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u02",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u02",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u03",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u03",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u04",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u04",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u05",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u05",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u06",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u06",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u07",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u07",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u08",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u08",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u09",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u09",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u10",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u10",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u11",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u11",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src5:u12",
+      "kind": "slack_lane_cap",
+      "source_id": "src5",
+      "user_id": "u12",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u01",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u01",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u02",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u02",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u03",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u03",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u04",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u04",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u05",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u05",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u06",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u06",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u07",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u07",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u08",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u08",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u09",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u09",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u10",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u10",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u11",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u11",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src6:u12",
+      "kind": "slack_lane_cap",
+      "source_id": "src6",
+      "user_id": "u12",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u01",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u01",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u02",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u02",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u03",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u03",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u04",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u04",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u05",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u05",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u06",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u06",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u07",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u07",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u08",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u08",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u09",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u09",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u10",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u10",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u11",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u11",
+      "cost": 0
+    },
+    {
+      "id": "slack:lane_cap:src7:u12",
+      "kind": "slack_lane_cap",
+      "source_id": "src7",
+      "user_id": "u12",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u01",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u01",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u02",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u02",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u03",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u03",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u04",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u04",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u05",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u05",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u06",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u06",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u07",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u07",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u08",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u08",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u09",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u09",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u10",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u10",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u11",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u11",
+      "cost": 0
+    },
+    {
+      "id": "slack:minservice:u12",
+      "kind": "slack_minservice",
+      "source_id": null,
+      "user_id": "u12",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u01:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u01",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u01:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u01",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u01:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u01",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u02:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u02",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u02:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u02",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u02:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u02",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u03:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u03",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u03:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u03",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u03:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u03",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u04:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u04",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u04:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u04",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u04:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u04",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u05:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u05",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u05:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u05",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u05:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u05",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u06:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u06",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u06:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u06",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u06:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u06",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u07:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u07",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u07:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u07",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u07:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u07",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u08:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u08",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u08:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u08",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u08:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u08",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u09:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u09",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u09:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u09",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u09:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u09",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u10:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u10",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u10:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u10",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u10:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u10",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u11:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u11",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u11:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u11",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u11:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u11",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u12:tds",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u12",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u12:nitrogen",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u12",
+      "cost": 0
+    },
+    {
+      "id": "slack:quality:u12:hardness",
+      "kind": "slack_quality",
+      "source_id": null,
+      "user_id": "u12",
+      "cost": 0
+    }
+  ],
+  "constraints": [
+    {
+      "id": "source_cap:src1",
+      "kind": "source_cap",
+      "source_id": "src1",
+      "user_id": null,
+      "indicator": null,
+      "rhs": 1503.3,
+      "coefficients": {
+        "flow:src1:u01": 1.0,
+        "flow:src1:u02": 1.0,
+        "flow:src1:u03": 1.0,
+        "flow:src1:u05": 1.0,
+        "flow:src1:u06": 1.0,
+        "flow:src1:u07": 1.0,
+        "flow:src1:u08": 1.0,
+        "flow:src1:u09": 1.0,
+        "flow:src1:u10": 1.0,
+        "flow:src1:u11": 1.0,
+        "flow:src1:u12": 1.0,
+        "slack:source_cap:src1": 1.0
+      }
+    },
+    {
+      "id": "source_cap:src2",
+      "kind": "source_cap",
+      "source_id": "src2",
+      "user_id": null,
+      "indicator": null,
+      "rhs": 1744.6,
+      "coefficients": {
+        "flow:src2:u01": 1.0,
+        "flow:src2:u02": 1.0,
+        "flow:src2:u03": 1.0,
+        "flow:src2:u04": 1.0,
+        "flow:src2:u05": 1.0,
+        "flow:src2:u06": 1.0,
+        "flow:src2:u07": 1.0,
+        "flow:src2:u08": 1.0,
+        "flow:src2:u09": 1.0,
+        "flow:src2:u10": 1.0,
+        "flow:src2:u11": 1.0,
+        "flow:src2:u12": 1.0,
+        "slack:source_cap:src2": 1.0
+      }
+    },
+    {
+      "id": "source_cap:src3",
+      "kind": "source_cap",
+      "source_id": "src3",
+      "user_id": null,
+      "indicator": null,
+      "rhs": 1983.6,
+      "coefficients": {
+        "flow:src3:u01": 1.0,
+        "flow:src3:u02": 1.0,
+        "flow:src3:u03": 1.0,
+        "flow:src3:u04": 1.0,
+        "flow:src3:u05": 1.0,
+        "flow:src3:u06": 1.0,
+        "flow:src3:u07": 1.0,
+        "flow:src3:u08": 1.0,
+        "flow:src3:u09": 1.0,
+        "flow:src3:u10": 1.0,
+        "flow:src3:u11": 1.0,
+        "flow:src3:u12": 1.0,
+        "slack:source_cap:src3": 1.0
+      }
+    },
+    {
+      "id": "source_cap:src4",
+      "kind": "source_cap",
+      "source_id": "src4",
+      "user_id": null,
+      "indicator": null,
+      "rhs": 2209.1,
+      "coefficients": {
+        "flow:src4:u01": 1.0,
+        "flow:src4:u02": 1.0,
+        "flow:src4:u03": 1.0,
+        "flow:src4:u04": 1.0,
+        "flow:src4:u05": 1.0,
+        "flow:src4:u06": 1.0,
+        "flow:src4:u07": 1.0,
+        "flow:src4:u08": 1.0,
+        "flow:src4:u09": 1.0,
+        "flow:src4:u10": 1.0,
+        "flow:src4:u12": 1.0,
+        "slack:source_cap:src4": 1.0
+      }
+    },
+    {
+      "id": "source_cap:src5",
+      "kind": "source_cap",
+      "source_id": "src5",
+      "user_id": null,
+      "indicator": null,
+      "rhs": 1368.2,
+      "coefficients": {
+        "flow:src5:u01": 1.0,
+        "flow:src5:u02": 1.0,
+        "flow:src5:u03": 1.0,
+        "flow:src5:u04": 1.0,
+        "flow:src5:u05": 1.0,
+        "flow:src5:u06": 1.0,
+        "flow:src5:u07": 1.0,
+        "flow:src5:u08": 1.0,
+        "flow:src5:u09": 1.0,
+        "flow:src5:u10": 1.0,
+        "flow:src5:u11": 1.0,
+        "flow:src5:u12": 1.0,
+        "slack:source_cap:src5": 1.0
+      }
+    },
+    {
+      "id": "source_cap:src6",
+      "kind": "source_cap",
+      "source_id": "src6",
+      "user_id": null,
+      "indicator": null,
+      "rhs": 1594.2,
+      "coefficients": {
+        "flow:src6:u01": 1.0,
+        "flow:src6:u02": 1.0,
+        "flow:src6:u03": 1.0,
+        "flow:src6:u04": 1.0,
+        "flow:src6:u05": 1.0,
+        "flow:src6:u06": 1.0,
+        "flow:src6:u07": 1.0,
+        "flow:src6:u08": 1.0,
+        "flow:src6:u09": 1.0,
+        "flow:src6:u10": 1.0,
+        "flow:src6:u11": 1.0,
+        "flow:src6:u12": 1.0,
+        "slack:source_cap:src6": 1.0
+      }
+    },
+    {
+      "id": "source_cap:src7",
+      "kind": "source_cap",
+      "source_id": "src7",
+      "user_id": null,
+      "indicator": null,
+      "rhs": 1818.1,
+      "coefficients": {
+        "flow:src7:u01": 1.0,
+        "flow:src7:u02": 1.0,
+        "flow:src7:u03": 1.0,
+        "flow:src7:u04": 1.0,
+        "flow:src7:u05": 1.0,
+        "flow:src7:u06": 1.0,
+        "flow:src7:u07": 1.0,
+        "flow:src7:u08": 1.0,
+        "flow:src7:u09": 1.0,
+        "flow:src7:u10": 1.0,
+        "flow:src7:u11": 1.0,
+        "flow:src7:u12": 1.0,
+        "slack:source_cap:src7": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src1:u01",
+      "kind": "lane_cap",
+      "source_id": "src1",
+      "user_id": "u01",
+      "indicator": null,
+      "rhs": 756.7,
+      "coefficients": {
+        "flow:src1:u01": 1.0,
+        "slack:lane_cap:src1:u01": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src1:u02",
+      "kind": "lane_cap",
+      "source_id": "src1",
+      "user_id": "u02",
+      "indicator": null,
+      "rhs": 920.2,
+      "coefficients": {
+        "flow:src1:u02": 1.0,
+        "slack:lane_cap:src1:u02": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src1:u03",
+      "kind": "lane_cap",
+      "source_id": "src1",
+      "user_id": "u03",
+      "indicator": null,
+      "rhs": 1084.4,
+      "coefficients": {
+        "flow:src1:u03": 1.0,
+        "slack:lane_cap:src1:u03": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src1:u05",
+      "kind": "lane_cap",
+      "source_id": "src1",
+      "user_id": "u05",
+      "indicator": null,
+      "rhs": 599.3,
+      "coefficients": {
+        "flow:src1:u05": 1.0,
+        "slack:lane_cap:src1:u05": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src1:u06",
+      "kind": "lane_cap",
+      "source_id": "src1",
+      "user_id": "u06",
+      "indicator": null,
+      "rhs": 763.5,
+      "coefficients": {
+        "flow:src1:u06": 1.0,
+        "slack:lane_cap:src1:u06": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src1:u07",
+      "kind": "lane_cap",
+      "source_id": "src1",
+      "user_id": "u07",
+      "indicator": null,
+      "rhs": 928.4,
+      "coefficients": {
+        "flow:src1:u07": 1.0,
+        "slack:lane_cap:src1:u07": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src1:u08",
+      "kind": "lane_cap",
+      "source_id": "src1",
+      "user_id": "u08",
+      "indicator": null,
+      "rhs": 1094.1,
+      "coefficients": {
+        "flow:src1:u08": 1.0,
+        "slack:lane_cap:src1:u08": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src1:u09",
+      "kind": "lane_cap",
+      "source_id": "src1",
+      "user_id": "u09",
+      "indicator": null,
+      "rhs": 439.7,
+      "coefficients": {
+        "flow:src1:u09": 1.0,
+        "slack:lane_cap:src1:u09": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src1:u10",
+      "kind": "lane_cap",
+      "source_id": "src1",
+      "user_id": "u10",
+      "indicator": null,
+      "rhs": 601.9,
+      "coefficients": {
+        "flow:src1:u10": 1.0,
+        "slack:lane_cap:src1:u10": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src1:u11",
+      "kind": "lane_cap",
+      "source_id": "src1",
+      "user_id": "u11",
+      "indicator": null,
+      "rhs": 763.5,
+      "coefficients": {
+        "flow:src1:u11": 1.0,
+        "slack:lane_cap:src1:u11": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src1:u12",
+      "kind": "lane_cap",
+      "source_id": "src1",
+      "user_id": "u12",
+      "indicator": null,
+      "rhs": 924.3,
+      "coefficients": {
+        "flow:src1:u12": 1.0,
+        "slack:lane_cap:src1:u12": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u01",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u01",
+      "indicator": null,
+      "rhs": 922.3,
+      "coefficients": {
+        "flow:src2:u01": 1.0,
+        "slack:lane_cap:src2:u01": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u02",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u02",
+      "indicator": null,
+      "rhs": 1082.0,
+      "coefficients": {
+        "flow:src2:u02": 1.0,
+        "slack:lane_cap:src2:u02": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u03",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u03",
+      "indicator": null,
+      "rhs": 433.9,
+      "coefficients": {
+        "flow:src2:u03": 1.0,
+        "slack:lane_cap:src2:u03": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u04",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u04",
+      "indicator": null,
+      "rhs": 594.0,
+      "coefficients": {
+        "flow:src2:u04": 1.0,
+        "slack:lane_cap:src2:u04": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u05",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u05",
+      "indicator": null,
+      "rhs": 753.4,
+      "coefficients": {
+        "flow:src2:u05": 1.0,
+        "slack:lane_cap:src2:u05": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u06",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u06",
+      "indicator": null,
+      "rhs": 916.1,
+      "coefficients": {
+        "flow:src2:u06": 1.0,
+        "slack:lane_cap:src2:u06": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u07",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u07",
+      "indicator": null,
+      "rhs": 1079.6,
+      "coefficients": {
+        "flow:src2:u07": 1.0,
+        "slack:lane_cap:src2:u07": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u08",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u08",
+      "indicator": null,
+      "rhs": 434.8,
+      "coefficients": {
+        "flow:src2:u08": 1.0,
+        "slack:lane_cap:src2:u08": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u09",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u09",
+      "indicator": null,
+      "rhs": 598.0,
+      "coefficients": {
+        "flow:src2:u09": 1.0,
+        "slack:lane_cap:src2:u09": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u10",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u10",
+      "indicator": null,
+      "rhs": 761.8,
+      "coefficients": {
+        "flow:src2:u10": 1.0,
+        "slack:lane_cap:src2:u10": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u11",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u11",
+      "indicator": null,
+      "rhs": 926.4,
+      "coefficients": {
+        "flow:src2:u11": 1.0,
+        "slack:lane_cap:src2:u11": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src2:u12",
+      "kind": "lane_cap",
+      "source_id": "src2",
+      "user_id": "u12",
+      "indicator": null,
+      "rhs": 1091.7,
+      "coefficients": {
+        "flow:src2:u12": 1.0,
+        "slack:lane_cap:src2:u12": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u01",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u01",
+      "indicator": null,
+      "rhs": 1094.1,
+      "coefficients": {
+        "flow:src3:u01": 1.0,
+        "slack:lane_cap:src3:u01": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u02",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u02",
+      "indicator": null,
+      "rhs": 439.7,
+      "coefficients": {
+        "flow:src3:u02": 1.0,
+        "slack:lane_cap:src3:u02": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u03",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u03",
+      "indicator": null,
+      "rhs": 601.9,
+      "coefficients": {
+        "flow:src3:u03": 1.0,
+        "slack:lane_cap:src3:u03": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u04",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u04",
+      "indicator": null,
+      "rhs": 763.5,
+      "coefficients": {
+        "flow:src3:u04": 1.0,
+        "slack:lane_cap:src3:u04": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u05",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u05",
+      "indicator": null,
+      "rhs": 924.3,
+      "coefficients": {
+        "flow:src3:u05": 1.0,
+        "slack:lane_cap:src3:u05": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u06",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u06",
+      "indicator": null,
+      "rhs": 1084.4,
+      "coefficients": {
+        "flow:src3:u06": 1.0,
+        "slack:lane_cap:src3:u06": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u07",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u07",
+      "indicator": null,
+      "rhs": 434.8,
+      "coefficients": {
+        "flow:src3:u07": 1.0,
+        "slack:lane_cap:src3:u07": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u08",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u08",
+      "indicator": null,
+      "rhs": 595.3,
+      "coefficients": {
+        "flow:src3:u08": 1.0,
+        "slack:lane_cap:src3:u08": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u09",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u09",
+      "indicator": null,
+      "rhs": 755.1,
+      "coefficients": {
+        "flow:src3:u09": 1.0,
+        "slack:lane_cap:src3:u09": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u10",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u10",
+      "indicator": null,
+      "rhs": 914.1,
+      "coefficients": {
+        "flow:src3:u10": 1.0,
+        "slack:lane_cap:src3:u10": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u11",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u11",
+      "indicator": null,
+      "rhs": 1077.2,
+      "coefficients": {
+        "flow:src3:u11": 1.0,
+        "slack:lane_cap:src3:u11": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src3:u12",
+      "kind": "lane_cap",
+      "source_id": "src3",
+      "user_id": "u12",
+      "indicator": null,
+      "rhs": 433.9,
+      "coefficients": {
+        "flow:src3:u12": 1.0,
+        "slack:lane_cap:src3:u12": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src4:u01",
+      "kind": "lane_cap",
+      "source_id": "src4",
+      "user_id": "u01",
+      "indicator": null,
+      "rhs": 434.8,
+      "coefficients": {
+        "flow:src4:u01": 1.0,
+        "slack:lane_cap:src4:u01": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src4:u02",
+      "kind": "lane_cap",
+      "source_id": "src4",
+      "user_id": "u02",
+      "indicator": null,
+      "rhs": 598.0,
+      "coefficients": {
+        "flow:src4:u02": 1.0,
+        "slack:lane_cap:src4:u02": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src4:u03",
+      "kind": "lane_cap",
+      "source_id": "src4",
+      "user_id": "u03",
+      "indicator": null,
+      "rhs": 761.8,
+      "coefficients": {
+        "flow:src4:u03": 1.0,
+        "slack:lane_cap:src4:u03": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src4:u04",
+      "kind": "lane_cap",
+      "source_id": "src4",
+      "user_id": "u04",
+      "indicator": null,
+      "rhs": 926.4,
+      "coefficients": {
+        "flow:src4:u04": 1.0,
+        "slack:lane_cap:src4:u04": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src4:u05",
+      "kind": "lane_cap",
+      "source_id": "src4",
+      "user_id": "u05",
+      "indicator": null,
+      "rhs": 1091.7,
+      "coefficients": {
+        "flow:src4:u05": 1.0,
+        "slack:lane_cap:src4:u05": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src4:u06",
+      "kind": "lane_cap",
+      "source_id": "src4",
+      "user_id": "u06",
+      "indicator": null,
+      "rhs": 439.7,
+      "coefficients": {
+        "flow:src4:u06": 1.0,
+        "slack:lane_cap:src4:u06": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src4:u07",
+      "kind": "lane_cap",
+      "source_id": "src4",
+      "user_id": "u07",
+      "indicator": null,
+      "rhs": 603.3,
+      "coefficients": {
+        "flow:src4:u07": 1.0,
+        "slack:lane_cap:src4:u07": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src4:u08",
+      "kind": "lane_cap",
+      "source_id": "src4",
+      "user_id": "u08",
+      "indicator": null,
+      "rhs": 765.2,
+      "coefficients": {
+        "flow:src4:u08": 1.0,
+        "slack:lane_cap:src4:u08": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src4:u09",
+      "kind": "lane_cap",
+      "source_id": "src4",
+      "user_id": "u09",
+      "indicator": null,
+      "rhs": 926.4,
+      "coefficients": {
+        "flow:src4:u09": 1.0,
+        "slack:lane_cap:src4:u09": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src4:u10",
+      "kind": "lane_cap",
+      "source_id": "src4",
+      "user_id": "u10",
+      "indicator": null,
+      "rhs": 1086.9,
+      "coefficients": {
+        "flow:src4:u10": 1.0,
+        "slack:lane_cap:src4:u10": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src4:u12",
+      "kind": "lane_cap",
+      "source_id": "src4",
+      "user_id": "u12",
+      "indicator": null,
+      "rhs": 598.0,
+      "coefficients": {
+        "flow:src4:u12": 1.0,
+        "slack:lane_cap:src4:u12": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u01",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u01",
+      "indicator": null,
+      "rhs": 596.6,
+      "coefficients": {
+        "flow:src5:u01": 1.0,
+        "slack:lane_cap:src5:u01": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u02",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u02",
+      "indicator": null,
+      "rhs": 756.7,
+      "coefficients": {
+        "flow:src5:u02": 1.0,
+        "slack:lane_cap:src5:u02": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u03",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u03",
+      "indicator": null,
+      "rhs": 916.1,
+      "coefficients": {
+        "flow:src5:u03": 1.0,
+        "slack:lane_cap:src5:u03": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u04",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u04",
+      "indicator": null,
+      "rhs": 1074.8,
+      "coefficients": {
+        "flow:src5:u04": 1.0,
+        "slack:lane_cap:src5:u04": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u05",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u05",
+      "indicator": null,
+      "rhs": 432.9,
+      "coefficients": {
+        "flow:src5:u05": 1.0,
+        "slack:lane_cap:src5:u05": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u06",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u06",
+      "indicator": null,
+      "rhs": 595.3,
+      "coefficients": {
+        "flow:src5:u06": 1.0,
+        "slack:lane_cap:src5:u06": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u07",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u07",
+      "indicator": null,
+      "rhs": 758.4,
+      "coefficients": {
+        "flow:src5:u07": 1.0,
+        "slack:lane_cap:src5:u07": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u08",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u08",
+      "indicator": null,
+      "rhs": 922.3,
+      "coefficients": {
+        "flow:src5:u08": 1.0,
+        "slack:lane_cap:src5:u08": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u09",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u09",
+      "indicator": null,
+      "rhs": 1086.9,
+      "coefficients": {
+        "flow:src5:u09": 1.0,
+        "slack:lane_cap:src5:u09": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u10",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u10",
+      "indicator": null,
+      "rhs": 437.7,
+      "coefficients": {
+        "flow:src5:u10": 1.0,
+        "slack:lane_cap:src5:u10": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u11",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u11",
+      "indicator": null,
+      "rhs": 601.9,
+      "coefficients": {
+        "flow:src5:u11": 1.0,
+        "slack:lane_cap:src5:u11": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src5:u12",
+      "kind": "lane_cap",
+      "source_id": "src5",
+      "user_id": "u12",
+      "indicator": null,
+      "rhs": 766.9,
+      "coefficients": {
+        "flow:src5:u12": 1.0,
+        "slack:lane_cap:src5:u12": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u01",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u01",
+      "indicator": null,
+      "rhs": 766.9,
+      "coefficients": {
+        "flow:src6:u01": 1.0,
+        "slack:lane_cap:src6:u01": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u02",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u02",
+      "indicator": null,
+      "rhs": 928.4,
+      "coefficients": {
+        "flow:src6:u02": 1.0,
+        "slack:lane_cap:src6:u02": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u03",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u03",
+      "indicator": null,
+      "rhs": 1089.3,
+      "coefficients": {
+        "flow:src6:u03": 1.0,
+        "slack:lane_cap:src6:u03": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u04",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u04",
+      "indicator": null,
+      "rhs": 436.8,
+      "coefficients": {
+        "flow:src6:u04": 1.0,
+        "slack:lane_cap:src6:u04": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u05",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u05",
+      "indicator": null,
+      "rhs": 598.0,
+      "coefficients": {
+        "flow:src6:u05": 1.0,
+        "slack:lane_cap:src6:u05": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u06",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u06",
+      "indicator": null,
+      "rhs": 758.4,
+      "coefficients": {
+        "flow:src6:u06": 1.0,
+        "slack:lane_cap:src6:u06": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u07",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u07",
+      "indicator": null,
+      "rhs": 918.2,
+      "coefficients": {
+        "flow:src6:u07": 1.0,
+        "slack:lane_cap:src6:u07": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u08",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u08",
+      "indicator": null,
+      "rhs": 1077.2,
+      "coefficients": {
+        "flow:src6:u08": 1.0,
+        "slack:lane_cap:src6:u08": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u09",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u09",
+      "indicator": null,
+      "rhs": 431.9,
+      "coefficients": {
+        "flow:src6:u09": 1.0,
+        "slack:lane_cap:src6:u09": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u10",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u10",
+      "indicator": null,
+      "rhs": 594.0,
+      "coefficients": {
+        "flow:src6:u10": 1.0,
+        "slack:lane_cap:src6:u10": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u11",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u11",
+      "indicator": null,
+      "rhs": 756.7,
+      "coefficients": {
+        "flow:src6:u11": 1.0,
+        "slack:lane_cap:src6:u11": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src6:u12",
+      "kind": "lane_cap",
+      "source_id": "src6",
+      "user_id": "u12",
+      "indicator": null,
+      "rhs": 920.2,
+      "coefficients": {
+        "flow:src6:u12": 1.0,
+        "slack:lane_cap:src6:u12": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u01",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u01",
+      "indicator": null,
+      "rhs": 922.3,
+      "coefficients": {
+        "flow:src7:u01": 1.0,
+        "slack:lane_cap:src7:u01": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u02",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u02",
+      "indicator": null,
+      "rhs": 1086.9,
+      "coefficients": {
+        "flow:src7:u02": 1.0,
+        "slack:lane_cap:src7:u02": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u03",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u03",
+      "indicator": null,
+      "rhs": 437.7,
+      "coefficients": {
+        "flow:src7:u03": 1.0,
+        "slack:lane_cap:src7:u03": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u04",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u04",
+      "indicator": null,
+      "rhs": 601.9,
+      "coefficients": {
+        "flow:src7:u04": 1.0,
+        "slack:lane_cap:src7:u04": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u05",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u05",
+      "indicator": null,
+      "rhs": 766.9,
+      "coefficients": {
+        "flow:src7:u05": 1.0,
+        "slack:lane_cap:src7:u05": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u06",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u06",
+      "indicator": null,
+      "rhs": 930.5,
+      "coefficients": {
+        "flow:src7:u06": 1.0,
+        "slack:lane_cap:src7:u06": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u07",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u07",
+      "indicator": null,
+      "rhs": 1091.7,
+      "coefficients": {
+        "flow:src7:u07": 1.0,
+        "slack:lane_cap:src7:u07": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u08",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u08",
+      "indicator": null,
+      "rhs": 437.7,
+      "coefficients": {
+        "flow:src7:u08": 1.0,
+        "slack:lane_cap:src7:u08": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u09",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u09",
+      "indicator": null,
+      "rhs": 599.3,
+      "coefficients": {
+        "flow:src7:u09": 1.0,
+        "slack:lane_cap:src7:u09": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u10",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u10",
+      "indicator": null,
+      "rhs": 760.1,
+      "coefficients": {
+        "flow:src7:u10": 1.0,
+        "slack:lane_cap:src7:u10": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u11",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u11",
+      "indicator": null,
+      "rhs": 920.2,
+      "coefficients": {
+        "flow:src7:u11": 1.0,
+        "slack:lane_cap:src7:u11": 1.0
+      }
+    },
+    {
+      "id": "lane_cap:src7:u12",
+      "kind": "lane_cap",
+      "source_id": "src7",
+      "user_id": "u12",
+      "indicator": null,
+      "rhs": 1079.6,
+      "coefficients": {
+        "flow:src7:u12": 1.0,
+        "slack:lane_cap:src7:u12": 1.0
+      }
+    },
+    {
+      "id": "balance:u01",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u01",
+      "indicator": null,
+      "rhs": 595.3,
+      "coefficients": {
+        "flow:src1:u01": 1.0,
+        "flow:src2:u01": 1.0,
+        "flow:src3:u01": 1.0,
+        "flow:src4:u01": 1.0,
+        "flow:src5:u01": 1.0,
+        "flow:src6:u01": 1.0,
+        "flow:src7:u01": 1.0,
+        "shortfall:u01": 1.0
+      }
+    },
+    {
+      "id": "balance:u02",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u02",
+      "indicator": null,
+      "rhs": 677.2,
+      "coefficients": {
+        "flow:src1:u02": 1.0,
+        "flow:src2:u02": 1.0,
+        "flow:src3:u02": 1.0,
+        "flow:src4:u02": 1.0,
+        "flow:src5:u02": 1.0,
+        "flow:src6:u02": 1.0,
+        "flow:src7:u02": 1.0,
+        "shortfall:u02": 1.0
+      }
+    },
+    {
+      "id": "balance:u03",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u03",
+      "indicator": null,
+      "rhs": 759.8,
+      "coefficients": {
+        "flow:src1:u03": 1.0,
+        "flow:src2:u03": 1.0,
+        "flow:src3:u03": 1.0,
+        "flow:src4:u03": 1.0,
+        "flow:src5:u03": 1.0,
+        "flow:src6:u03": 1.0,
+        "flow:src7:u03": 1.0,
+        "shortfall:u03": 1.0
+      }
+    },
+    {
+      "id": "balance:u04",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u04",
+      "indicator": null,
+      "rhs": 843.3,
+      "coefficients": {
+        "flow:src2:u04": 1.0,
+        "flow:src3:u04": 1.0,
+        "flow:src4:u04": 1.0,
+        "flow:src5:u04": 1.0,
+        "flow:src6:u04": 1.0,
+        "flow:src7:u04": 1.0,
+        "shortfall:u04": 1.0
+      }
+    },
+    {
+      "id": "balance:u05",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u05",
+      "indicator": null,
+      "rhs": 908.1,
+      "coefficients": {
+        "flow:src1:u05": 1.0,
+        "flow:src2:u05": 1.0,
+        "flow:src3:u05": 1.0,
+        "flow:src4:u05": 1.0,
+        "flow:src5:u05": 1.0,
+        "flow:src6:u05": 1.0,
+        "flow:src7:u05": 1.0,
+        "shortfall:u05": 1.0
+      }
+    },
+    {
+      "id": "balance:u06",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u06",
+      "indicator": null,
+      "rhs": 991.5,
+      "coefficients": {
+        "flow:src1:u06": 1.0,
+        "flow:src2:u06": 1.0,
+        "flow:src3:u06": 1.0,
+        "flow:src4:u06": 1.0,
+        "flow:src5:u06": 1.0,
+        "flow:src6:u06": 1.0,
+        "flow:src7:u06": 1.0,
+        "shortfall:u06": 1.0
+      }
+    },
+    {
+      "id": "balance:u07",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u07",
+      "indicator": null,
+      "rhs": 1075.7,
+      "coefficients": {
+        "flow:src1:u07": 1.0,
+        "flow:src2:u07": 1.0,
+        "flow:src3:u07": 1.0,
+        "flow:src4:u07": 1.0,
+        "flow:src5:u07": 1.0,
+        "flow:src6:u07": 1.0,
+        "flow:src7:u07": 1.0,
+        "shortfall:u07": 1.0
+      }
+    },
+    {
+      "id": "balance:u08",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u08",
+      "indicator": null,
+      "rhs": 536.0,
+      "coefficients": {
+        "flow:src1:u08": 1.0,
+        "flow:src2:u08": 1.0,
+        "flow:src3:u08": 1.0,
+        "flow:src4:u08": 1.0,
+        "flow:src5:u08": 1.0,
+        "flow:src6:u08": 1.0,
+        "flow:src7:u08": 1.0,
+        "shortfall:u08": 1.0
+      }
+    },
+    {
+      "id": "balance:u09",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u09",
+      "indicator": null,
+      "rhs": 605.7,
+      "coefficients": {
+        "flow:src1:u09": 1.0,
+        "flow:src2:u09": 1.0,
+        "flow:src3:u09": 1.0,
+        "flow:src4:u09": 1.0,
+        "flow:src5:u09": 1.0,
+        "flow:src6:u09": 1.0,
+        "flow:src7:u09": 1.0,
+        "shortfall:u09": 1.0
+      }
+    },
+    {
+      "id": "balance:u10",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u10",
+      "indicator": null,
+      "rhs": 687.4,
+      "coefficients": {
+        "flow:src1:u10": 1.0,
+        "flow:src2:u10": 1.0,
+        "flow:src3:u10": 1.0,
+        "flow:src4:u10": 1.0,
+        "flow:src5:u10": 1.0,
+        "flow:src6:u10": 1.0,
+        "flow:src7:u10": 1.0,
+        "shortfall:u10": 1.0
+      }
+    },
+    {
+      "id": "balance:u11",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u11",
+      "indicator": null,
+      "rhs": 770.0,
+      "coefficients": {
+        "flow:src1:u11": 1.0,
+        "flow:src2:u11": 1.0,
+        "flow:src3:u11": 1.0,
+        "flow:src5:u11": 1.0,
+        "flow:src6:u11": 1.0,
+        "flow:src7:u11": 1.0,
+        "shortfall:u11": 1.0
+      }
+    },
+    {
+      "id": "balance:u12",
+      "kind": "balance",
+      "source_id": null,
+      "user_id": "u12",
+      "indicator": null,
+      "rhs": 853.3,
+      "coefficients": {
+        "flow:src1:u12": 1.0,
+        "flow:src2:u12": 1.0,
+        "flow:src3:u12": 1.0,
+        "flow:src4:u12": 1.0,
+        "flow:src5:u12": 1.0,
+        "flow:src6:u12": 1.0,
+        "flow:src7:u12": 1.0,
+        "shortfall:u12": 1.0
+      }
+    },
+    {
+      "id": "minservice:u01",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u01",
+      "indicator": null,
+      "rhs": 63.10179999999998,
+      "coefficients": {
+        "shortfall:u01": 1.0,
+        "slack:minservice:u01": 1.0
+      }
+    },
+    {
+      "id": "minservice:u02",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u02",
+      "indicator": null,
+      "rhs": 65.01119999999999,
+      "coefficients": {
+        "shortfall:u02": 1.0,
+        "slack:minservice:u02": 1.0
+      }
+    },
+    {
+      "id": "minservice:u03",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u03",
+      "indicator": null,
+      "rhs": 75.97999999999998,
+      "coefficients": {
+        "shortfall:u03": 1.0,
+        "slack:minservice:u03": 1.0
+      }
+    },
+    {
+      "id": "minservice:u04",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u04",
+      "indicator": null,
+      "rhs": 121.43520000000001,
+      "coefficients": {
+        "shortfall:u04": 1.0,
+        "slack:minservice:u04": 1.0
+      }
+    },
+    {
+      "id": "minservice:u05",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u05",
+      "indicator": null,
+      "rhs": 85.36139999999997,
+      "coefficients": {
+        "shortfall:u05": 1.0,
+        "slack:minservice:u05": 1.0
+      }
+    },
+    {
+      "id": "minservice:u06",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u06",
+      "indicator": null,
+      "rhs": 97.16699999999997,
+      "coefficients": {
+        "shortfall:u06": 1.0,
+        "slack:minservice:u06": 1.0
+      }
+    },
+    {
+      "id": "minservice:u07",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u07",
+      "indicator": null,
+      "rhs": 109.72139999999999,
+      "coefficients": {
+        "shortfall:u07": 1.0,
+        "slack:minservice:u07": 1.0
+      }
+    },
+    {
+      "id": "minservice:u08",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u08",
+      "indicator": null,
+      "rhs": 78.25600000000001,
+      "coefficients": {
+        "shortfall:u08": 1.0,
+        "slack:minservice:u08": 1.0
+      }
+    },
+    {
+      "id": "minservice:u09",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u09",
+      "indicator": null,
+      "rhs": 58.14719999999999,
+      "coefficients": {
+        "shortfall:u09": 1.0,
+        "slack:minservice:u09": 1.0
+      }
+    },
+    {
+      "id": "minservice:u10",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u10",
+      "indicator": null,
+      "rhs": 68.73999999999998,
+      "coefficients": {
+        "shortfall:u10": 1.0,
+        "slack:minservice:u10": 1.0
+      }
+    },
+    {
+      "id": "minservice:u11",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u11",
+      "indicator": null,
+      "rhs": 80.07999999999998,
+      "coefficients": {
+        "shortfall:u11": 1.0,
+        "slack:minservice:u11": 1.0
+      }
+    },
+    {
+      "id": "minservice:u12",
+      "kind": "minservice",
+      "source_id": null,
+      "user_id": "u12",
+      "indicator": null,
+      "rhs": 114.3422,
+      "coefficients": {
+        "shortfall:u12": 1.0,
+        "slack:minservice:u12": 1.0
+      }
+    },
+    {
+      "id": "quality:u01:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u01",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u01": -482.0,
+        "flow:src2:u01": -307.79999999999995,
+        "flow:src3:u01": -132.20000000000005,
+        "flow:src4:u01": 14.400000000000091,
+        "flow:src5:u01": 188.79999999999995,
+        "flow:src6:u01": -583.9,
+        "flow:src7:u01": -410.70000000000005,
+        "slack:quality:u01:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u01:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u01",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u01": -21.3,
+        "flow:src2:u01": -16.07,
+        "flow:src3:u01": -11.96,
+        "flow:src4:u01": -6.810000000000002,
+        "flow:src5:u01": -1.5600000000000023,
+        "flow:src6:u01": 3.780000000000001,
+        "flow:src7:u01": -26.340000000000003,
+        "slack:quality:u01:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u01:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u01",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u01": -127.40000000000003,
+        "flow:src2:u01": -94.30000000000001,
+        "flow:src3:u01": -56.60000000000002,
+        "flow:src4:u01": -18.50000000000003,
+        "flow:src5:u01": 19.899999999999977,
+        "flow:src6:u01": -153.10000000000002,
+        "flow:src7:u01": -115.00000000000003,
+        "slack:quality:u01:hardness": 1.0
+      }
+    },
+    {
+      "id": "quality:u02:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u02",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u02": -659.0999999999999,
+        "flow:src2:u02": -484.89999999999986,
+        "flow:src3:u02": -309.29999999999995,
+        "flow:src4:u02": -162.69999999999982,
+        "flow:src5:u02": 11.700000000000045,
+        "flow:src6:u02": -760.9999999999999,
+        "flow:src7:u02": -587.8,
+        "slack:quality:u02:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u02:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u02",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u02": -27.110000000000003,
+        "flow:src2:u02": -21.880000000000003,
+        "flow:src3:u02": -17.770000000000003,
+        "flow:src4:u02": -12.620000000000005,
+        "flow:src5:u02": -7.3700000000000045,
+        "flow:src6:u02": -2.030000000000001,
+        "flow:src7:u02": -32.150000000000006,
+        "slack:quality:u02:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u02:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u02",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u02": -173.10000000000002,
+        "flow:src2:u02": -140.0,
+        "flow:src3:u02": -102.30000000000001,
+        "flow:src4:u02": -64.20000000000002,
+        "flow:src5:u02": -25.80000000000001,
+        "flow:src6:u02": -198.8,
+        "flow:src7:u02": -160.70000000000002,
+        "slack:quality:u02:hardness": 1.0
+      }
+    },
+    {
+      "id": "quality:u03:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u03",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u03": -834.7,
+        "flow:src2:u03": -660.5,
+        "flow:src3:u03": -484.9000000000001,
+        "flow:src4:u03": -338.29999999999995,
+        "flow:src5:u03": -163.9000000000001,
+        "flow:src6:u03": -936.6,
+        "flow:src7:u03": -763.4000000000001,
+        "slack:quality:u03:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u03:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u03",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u03": -33.25,
+        "flow:src2:u03": -28.019999999999996,
+        "flow:src3:u03": -23.909999999999997,
+        "flow:src4:u03": -18.759999999999998,
+        "flow:src5:u03": -13.509999999999998,
+        "flow:src6:u03": -8.169999999999995,
+        "flow:src7:u03": -38.29,
+        "slack:quality:u03:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u03:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u03",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u03": -219.90000000000003,
+        "flow:src2:u03": -186.8,
+        "flow:src3:u03": -149.10000000000002,
+        "flow:src4:u03": -111.00000000000003,
+        "flow:src5:u03": -72.60000000000002,
+        "flow:src6:u03": -245.60000000000002,
+        "flow:src7:u03": -207.50000000000003,
+        "slack:quality:u03:hardness": 1.0
+      }
+    },
+    {
+      "id": "quality:u04:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u04",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src2:u04": -119.69999999999993,
+        "flow:src3:u04": 55.89999999999998,
+        "flow:src4:u04": 202.5000000000001,
+        "flow:src5:u04": 376.9,
+        "flow:src6:u04": -395.79999999999995,
+        "flow:src7:u04": -222.60000000000002,
+        "slack:quality:u04:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u04:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u04",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src2:u04": -34.43,
+        "flow:src3:u04": -30.32,
+        "flow:src4:u04": -25.17,
+        "flow:src5:u04": -19.92,
+        "flow:src6:u04": -14.579999999999998,
+        "flow:src7:u04": -44.7,
+        "slack:quality:u04:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u04:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u04",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src2:u04": -51.29999999999998,
+        "flow:src3:u04": -13.599999999999994,
+        "flow:src4:u04": 24.5,
+        "flow:src5:u04": 62.900000000000006,
+        "flow:src6:u04": -110.1,
+        "flow:src7:u04": -72.0,
+        "slack:quality:u04:hardness": 1.0
+      }
+    },
+    {
+      "id": "quality:u05:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u05",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u05": -479.20000000000005,
+        "flow:src2:u05": -305.0,
+        "flow:src3:u05": -129.4000000000001,
+        "flow:src4:u05": 17.200000000000045,
+        "flow:src5:u05": 191.5999999999999,
+        "flow:src6:u05": -581.1,
+        "flow:src7:u05": -407.9000000000001,
+        "slack:quality:u05:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u05:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u05",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u05": -15.469999999999999,
+        "flow:src2:u05": -10.239999999999998,
+        "flow:src3:u05": -6.129999999999999,
+        "flow:src4:u05": -0.9800000000000004,
+        "flow:src5:u05": 4.27,
+        "flow:src6:u05": 9.610000000000003,
+        "flow:src7:u05": -20.509999999999998,
+        "slack:quality:u05:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u05:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u05",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u05": -129.40000000000003,
+        "flow:src2:u05": -96.30000000000001,
+        "flow:src3:u05": -58.60000000000002,
+        "flow:src4:u05": -20.50000000000003,
+        "flow:src5:u05": 17.899999999999977,
+        "flow:src6:u05": -155.10000000000002,
+        "flow:src7:u05": -117.00000000000003,
+        "slack:quality:u05:hardness": 1.0
+      }
+    },
+    {
+      "id": "quality:u06:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u06",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u06": -665.8,
+        "flow:src2:u06": -491.5999999999999,
+        "flow:src3:u06": -316.0,
+        "flow:src4:u06": -169.39999999999986,
+        "flow:src5:u06": 5.0,
+        "flow:src6:u06": -767.6999999999999,
+        "flow:src7:u06": -594.5,
+        "slack:quality:u06:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u06:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u06",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u06": -21.45,
+        "flow:src2:u06": -16.22,
+        "flow:src3:u06": -12.11,
+        "flow:src4:u06": -6.960000000000001,
+        "flow:src5:u06": -1.7100000000000009,
+        "flow:src6:u06": 3.6300000000000026,
+        "flow:src7:u06": -26.490000000000002,
+        "slack:quality:u06:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u06:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u06",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u06": -173.5,
+        "flow:src2:u06": -140.39999999999998,
+        "flow:src3:u06": -102.69999999999999,
+        "flow:src4:u06": -64.6,
+        "flow:src5:u06": -26.19999999999999,
+        "flow:src6:u06": -199.2,
+        "flow:src7:u06": -161.1,
+        "slack:quality:u06:hardness": 1.0
+      }
+    },
+    {
+      "id": "quality:u07:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u07",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u07": -844.2,
+        "flow:src2:u07": -670.0,
+        "flow:src3:u07": -494.4000000000001,
+        "flow:src4:u07": -347.79999999999995,
+        "flow:src5:u07": -173.4000000000001,
+        "flow:src6:u07": -946.1,
+        "flow:src7:u07": -772.9000000000001,
+        "slack:quality:u07:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u07:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u07",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u07": -27.290000000000003,
+        "flow:src2:u07": -22.060000000000002,
+        "flow:src3:u07": -17.950000000000003,
+        "flow:src4:u07": -12.800000000000004,
+        "flow:src5:u07": -7.550000000000004,
+        "flow:src6:u07": -2.210000000000001,
+        "flow:src7:u07": -32.330000000000005,
+        "slack:quality:u07:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u07:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u07",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u07": -217.3,
+        "flow:src2:u07": -184.2,
+        "flow:src3:u07": -146.5,
+        "flow:src4:u07": -108.4,
+        "flow:src5:u07": -70.0,
+        "flow:src6:u07": -243.0,
+        "flow:src7:u07": -204.9,
+        "slack:quality:u07:hardness": 1.0
+      }
+    },
+    {
+      "id": "quality:u08:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u08",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u08": -295.1,
+        "flow:src2:u08": -120.89999999999998,
+        "flow:src3:u08": 54.69999999999993,
+        "flow:src4:u08": 201.30000000000007,
+        "flow:src5:u08": 375.69999999999993,
+        "flow:src6:u08": -397.0,
+        "flow:src7:u08": -223.80000000000007,
+        "slack:quality:u08:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u08:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u08",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u08": -33.05,
+        "flow:src2:u08": -27.82,
+        "flow:src3:u08": -23.71,
+        "flow:src4:u08": -18.560000000000002,
+        "flow:src5:u08": -13.310000000000002,
+        "flow:src6:u08": -7.969999999999999,
+        "flow:src7:u08": -38.09,
+        "slack:quality:u08:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u08:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u08",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u08": -82.9,
+        "flow:src2:u08": -49.79999999999998,
+        "flow:src3:u08": -12.099999999999994,
+        "flow:src4:u08": 26.0,
+        "flow:src5:u08": 64.4,
+        "flow:src6:u08": -108.6,
+        "flow:src7:u08": -70.5,
+        "slack:quality:u08:hardness": 1.0
+      }
+    },
+    {
+      "id": "quality:u09:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u09",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u09": -471.9000000000001,
+        "flow:src2:u09": -297.70000000000005,
+        "flow:src3:u09": -122.10000000000014,
+        "flow:src4:u09": 24.5,
+        "flow:src5:u09": 198.89999999999986,
+        "flow:src6:u09": -573.8000000000001,
+        "flow:src7:u09": -400.60000000000014,
+        "slack:quality:u09:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u09:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u09",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u09": -39.43000000000001,
+        "flow:src2:u09": -34.2,
+        "flow:src3:u09": -30.090000000000003,
+        "flow:src4:u09": -24.940000000000005,
+        "flow:src5:u09": -19.690000000000005,
+        "flow:src6:u09": -14.350000000000001,
+        "flow:src7:u09": -44.470000000000006,
+        "slack:quality:u09:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u09:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u09",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u09": -129.40000000000003,
+        "flow:src2:u09": -96.30000000000001,
+        "flow:src3:u09": -58.60000000000002,
+        "flow:src4:u09": -20.50000000000003,
+        "flow:src5:u09": 17.899999999999977,
+        "flow:src6:u09": -155.10000000000002,
+        "flow:src7:u09": -117.00000000000003,
+        "slack:quality:u09:hardness": 1.0
+      }
+    },
+    {
+      "id": "quality:u10:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u10",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u10": -657.4000000000001,
+        "flow:src2:u10": -483.20000000000005,
+        "flow:src3:u10": -307.60000000000014,
+        "flow:src4:u10": -161.0,
+        "flow:src5:u10": 13.399999999999864,
+        "flow:src6:u10": -759.3000000000001,
+        "flow:src7:u10": -586.1000000000001,
+        "slack:quality:u10:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u10:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u10",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u10": -15.34,
+        "flow:src2:u10": -10.11,
+        "flow:src3:u10": -6.0,
+        "flow:src4:u10": -0.8500000000000014,
+        "flow:src5:u10": 4.399999999999999,
+        "flow:src6:u10": 9.740000000000002,
+        "flow:src7:u10": -20.380000000000003,
+        "slack:quality:u10:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u10:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u10",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u10": -175.8,
+        "flow:src2:u10": -142.7,
+        "flow:src3:u10": -105.0,
+        "flow:src4:u10": -66.9,
+        "flow:src5:u10": -28.5,
+        "flow:src6:u10": -201.5,
+        "flow:src7:u10": -163.4,
+        "slack:quality:u10:hardness": 1.0
+      }
+    },
+    {
+      "id": "quality:u11:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u11",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u11": -844.2,
+        "flow:src2:u11": -670.0,
+        "flow:src3:u11": -494.4000000000001,
+        "flow:src5:u11": -173.4000000000001,
+        "flow:src6:u11": -946.1,
+        "flow:src7:u11": -772.9000000000001,
+        "slack:quality:u11:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u11:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u11",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u11": -21.610000000000003,
+        "flow:src2:u11": -16.380000000000003,
+        "flow:src3:u11": -12.270000000000003,
+        "flow:src5:u11": -1.8700000000000045,
+        "flow:src6:u11": 3.469999999999999,
+        "flow:src7:u11": -26.650000000000006,
+        "slack:quality:u11:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u11:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u11",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u11": -219.90000000000003,
+        "flow:src2:u11": -186.8,
+        "flow:src3:u11": -149.10000000000002,
+        "flow:src5:u11": -72.60000000000002,
+        "flow:src6:u11": -245.60000000000002,
+        "flow:src7:u11": -207.50000000000003,
+        "slack:quality:u11:hardness": 1.0
+      }
+    },
+    {
+      "id": "quality:u12:tds",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u12",
+      "indicator": "tds",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u12": -301.20000000000005,
+        "flow:src2:u12": -127.0,
+        "flow:src3:u12": 48.59999999999991,
+        "flow:src4:u12": 195.20000000000005,
+        "flow:src5:u12": 369.5999999999999,
+        "flow:src6:u12": -403.1,
+        "flow:src7:u12": -229.9000000000001,
+        "slack:quality:u12:tds": 1.0
+      }
+    },
+    {
+      "id": "quality:u12:nitrogen",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u12",
+      "indicator": "nitrogen",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u12": -27.470000000000002,
+        "flow:src2:u12": -22.240000000000002,
+        "flow:src3:u12": -18.130000000000003,
+        "flow:src4:u12": -12.980000000000004,
+        "flow:src5:u12": -7.730000000000004,
+        "flow:src6:u12": -2.3900000000000006,
+        "flow:src7:u12": -32.510000000000005,
+        "slack:quality:u12:nitrogen": 1.0
+      }
+    },
+    {
+      "id": "quality:u12:hardness",
+      "kind": "quality",
+      "source_id": null,
+      "user_id": "u12",
+      "indicator": "hardness",
+      "rhs": 0.0,
+      "coefficients": {
+        "flow:src1:u12": -82.60000000000002,
+        "flow:src2:u12": -49.5,
+        "flow:src3:u12": -11.800000000000011,
+        "flow:src4:u12": 26.299999999999983,
+        "flow:src5:u12": 64.69999999999999,
+        "flow:src6:u12": -108.30000000000001,
+        "flow:src7:u12": -70.20000000000002,
+        "slack:quality:u12:hardness": 1.0
+      }
+    }
+  ]
+}

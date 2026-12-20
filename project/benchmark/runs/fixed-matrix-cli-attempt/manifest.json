@@ -1,0 +1,65 @@
+{
+  "case_snapshot_sha256": "ea3b48806f70709251fef11ddc9edbc4167c3b246fafad9cbdd785623c8d2b68",
+  "codex": "codex-cli 0.177.4",
+  "codex_flags": [
+    "--json",
+    "--ephemeral",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--disable",
+    "shell_tool",
+    "--disable",
+    "unified_exec",
+    "--disable",
+    "multi_agent_v2",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "--sandbox",
+    "read-only",
+    "--skip-git-repo-check",
+    "--color",
+    "never"
+  ],
+  "model": "gpt-5.6-sol",
+  "output_budget": "Codex CLI default for both stages",
+  "protocol": "rewater-fixed-matrix-v1",
+  "reasoning": "low",
+  "repeats": 2,
+  "scipy": "1.18.1",
+  "source_hashes": {
+    "cases.py": "e76a12ecfbe562465c502e776a6fbda3b185a208a5e751f3a7da18ba6a13d764",
+    "grader.py": "0182decd903b654c07147c32eb07b27c203fc91386f3a852732a24b9027656fd",
+    "run.py": "d1c3399564a5fad34231dfdac4fffbbea38bd0ab458338b53cb202c125a6919a"
+  },
+  "timeout_s": 120,
+  "trial_order_seed": 1215,
+  "trials": [
+    {
+      "case_id": "lane_binding",
+      "path": "trials/lane_binding/01"
+    },
+    {
+      "case_id": "quality_binding",
+      "path": "trials/quality_binding/02"
+    },
+    {
+      "case_id": "quality_binding",
+      "path": "trials/quality_binding/01"
+    },
+    {
+      "case_id": "minimum_infeasible",
+      "path": "trials/minimum_infeasible/02"
+    },
+    {
+      "case_id": "minimum_infeasible",
+      "path": "trials/minimum_infeasible/01"
+    },
+    {
+      "case_id": "lane_binding",
+      "path": "trials/lane_binding/02"
+    }
+  ],
+  "workers": 3
+}

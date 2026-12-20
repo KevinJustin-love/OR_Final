@@ -1,0 +1,189 @@
+{
+  "case": "B",
+  "started_utc": "2026-12-09T11:59:05.367477+00:00",
+  "command": "python src/run_workflow.py --case all --repeats 3 --llm-config llm_config.json",
+  "environment": {
+    "python": "3.13.12",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "highs": "1.12.0",
+    "machine": "arm64",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "threads": 1,
+    "timer": "time.perf_counter",
+    "timing_unit": "s",
+    "timing_scope": "model receipt through preprocessing, initialization and solve; verification excluded"
+  },
+  "skill_loads": [
+    {
+      "skill": "skills/water-reuse-workflow/SKILL.md",
+      "sha256": "eaeb61f543f5765a037a87784454ffdcce5914741c1ea96ae7e0c26e377fe6f9",
+      "time_utc": "2026-12-09T11:59:05.367603+00:00"
+    },
+    {
+      "skill": "skills/modeling/SKILL.md",
+      "sha256": "8287bc2c3ac96438a325e700be53d6167edf9e96a6c768e3631baa2b71242026",
+      "time_utc": "2026-12-09T11:59:05.367673+00:00"
+    },
+    {
+      "skill": "skills/solvers/SKILL.md",
+      "sha256": "2006505bf003d74f232ed46f37c7adab453619fbcc89874b5e6e58ec07961e15",
+      "time_utc": "2026-12-09T11:59:05.367738+00:00"
+    },
+    {
+      "skill": "skills/verification/SKILL.md",
+      "sha256": "799f102e89f022c3e1e86a7cf7b7827b110e5549610970a13b2f49b2485ca09e",
+      "time_utc": "2026-12-09T11:59:05.367796+00:00"
+    }
+  ],
+  "llm_calls": [],
+  "rounds": [
+    {
+      "directory": "outputs/B",
+      "model": "outputs/B/model.json",
+      "methods": {
+        "ipm": {
+          "status": "optimal",
+          "iterations": 2015,
+          "center_steps": 6,
+          "elapsed_s": 0.4362874579965137,
+          "linear_s": 0.20118527888553217,
+          "cg_total_steps": 0,
+          "cg_fallbacks": 0,
+          "fallback_reasons": {},
+          "step_protections": 0,
+          "primal_residual": 1.1641532182693481e-10,
+          "min_x": 2.485802524638421e-10,
+          "objective": 8789.966602407043,
+          "dual_residual": 7.216449660063518e-15,
+          "min_s": 5.202192532265561e-15,
+          "gap": 9.99109013528753e-07,
+          "objective_gap": 9.99110852717422e-07,
+          "dual_objective": 8789.966601407932,
+          "timing_samples_s": [
+            0.4362874579965137,
+            0.43920020799851045,
+            0.42153312504524365
+          ],
+          "timing_median_s": 0.4362874579965137,
+          "repeat_statuses": [
+            "optimal",
+            "optimal",
+            "optimal"
+          ],
+          "repeat_objectives": [
+            8789.966602407043,
+            8789.966602407043,
+            8789.966602407043
+          ]
+        },
+        "simplex": {
+          "status": "optimal",
+          "phase1": 262,
+          "phase2": 191,
+          "cleanup_pivots": 0,
+          "redundant_rows": 0,
+          "phase1_value": 0.0,
+          "primal_residual": 7.275957614183426e-11,
+          "min_x": 0.0,
+          "objective": 8789.966602056655,
+          "dual_residual": 0.0,
+          "min_s": -1.5476508963274682e-13,
+          "gap": 7.635349959610366e-11,
+          "objective_gap": 1.8189894035458565e-11,
+          "dual_objective": 8789.966602056636,
+          "elapsed_s": 0.03297970799030736,
+          "timing_samples_s": [
+            0.03297970799030736,
+            0.02634904201840982,
+            0.03322729200590402
+          ],
+          "timing_median_s": 0.03297970799030736,
+          "repeat_statuses": [
+            "optimal",
+            "optimal",
+            "optimal"
+          ],
+          "repeat_objectives": [
+            8789.966602056655,
+            8789.966602056655,
+            8789.966602056655
+          ]
+        },
+        "highs_ipm": {
+          "status": "optimal",
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "elapsed_s": 0.002614457975141704,
+          "iterations": 18,
+          "crossover_iterations": 0,
+          "primal_residual": 2.9103830456733704e-11,
+          "min_x": 0.0,
+          "objective": 8789.96660205671,
+          "dual_residual": 1.7763568394002505e-15,
+          "min_s": 0.0,
+          "gap": 0.0,
+          "objective_gap": 0.0,
+          "dual_objective": 8789.96660205671,
+          "timing_samples_s": [
+            0.002614457975141704,
+            0.002287624985910952,
+            0.0022356670233421028
+          ],
+          "timing_median_s": 0.002287624985910952,
+          "repeat_statuses": [
+            "optimal",
+            "optimal",
+            "optimal"
+          ],
+          "repeat_objectives": [
+            8789.96660205671,
+            8789.96660205671,
+            8789.96660205671
+          ]
+        },
+        "highs_ds": {
+          "status": "optimal",
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "elapsed_s": 0.001610417035408318,
+          "iterations": 71,
+          "crossover_iterations": 0,
+          "primal_residual": 2.1827872842550278e-11,
+          "min_x": 0.0,
+          "objective": 8789.966602056707,
+          "dual_residual": 1.7763568394002505e-15,
+          "min_s": 0.0,
+          "gap": 0.0,
+          "objective_gap": -1.8189894035458565e-12,
+          "dual_objective": 8789.96660205671,
+          "timing_samples_s": [
+            0.001610417035408318,
+            0.001414583995938301,
+            0.0013307910412549973
+          ],
+          "timing_median_s": 0.001414583995938301,
+          "repeat_statuses": [
+            "optimal",
+            "optimal",
+            "optimal"
+          ],
+          "repeat_objectives": [
+            8789.966602056707,
+            8789.966602056707,
+            8789.966602056707
+          ]
+        }
+      },
+      "verification": "outputs/B/verification.json"
+    }
+  ],
+  "status": "passed",
+  "repeats": 3,
+  "inputs": {
+    "test_cases/B/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85",
+    "test_cases/B/reuse_sources.csv": "025c2fb24e4e0478ed9ab072b45379a97729580e2c52b27605623dbb4564e2f8",
+    "test_cases/B/source_user_lanes.csv": "9db31ec5074c10904d79db6b8c5bca8eacf9014972aba016b38494017ac33496",
+    "test_cases/B/water_users.csv": "1f89af938a89ec02386201373f01a75635fb44467864874482caeef7c0282802"
+  },
+  "workflow_elapsed_s": 1.4204397500143386
+}

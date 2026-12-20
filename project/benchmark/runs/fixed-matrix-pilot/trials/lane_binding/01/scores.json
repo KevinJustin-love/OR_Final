@@ -1,0 +1,98 @@
+{
+  "case_id": "lane_binding",
+  "comparison": {
+    "matrix_sha256": "1ac564c0227873b9b2aa3828064648e19a6038c774102da7419e5832fab2945d",
+    "model": {
+      "answer_complete": true,
+      "answer_status": "valid",
+      "business_check": {
+        "cost": 221.5,
+        "passed": true,
+        "violations": []
+      },
+      "claimed_objective_error": 0.0,
+      "consistent_with_matrix": true,
+      "format_valid": true,
+      "matrix_status": "optimal",
+      "objective_error": 0.0,
+      "passed": true,
+      "reasons": [],
+      "reference_status": "optimal",
+      "solution": {
+        "objective": 221.5,
+        "status": "optimal",
+        "x": {
+          "flow:east:boiler": 15.0,
+          "flow:east:rinse": 35.0,
+          "flow:reserve:yard": 20.0,
+          "flow:west:boiler": 30.0,
+          "flow:west:yard": 0.0,
+          "shortfall:boiler": 0.0,
+          "shortfall:rinse": 0.0,
+          "shortfall:yard": 0.0
+        }
+      },
+      "solution_status": "optimal"
+    },
+    "program": {
+      "answer_complete": true,
+      "answer_status": "valid",
+      "business_check": {
+        "cost": 221.5,
+        "passed": true,
+        "violations": []
+      },
+      "claimed_objective_error": 0.0,
+      "consistent_with_matrix": true,
+      "format_valid": true,
+      "matrix_status": "optimal",
+      "objective_error": 0.0,
+      "passed": true,
+      "reasons": [],
+      "reference_status": "optimal",
+      "solution": {
+        "objective": 221.5,
+        "status": "optimal",
+        "x": {
+          "flow:east:boiler": 15.0,
+          "flow:east:rinse": 35.0,
+          "flow:reserve:yard": 20.0,
+          "flow:west:boiler": 30.0,
+          "flow:west:yard": 0.0,
+          "shortfall:boiler": 0.0,
+          "shortfall:rinse": 0.0,
+          "shortfall:yard": 0.0
+        }
+      },
+      "solution_status": "optimal"
+    }
+  },
+  "formulation": {
+    "answer_complete": true,
+    "answer_status": "valid",
+    "details": {
+      "answer_contained_in_reference": {
+        "evidence": null,
+        "passed": true
+      },
+      "candidate_feasibility": "optimal",
+      "missing_reference_rows": [],
+      "objective_difference_range": [
+        -3.3306690738754696e-15,
+        -0.0
+      ],
+      "reference_contained_in_answer": {
+        "evidence": null,
+        "passed": true
+      },
+      "reference_feasibility": "optimal"
+    },
+    "format_valid": true,
+    "mathematically_equivalent": true,
+    "objective_coefficients_match": true,
+    "passed": true,
+    "reasons": [],
+    "strict_model_pass": true,
+    "strict_row_coverage": true
+  }
+}

@@ -1,0 +1,40 @@
+python -m unittest discover -s tests -v
+test_briefs_are_reproducible_and_link_to_evidence (test_briefs.Briefs.test_briefs_are_reproducible_and_link_to_evidence) ... ok
+test_solver_failure_has_no_spurious_conclusion (test_briefs.Briefs.test_solver_failure_has_no_spurious_conclusion) ... ok
+test_unresolved_does_not_report_old_patch (test_briefs.Briefs.test_unresolved_does_not_report_old_patch) ... ok
+test_cap_feasibility_convexity_and_endpoints (test_decision_studies.DecisionStudies.test_cap_feasibility_convexity_and_endpoints) ... ok
+test_outages_cover_each_lane_once_and_match_c (test_decision_studies.DecisionStudies.test_outages_cover_each_lane_once_and_match_c) ... ok
+test_reconstructed_faults_include_controls_and_hidden_changes (test_decision_studies.DecisionStudies.test_reconstructed_faults_include_controls_and_hidden_changes) ... ok
+test_known_optimum (test_project.Algorithms.test_known_optimum) ... ok
+test_negative_rhs (test_project.Algorithms.test_negative_rhs) ... ok
+test_phase_one_infeasible (test_project.Algorithms.test_phase_one_infeasible) ... ok
+test_redundant_rows (test_project.Algorithms.test_redundant_rows) ... ok
+test_unbounded (test_project.Algorithms.test_unbounded) ... ok
+test_missing_required_artifacts_fail_the_audit (test_project.ArtifactAudit.test_missing_required_artifacts_fail_the_audit) ... ok
+test_teacher_input_hashes_without_original_zip (test_project.ArtifactAudit.test_teacher_input_hashes_without_original_zip) ... ok
+test_input_errors_and_structural_infeasibility (test_project.Business.test_input_errors_and_structural_infeasibility) ... ok
+test_patch_rejects_unsupported_change (test_project.Business.test_patch_rejects_unsupported_change) ... ok
+test_reference_and_tampered_candidate (test_project.Business.test_reference_and_tampered_candidate) ... ok
+test_zero_supply_is_not_automatically_feasible (test_project.Business.test_zero_supply_is_not_automatically_feasible) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.391s
+
+OK
+
+python -m unittest discover -s benchmark/tests -v
+test_infeasible_submitted_matrix_is_distinct_from_business_infeasibility (test_grader.CaseSolutionTests.test_infeasible_submitted_matrix_is_distinct_from_business_infeasibility) ... ok
+test_missing_claimed_objective_and_wrong_objective_are_distinct (test_grader.CaseSolutionTests.test_missing_claimed_objective_and_wrong_objective_are_distinct) ... ok
+test_reference_results_pass_business_grading_and_serialize (test_grader.CaseSolutionTests.test_reference_results_pass_business_grading_and_serialize) ... ok
+test_checking_both_directions_detects_tighter_and_looser_models (test_grader.ModelGradingTests.test_checking_both_directions_detects_tighter_and_looser_models) ... ok
+test_objectives_are_compared_over_the_domain_not_only_at_the_optimum (test_grader.ModelGradingTests.test_objectives_are_compared_over_the_domain_not_only_at_the_optimum) ... ok
+test_omitting_a_redundant_row_preserves_mathematical_equivalence (test_grader.ModelGradingTests.test_omitting_a_redundant_row_preserves_mathematical_equivalence) ... ok
+test_rejects_duplicate_keys_and_nonfinite_matrix_coefficients (test_grader.ModelGradingTests.test_rejects_duplicate_keys_and_nonfinite_matrix_coefficients) ... ok
+test_scaled_and_reordered_matrix_covers_all_rows (test_grader.ModelGradingTests.test_scaled_and_reordered_matrix_covers_all_rows) ... ok
+test_stop_reason_remains_distinct_from_json_validity (test_grader.ModelGradingTests.test_stop_reason_remains_distinct_from_json_validity) ... ok
+test_two_opposite_inequalities_can_express_a_reference_equality (test_grader.ModelGradingTests.test_two_opposite_inequalities_can_express_a_reference_equality) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.027s
+
+OK

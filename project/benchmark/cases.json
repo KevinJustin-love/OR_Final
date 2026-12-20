@@ -1,0 +1,71 @@
+[
+  {
+    "id": "quality_binding",
+    "family": "blending_quality",
+    "split": "heldout",
+    "title": "锅炉用水的混合水质",
+    "prompt": "为锅炉和冲洗两个用户分配再生水，建立使取水费、输水费和缺水惩罚之和最小的连续线性规划。水量单位为 m³，TDS 单位为 mg/L，取水、输水和缺水单价的单位为费用单位/m³。\n水源 low 的总量上限为 50，取水单价为 4，TDS 为 200。水源 high 的总量上限为 90，取水单价为 1，TDS 为 800。\n锅炉用户 boiler 的需求为 40，最低供水比例为 0.75，实际混合的 TDS 不得超过 350。冲洗用户 wash 的需求为 50，最低供水比例为 0.80，实际混合的 TDS 不得超过 900。\n可用线路（变量 ID、容量、输水单价）分别为 flow:low:boiler、55、0.5；flow:low:wash、60、0.7；flow:high:boiler、60、0.8；flow:high:wash、65、0.2。只允许通过这四条线路输水。每个水源的总输水不得超过其总量上限。\n每个用户的到水量与其缺水量之和须等于需求，实际到水量至少为需求乘最低供水比例。缺水量变量为 shortfall:boiler 和 shortfall:wash，缺水单价均为 12。混合 TDS 按各路实际到水量加权。零供水时水质不适用，仍检查最低供水。所有流量和缺水量连续且非负。",
+    "shortfall_penalty": 12,
+    "sources": [
+      {"id": "low", "capacity": 50, "unit_cost": 4, "quality": {"tds": 200}},
+      {"id": "high", "capacity": 90, "unit_cost": 1, "quality": {"tds": 800}}
+    ],
+    "users": [
+      {"id": "boiler", "demand": 40, "min_service_rate": 0.75, "quality_limits": {"tds": 350}},
+      {"id": "wash", "demand": 50, "min_service_rate": 0.80, "quality_limits": {"tds": 900}}
+    ],
+    "lanes": [
+      {"source_id": "low", "user_id": "boiler", "capacity": 55, "unit_cost": 0.5},
+      {"source_id": "low", "user_id": "wash", "capacity": 60, "unit_cost": 0.7},
+      {"source_id": "high", "user_id": "boiler", "capacity": 60, "unit_cost": 0.8},
+      {"source_id": "high", "user_id": "wash", "capacity": 65, "unit_cost": 0.2}
+    ],
+    "reference": {"status": "optimal", "objective": 213.0}
+  },
+  {
+    "id": "lane_binding",
+    "family": "transport_capacity",
+    "split": "heldout",
+    "title": "低价水源到锅炉的窄管线",
+    "prompt": "为锅炉、冲洗和绿化三个用户分配再生水，建立使取水费、输水费和缺水惩罚之和最小的连续线性规划。水量单位为 m³，TDS 单位为 mg/L，取水、输水和缺水单价的单位为费用单位/m³。\n水源 east 的总量上限为 100，取水单价为 1.1，TDS 为 300。水源 west 的对应数据为 70、3.0、450，水源 reserve 的对应数据为 60、2.3、400。\n各用户（ID、需求、最低供水比例、混合 TDS 上限）分别为锅炉 boiler、45、0.80、600；冲洗 rinse、35、0.70、700；绿化 yard、20、0.85、900。\n可用线路（变量 ID、容量、输水单价）分别为 flow:east:boiler、15、0.3；flow:east:rinse、50、0.2；flow:west:boiler、50、0.5；flow:west:yard、35、0.3；flow:reserve:yard、30、0.2。只允许通过这五条线路输水。每个水源的总输水不得超过其总量上限。\n每个用户的到水量与其缺水量之和须等于需求，实际到水量至少为需求乘最低供水比例。缺水量变量为 shortfall:boiler、shortfall:rinse、shortfall:yard，缺水单价均为 15。混合 TDS 按各路实际到水量加权。零供水时水质不适用，仍检查最低供水。所有流量和缺水量连续且非负。",
+    "shortfall_penalty": 15,
+    "sources": [
+      {"id": "east", "capacity": 100, "unit_cost": 1.1, "quality": {"tds": 300}},
+      {"id": "west", "capacity": 70, "unit_cost": 3.0, "quality": {"tds": 450}},
+      {"id": "reserve", "capacity": 60, "unit_cost": 2.3, "quality": {"tds": 400}}
+    ],
+    "users": [
+      {"id": "boiler", "demand": 45, "min_service_rate": 0.80, "quality_limits": {"tds": 600}},
+      {"id": "rinse", "demand": 35, "min_service_rate": 0.70, "quality_limits": {"tds": 700}},
+      {"id": "yard", "demand": 20, "min_service_rate": 0.85, "quality_limits": {"tds": 900}}
+    ],
+    "lanes": [
+      {"source_id": "east", "user_id": "boiler", "capacity": 15, "unit_cost": 0.3},
+      {"source_id": "east", "user_id": "rinse", "capacity": 50, "unit_cost": 0.2},
+      {"source_id": "west", "user_id": "boiler", "capacity": 50, "unit_cost": 0.5},
+      {"source_id": "west", "user_id": "yard", "capacity": 35, "unit_cost": 0.3},
+      {"source_id": "reserve", "user_id": "yard", "capacity": 30, "unit_cost": 0.2}
+    ],
+    "reference": {"status": "optimal", "objective": 221.5}
+  },
+  {
+    "id": "minimum_infeasible",
+    "family": "minimum_service",
+    "split": "heldout",
+    "title": "共用水源下的最低供水要求",
+    "prompt": "一个再生水源同时给冷却和冲洗用户供水。建立使取水费、输水费和缺水惩罚之和最小的连续线性规划，并判断是否有满足全部业务规则的方案。水量单位为 m³，TDS 单位为 mg/L，取水、输水和缺水单价的单位为费用单位/m³。\n水源 reuse 的总量上限为 60，取水单价为 1.8，TDS 为 420。冷却用户 cooling 的需求为 50，最低供水比例为 0.80，混合 TDS 上限为 600。冲洗用户 wash 的需求为 40，最低供水比例为 0.75，混合 TDS 上限为 700。\n可用线路（变量 ID、容量、输水单价）分别为 flow:reuse:cooling、55、0.2；flow:reuse:wash、45、0.4。只允许通过这两条线路输水，且两条线路之和不得超过水源总量上限。\n每个用户的到水量与其缺水量之和须等于需求，实际到水量至少为需求乘最低供水比例。缺水量变量为 shortfall:cooling 和 shortfall:wash，缺水单价均为 15。混合 TDS 按实际到水量加权。零供水时水质不适用，仍检查最低供水。所有流量和缺水量连续且非负。",
+    "shortfall_penalty": 15,
+    "sources": [
+      {"id": "reuse", "capacity": 60, "unit_cost": 1.8, "quality": {"tds": 420}}
+    ],
+    "users": [
+      {"id": "cooling", "demand": 50, "min_service_rate": 0.80, "quality_limits": {"tds": 600}},
+      {"id": "wash", "demand": 40, "min_service_rate": 0.75, "quality_limits": {"tds": 700}}
+    ],
+    "lanes": [
+      {"source_id": "reuse", "user_id": "cooling", "capacity": 55, "unit_cost": 0.2},
+      {"source_id": "reuse", "user_id": "wash", "capacity": 45, "unit_cost": 0.4}
+    ],
+    "reference": {"status": "infeasible", "objective": null}
+  }
+]

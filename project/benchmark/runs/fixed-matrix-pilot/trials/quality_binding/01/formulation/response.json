@@ -1,0 +1,11 @@
+{
+  "model_requested": "Codex collaboration, inherited session model",
+  "request_sha256": "5bdf8ae37370c9ac26aa43680ab04c77e15eda22b81513cba446f9a08294e1f2",
+  "response_sha256": "98a0bbec8204444585e5ada5c87a5691bda36dde2a368086c60028bbbb813ee4",
+  "response_source": "final answer copied verbatim from a fresh, no-history collaboration session",
+  "source_session": "blind_f1",
+  "stop_reason": "completed",
+  "text": "{\n  \"variable_ids\": [\n    \"flow:low:boiler\",\n    \"flow:low:wash\",\n    \"flow:high:boiler\",\n    \"flow:high:wash\",\n    \"shortfall:boiler\",\n    \"shortfall:wash\"\n  ],\n  \"c\": [4.5, 4.7, 1.8, 1.2, 12, 12],\n  \"A_ub\": [\n    [1, 0, 0, 0, 0, 0],\n    [0, 1, 0, 0, 0, 0],\n    [0, 0, 1, 0, 0, 0],\n    [0, 0, 0, 1, 0, 0],\n    [1, 1, 0, 0, 0, 0],\n    [0, 0, 1, 1, 0, 0],\n    [-1, 0, -1, 0, 0, 0],\n    [0, -1, 0, -1, 0, 0],\n    [-150, 0, 450, 0, 0, 0],\n    [0, -700, 0, -100, 0, 0]\n  ],\n  \"b_ub\": [55, 60, 60, 65, 50, 90, -30, -40, 0, 0],\n  \"A_eq\": [\n    [1, 0, 1, 0, 1, 0],\n    [0, 1, 0, 1, 0, 1]\n  ],\n  \"b_eq\": [40, 50]\n}",
+  "tools": null,
+  "usage": null
+}

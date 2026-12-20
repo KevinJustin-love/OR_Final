@@ -1,0 +1,564 @@
+{
+  "method": {
+    "solver": "scipy.optimize.linprog/highs-ds",
+    "scipy_version": "1.16.3",
+    "solver_options": {
+      "primal_feasibility_tolerance": 1e-09,
+      "dual_feasibility_tolerance": 1e-09
+    },
+    "scaled_input_field": "reuse_sources.csv:available_m3",
+    "threshold_objective": "minimize capacity ratio q in [0, 1]",
+    "sample_objective": "minimize sum of user shortfall in m3"
+  },
+  "input_sha256": {
+    "data/reuse_sources.csv": "13fba3d26b4d027c10b9e8146c2784d0ca02ebfa72dc35c4db7bad8b4b5b3826",
+    "data/source_user_lanes.csv": "9db31ec5074c10904d79db6b8c5bca8eacf9014972aba016b38494017ac33496",
+    "data/water_users.csv": "1f89af938a89ec02386201373f01a75635fb44467864874482caeef7c0282802",
+    "data/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85"
+  },
+  "case_a_totals_m3": {
+    "source_capacity": 12221.099999999999,
+    "demand": 9303.3,
+    "minimum_service": 8285.9566
+  },
+  "thresholds": {
+    "minimum_service": 0.678004156745301,
+    "all_demand": 0.7612489874070257
+  },
+  "threshold_certificates": {
+    "minimum_service": {
+      "max_equality_residual": 5.820766091346741e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 1017.3433999999999,
+        "max_water_violation_m3": 1.3642420526593924e-12,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    "all_demand": {
+      "max_equality_residual": 5.820766091346741e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 4.547473508864641e-13,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    }
+  },
+  "boundary_step": 0.0001,
+  "boundary_checks": {
+    "minimum_service": {
+      "below": {
+        "capacity_ratio": 0.677904156745301,
+        "status": "infeasible",
+        "minimum_shortfall_m3": null
+      },
+      "at": {
+        "capacity_ratio": 0.678004156745301,
+        "status": "optimal",
+        "minimum_shortfall_m3": 1017.3434000000019,
+        "max_equality_residual": 2.9103830456733704e-11,
+        "business_verification": {
+          "recomputed_shortfall_m3": 1017.3434000000018,
+          "max_water_violation_m3": 1.8189894035458565e-12,
+          "max_quality_violation_mg_l": 1.1368683772161603e-13
+        }
+      },
+      "above": {
+        "capacity_ratio": 0.678104156745301,
+        "status": "optimal",
+        "minimum_shortfall_m3": 1016.121290000002,
+        "max_equality_residual": 1.1641532182693481e-10,
+        "business_verification": {
+          "recomputed_shortfall_m3": 1016.1212900000019,
+          "max_water_violation_m3": 1.1368683772161603e-13,
+          "max_quality_violation_mg_l": 0.0
+        }
+      }
+    },
+    "all_demand": {
+      "below": {
+        "capacity_ratio": 0.7611489874070257,
+        "status": "optimal",
+        "minimum_shortfall_m3": 1.2221099999978264,
+        "max_equality_residual": 4.3655745685100555e-11,
+        "business_verification": {
+          "recomputed_shortfall_m3": 1.2221099999978264,
+          "max_water_violation_m3": 2.2737367544323206e-13,
+          "max_quality_violation_mg_l": 1.1368683772161603e-13
+        }
+      },
+      "at": {
+        "capacity_ratio": 0.7612489874070257,
+        "status": "optimal",
+        "minimum_shortfall_m3": 0.0,
+        "max_equality_residual": 4.3655745685100555e-11,
+        "business_verification": {
+          "recomputed_shortfall_m3": 0.0,
+          "max_water_violation_m3": 2.2737367544323206e-13,
+          "max_quality_violation_mg_l": 2.2737367544323206e-13
+        }
+      },
+      "above": {
+        "capacity_ratio": 0.7613489874070257,
+        "status": "optimal",
+        "minimum_shortfall_m3": 0.0,
+        "max_equality_residual": 5.820766091346741e-11,
+        "business_verification": {
+          "recomputed_shortfall_m3": 0.0,
+          "max_water_violation_m3": 1.1368683772161603e-13,
+          "max_quality_violation_mg_l": 2.2737367544323206e-13
+        }
+      }
+    }
+  },
+  "samples": [
+    {
+      "capacity_ratio": 0.65,
+      "status": "infeasible",
+      "minimum_shortfall_m3": null
+    },
+    {
+      "capacity_ratio": 0.66,
+      "status": "infeasible",
+      "minimum_shortfall_m3": null
+    },
+    {
+      "capacity_ratio": 0.67,
+      "status": "infeasible",
+      "minimum_shortfall_m3": null
+    },
+    {
+      "capacity_ratio": 0.677904156745301,
+      "status": "infeasible",
+      "minimum_shortfall_m3": null
+    },
+    {
+      "capacity_ratio": 0.678004156745301,
+      "status": "optimal",
+      "minimum_shortfall_m3": 1017.3434000000019,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 1017.3434000000018,
+        "max_water_violation_m3": 1.8189894035458565e-12,
+        "max_quality_violation_mg_l": 1.1368683772161603e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.678104156745301,
+      "status": "optimal",
+      "minimum_shortfall_m3": 1016.121290000002,
+      "max_equality_residual": 1.1641532182693481e-10,
+      "business_verification": {
+        "recomputed_shortfall_m3": 1016.1212900000019,
+        "max_water_violation_m3": 1.1368683772161603e-13,
+        "max_quality_violation_mg_l": 0.0
+      }
+    },
+    {
+      "capacity_ratio": 0.68,
+      "status": "optimal",
+      "minimum_shortfall_m3": 992.9519999999997,
+      "max_equality_residual": 1.1641532182693481e-10,
+      "business_verification": {
+        "recomputed_shortfall_m3": 992.9519999999997,
+        "max_water_violation_m3": 2.2737367544323206e-13,
+        "max_quality_violation_mg_l": 1.1368683772161603e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.69,
+      "status": "optimal",
+      "minimum_shortfall_m3": 870.7410000000011,
+      "max_equality_residual": 1.4551915228366852e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 870.7410000000011,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.7,
+      "status": "optimal",
+      "minimum_shortfall_m3": 748.5300000000005,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 748.5300000000005,
+        "max_water_violation_m3": 1.1368683772161603e-13,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.71,
+      "status": "optimal",
+      "minimum_shortfall_m3": 626.3190000000005,
+      "max_equality_residual": 5.820766091346741e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 626.3190000000005,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.72,
+      "status": "optimal",
+      "minimum_shortfall_m3": 504.1080000000002,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 504.1080000000002,
+        "max_water_violation_m3": 1.1368683772161603e-13,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.73,
+      "status": "optimal",
+      "minimum_shortfall_m3": 381.8970000000003,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 381.8970000000003,
+        "max_water_violation_m3": 1.1368683772161603e-13,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.74,
+      "status": "optimal",
+      "minimum_shortfall_m3": 259.68600000000004,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 259.68600000000004,
+        "max_water_violation_m3": 1.1368683772161603e-13,
+        "max_quality_violation_mg_l": 7.105427357601002e-15
+      }
+    },
+    {
+      "capacity_ratio": 0.75,
+      "status": "optimal",
+      "minimum_shortfall_m3": 137.4750000000011,
+      "max_equality_residual": 1.1641532182693481e-10,
+      "business_verification": {
+        "recomputed_shortfall_m3": 137.4750000000011,
+        "max_water_violation_m3": 1.1368683772161603e-13,
+        "max_quality_violation_mg_l": 1.1368683772161603e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.76,
+      "status": "optimal",
+      "minimum_shortfall_m3": 15.263999999998987,
+      "max_equality_residual": 5.820766091346741e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 15.263999999998987,
+        "max_water_violation_m3": 6.821210263296962e-13,
+        "max_quality_violation_mg_l": 1.1368683772161603e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.7611489874070257,
+      "status": "optimal",
+      "minimum_shortfall_m3": 1.2221099999978264,
+      "max_equality_residual": 4.3655745685100555e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 1.2221099999978264,
+        "max_water_violation_m3": 2.2737367544323206e-13,
+        "max_quality_violation_mg_l": 1.1368683772161603e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.7612489874070257,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 4.3655745685100555e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 2.2737367544323206e-13,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.7613489874070257,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 5.820766091346741e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 1.1368683772161603e-13,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.77,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 2.2737367544323206e-13,
+        "max_quality_violation_mg_l": 0.0
+      }
+    },
+    {
+      "capacity_ratio": 0.78,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.79,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 2.2737367544323206e-13,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.8,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.81,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 2.2737367544323206e-13,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.82,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.83,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.84,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.85,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.86,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 1.1641532182693481e-10,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.87,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 4.3655745685100555e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.88,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.89,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.9,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 1.6370904631912708e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.91,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 5.820766091346741e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 2.2737367544323206e-13,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.92,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 5.820766091346741e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.93,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 1.1641532182693481e-10,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.94,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 1.1641532182693481e-10,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.95,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 1.1641532182693481e-10,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.96,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 5.820766091346741e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.97,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 5.820766091346741e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.98,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 5.820766091346741e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 0.0,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 0.99,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 5.820766091346741e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 2.2737367544323206e-13,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    },
+    {
+      "capacity_ratio": 1.0,
+      "status": "optimal",
+      "minimum_shortfall_m3": 0.0,
+      "max_equality_residual": 2.9103830456733704e-11,
+      "business_verification": {
+        "recomputed_shortfall_m3": 0.0,
+        "max_water_violation_m3": 2.2737367544323206e-13,
+        "max_quality_violation_mg_l": 2.2737367544323206e-13
+      }
+    }
+  ],
+  "scenario_b_check": {
+    "capacity_ratio": 0.75,
+    "matches_case_a_except_scaled_source_capacities": true,
+    "minimum_shortfall_m3": 137.4750000000011,
+    "archived_shortfall_m3": 137.4749999999998,
+    "archived_verification": "outputs/B/verification.json",
+    "archived_method": "highs_ds",
+    "archived_verification_sha256": "cb0fb6d77dbcd3aa1cf53a30dfa242d44f7838c140154cb2bfe5d415502c0f8f",
+    "absolute_difference_m3": 1.3073986337985843e-12,
+    "tolerance_m3": 1e-05
+  }
+}

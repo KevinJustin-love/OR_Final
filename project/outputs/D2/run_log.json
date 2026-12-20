@@ -1,0 +1,51 @@
+{
+  "case": "D2",
+  "started_utc": "2026-12-09T11:59:06.863526+00:00",
+  "command": "python src/run_workflow.py --case all --repeats 3 --llm-config llm_config.json",
+  "environment": {
+    "python": "3.13.12",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "highs": "1.12.0",
+    "machine": "arm64",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "threads": 1,
+    "timer": "time.perf_counter",
+    "timing_unit": "s",
+    "timing_scope": "model receipt through preprocessing, initialization and solve; verification excluded"
+  },
+  "skill_loads": [
+    {
+      "skill": "skills/water-reuse-workflow/SKILL.md",
+      "sha256": "eaeb61f543f5765a037a87784454ffdcce5914741c1ea96ae7e0c26e377fe6f9",
+      "time_utc": "2026-12-09T11:59:06.863559+00:00"
+    },
+    {
+      "skill": "skills/modeling/SKILL.md",
+      "sha256": "8287bc2c3ac96438a325e700be53d6167edf9e96a6c768e3631baa2b71242026",
+      "time_utc": "2026-12-09T11:59:06.863586+00:00"
+    },
+    {
+      "skill": "skills/solvers/SKILL.md",
+      "sha256": "2006505bf003d74f232ed46f37c7adab453619fbcc89874b5e6e58ec07961e15",
+      "time_utc": "2026-12-09T11:59:06.863622+00:00"
+    },
+    {
+      "skill": "skills/verification/SKILL.md",
+      "sha256": "799f102e89f022c3e1e86a7cf7b7827b110e5549610970a13b2f49b2485ca09e",
+      "time_utc": "2026-12-09T11:59:06.863653+00:00"
+    }
+  ],
+  "llm_calls": [],
+  "rounds": [],
+  "status": "infeasible",
+  "repeats": 3,
+  "inputs": {
+    "test_cases/D2/config.json": "3b11f3723c1cd9307aa5fb335db85088fdc24fdf103e7abc0b1b1187279e2d85",
+    "test_cases/D2/reuse_sources.csv": "13fba3d26b4d027c10b9e8146c2784d0ca02ebfa72dc35c4db7bad8b4b5b3826",
+    "test_cases/D2/source_user_lanes.csv": "668a2f3b1463f8aad1f9fc8a85d26ed84266d5f1831bcb47c4f1c0188abdd23d",
+    "test_cases/D2/water_users.csv": "1f89af938a89ec02386201373f01a75635fb44467864874482caeef7c0282802"
+  },
+  "workflow_elapsed_s": 0.00048120797146111727
+}

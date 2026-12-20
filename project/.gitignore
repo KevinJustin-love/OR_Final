@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.key
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc

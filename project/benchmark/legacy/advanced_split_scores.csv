@@ -1,0 +1,4 @@
+paper,topic_zh,topic_en,models,q1,q2,q3,q4
+A,配水与参数,Allocation and parameters,4,1,3,1,4
+B,算法与证书,Algorithms and certificates,4,3,2,4,0
+C,纠错与边界,Model repair and bounds,4,4,4,3,4

@@ -1,0 +1,60 @@
+{
+  "case_id": "minimum_infeasible",
+  "comparison": {
+    "matrix_sha256": "9600763a584c68e8a6d2f198ab1a51fa941f6cd6caa9834bbb9eb32cbc9a2c52",
+    "model": {
+      "answer_complete": true,
+      "answer_status": "valid",
+      "business_check": null,
+      "claimed_objective_error": null,
+      "consistent_with_matrix": true,
+      "format_valid": true,
+      "matrix_status": "infeasible",
+      "objective_error": null,
+      "passed": true,
+      "reasons": [],
+      "reference_status": "infeasible",
+      "solution": {
+        "objective": null,
+        "status": "infeasible",
+        "x": null
+      },
+      "solution_status": "infeasible"
+    },
+    "program": {
+      "answer_complete": true,
+      "answer_status": "valid",
+      "business_check": null,
+      "claimed_objective_error": null,
+      "consistent_with_matrix": true,
+      "format_valid": true,
+      "matrix_status": "infeasible",
+      "objective_error": null,
+      "passed": true,
+      "reasons": [],
+      "reference_status": "infeasible",
+      "solution": {
+        "objective": null,
+        "status": "infeasible",
+        "x": null
+      },
+      "solution_status": "infeasible"
+    }
+  },
+  "formulation": {
+    "answer_complete": true,
+    "answer_status": "valid",
+    "details": {
+      "candidate_feasibility": "infeasible",
+      "missing_reference_rows": [],
+      "reference_feasibility": "infeasible"
+    },
+    "format_valid": true,
+    "mathematically_equivalent": true,
+    "objective_coefficients_match": true,
+    "passed": true,
+    "reasons": [],
+    "strict_model_pass": true,
+    "strict_row_coverage": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "objective": 213.0,
+  "status": "optimal",
+  "x": {
+    "flow:high:boiler": 10.0,
+    "flow:high:wash": 50.0,
+    "flow:low:boiler": 30.0,
+    "flow:low:wash": 0.0,
+    "shortfall:boiler": 0.0,
+    "shortfall:wash": 0.0
+  }
+}

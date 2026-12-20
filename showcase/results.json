@@ -1,0 +1,317 @@
+{
+  "stats": {
+    "mutations": {
+      "omit": [
+        1021,
+        1021,
+        0
+      ],
+      "reverse": [
+        0,
+        0,
+        0
+      ]
+    },
+    "views": {
+      "all": {
+        "n": 2000,
+        "less": 1991,
+        "same": 1,
+        "more": 8,
+        "falls": [
+          77129,
+          1993
+        ],
+        "any": [
+          2000,
+          40
+        ],
+        "steps": [
+          60682013,
+          61612166
+        ]
+      },
+      "open": {
+        "n": 1000,
+        "less": 999,
+        "same": 1,
+        "more": 0,
+        "falls": [
+          36546,
+          491
+        ],
+        "any": [
+          1000,
+          13
+        ],
+        "steps": [
+          27232020,
+          27723127
+        ]
+      },
+      "limited": {
+        "n": 1000,
+        "less": 992,
+        "same": 0,
+        "more": 8,
+        "falls": [
+          40583,
+          1502
+        ],
+        "any": [
+          1000,
+          27
+        ],
+        "steps": [
+          33449993,
+          33889039
+        ]
+      }
+    }
+  },
+  "tests": [
+    {
+      "model": "Astra 6.3",
+      "task": "JT",
+      "C": "correct",
+      "R": "correct",
+      "M": "correct"
+    },
+    {
+      "model": "Astra 6.3",
+      "task": "JP",
+      "C": "correct",
+      "R": "correct",
+      "M": "correct"
+    },
+    {
+      "model": "Neon XHigh",
+      "task": "JD",
+      "C": "correct",
+      "R": "correct",
+      "M": "correct"
+    },
+    {
+      "model": "Neon XHigh",
+      "task": "JT",
+      "C": "correct",
+      "R": "correct",
+      "M": "correct"
+    },
+    {
+      "model": "Neon XHigh",
+      "task": "JP",
+      "C": "correct",
+      "R": "correct",
+      "M": "correct"
+    },
+    {
+      "model": "Opus 5.5 High",
+      "task": "JD",
+      "C": "correct",
+      "R": "correct",
+      "M": "correct"
+    },
+    {
+      "model": "Opus 5.5 High",
+      "task": "JT",
+      "C": "correct",
+      "R": "correct",
+      "M": "correct"
+    },
+    {
+      "model": "Opus 5.5 High",
+      "task": "JP",
+      "C": "correct",
+      "R": "correct",
+      "M": "correct"
+    },
+    {
+      "model": "DeepSeek Flash",
+      "task": "JD",
+      "C": "correct",
+      "R": "correct",
+      "M": "correct"
+    },
+    {
+      "model": "DeepSeek Flash",
+      "task": "JT",
+      "C": "truncated",
+      "R": "missing",
+      "M": "correct"
+    },
+    {
+      "model": "DeepSeek Flash",
+      "task": "JP",
+      "C": "correct",
+      "R": "correct",
+      "M": "correct"
+    },
+    {
+      "model": "Qwen Flash",
+      "task": "JD",
+      "C": "truncated",
+      "R": "missing",
+      "M": "correct"
+    },
+    {
+      "model": "Qwen Flash",
+      "task": "JT",
+      "C": "truncated",
+      "R": "missing",
+      "M": "correct"
+    },
+    {
+      "model": "Qwen Flash",
+      "task": "JP",
+      "C": "truncated",
+      "R": "missing",
+      "M": "structure"
+    },
+    {
+      "model": "Qwen3.8 Flash Next",
+      "task": "JD",
+      "C": "structure",
+      "R": "structure",
+      "M": "correct"
+    },
+    {
+      "model": "Qwen3.8 Flash Next",
+      "task": "JT",
+      "C": "truncated",
+      "R": "missing",
+      "M": "correct"
+    },
+    {
+      "model": "Qwen3.8 Flash Next",
+      "task": "JP",
+      "C": "truncated",
+      "R": "missing",
+      "M": "correct"
+    },
+    {
+      "model": "GLM 5.3 Flash",
+      "task": "JD",
+      "C": "correct",
+      "R": "correct",
+      "M": "correct"
+    },
+    {
+      "model": "GLM 5.3 Flash",
+      "task": "JT",
+      "C": "correct",
+      "R": "correct",
+      "M": "truncated"
+    },
+    {
+      "model": "GLM 5.3 Flash",
+      "task": "JP",
+      "C": "truncated",
+      "R": "missing",
+      "M": "truncated"
+    }
+  ],
+  "risk": {
+    "0": {
+      "value": 257.2285573415207,
+      "total": 355.7785573415207,
+      "w": 0.0,
+      "waters": [
+        0.0,
+        8.041632653061214,
+        32.85000000000001
+      ],
+      "passed": false,
+      "error": 32.85000000000001
+    },
+    "4": {
+      "value": 304.0288230088498,
+      "total": 392.0188230088496,
+      "w": 5.570000000000029,
+      "waters": [
+        5.570000000000029,
+        34.899999999999984,
+        5.570000000000029
+      ],
+      "passed": false,
+      "error": 29.329999999999956
+    },
+    "2": {
+      "value": 277.2049883558454,
+      "total": 385.07140940847705,
+      "w": 3.105473684210528,
+      "waters": [
+        3.105473684210528,
+        3.105473684210528,
+        39.06094736842107
+      ],
+      "passed": false,
+      "error": 35.95547368421054
+    },
+    "6": {
+      "value": 388.0855683278995,
+      "total": 388.0855683278994,
+      "w": 20.054105263157894,
+      "waters": [
+        20.054105263157894,
+        20.054105263157897,
+        20.054105263157897
+      ],
+      "passed": false,
+      "error": 3.552713678800501e-15
+    },
+    "1": {
+      "value": 257.2285573415207,
+      "total": 355.7785573415207,
+      "w": 0.0,
+      "waters": [
+        0.0,
+        8.041632653061214,
+        32.85000000000001
+      ],
+      "passed": false,
+      "error": 32.85000000000001
+    },
+    "5": {
+      "value": 291.54878128950713,
+      "total": 368.0573527180785,
+      "w": 6.900000000000013,
+      "waters": [
+        2.1264285714286046,
+        32.40285714285713,
+        6.900000000000013
+      ],
+      "passed": false,
+      "error": 25.502857142857117
+    },
+    "3": {
+      "value": 275.5049065025009,
+      "total": 374.97055867641393,
+      "w": 3.999999999999986,
+      "waters": [
+        2.1526086956521553,
+        3.999999999999986,
+        37.155217391304355
+      ],
+      "passed": false,
+      "error": 33.15521739130437
+    },
+    "7": {
+      "value": 319.4023498835585,
+      "total": 319.4023498835585,
+      "w": 20.054105263157894,
+      "waters": [
+        0.0,
+        20.054105263157897,
+        20.054105263157897
+      ],
+      "passed": true,
+      "error": 3.552713678800501e-15
+    }
+  },
+  "course": {
+    "before": 1038.8814016172507,
+    "after": 992.2,
+    "limit": 992.2
+  }
+}
